@@ -272,17 +272,46 @@ function layoutChart(tree){
     n.px += dx;
     (n.ch||[]).forEach(p=>shiftAncestors(p, dx));
   }
+  function ancBox(n){return {x0:n.px-NW/2,y0:n.py,x1:n.px+NW/2,y1:n.py+NH,n};}
   [...tree.nodes].sort((a,b)=>a.g-b.g).forEach(child=>{
     if(child.kind==='ghost') return;
     const F=tree.byA[2*child.a], M=tree.byA[2*child.a+1];
     if(!F||!M||F.kind==='ghost'||M.kind==='ghost') return;
     const mid=child.px;
-    const desiredF=mid - (CSP/2) - NW/2;
-    const desiredM=mid + (CSP/2) + NW/2;
-    /* keep father left of mother */
-    shiftAncestors(F, desiredF - F.px);
-    shiftAncestors(M, desiredM - M.px);
+    shiftAncestors(F, (mid - (CSP/2) - NW/2) - F.px);
+    shiftAncestors(M, (mid + (CSP/2) + NW/2) - M.px);
   });
+  /* Resolve ancestor overlaps left-to-right per generation, shifting rightward subtrees */
+  for(let pass=0; pass<12; pass++){
+    let moved=false;
+    const byG={};
+    tree.nodes.forEach(n=>{ if(n.kind==='ghost'&&!$('miss').checked) return; (byG[n.g]=byG[n.g]||[]).push(n); });
+    Object.keys(byG).map(Number).sort((a,b)=>b-a).forEach(g=>{ /* deepest first */
+      const row=byG[g].slice().sort((a,b)=>a.px-b.px);
+      for(let i=1;i<row.length;i++){
+        const prev=row[i-1], cur=row[i];
+        const need=(prev.px+NW/2)+CMIN - (cur.px-NW/2);
+        if(need>0){ shiftAncestors(cur, need); moved=true; }
+      }
+    });
+    /* after shifts, re-centre each couple on its child (without breaking adjacency) */
+    [...tree.nodes].sort((a,b)=>a.g-b.g).forEach(child=>{
+      if(child.kind==='ghost') return;
+      const F=tree.byA[2*child.a], M=tree.byA[2*child.a+1];
+      if(!F||!M||F.kind==='ghost'||M.kind==='ghost') return;
+      const coupleMid=(F.px+M.px)/2;
+      const dx=child.px - coupleMid;
+      if(Math.abs(dx)>0.5){ shiftAncestors(F, dx); shiftAncestors(M, dx); moved=true; }
+      /* enforce exact CSP gap */
+      const gap=(M.px-NW/2)-(F.px+NW/2);
+      if(Math.abs(gap-CSP)>0.5){
+        const fix=(CSP-gap)/2;
+        shiftAncestors(F, -fix); shiftAncestors(M, fix);
+        moved=true;
+      }
+    });
+    if(!moved) break;
+  }
 
   /* --- 2. gather collateral nodes, fixed to generation rows --- */
   const branches=(D.collaterals && D.collaterals.branches) || [];
