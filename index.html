@@ -201,6 +201,16 @@ function yearsCol(p){const y=s=>{const m=/(\d{4})/.exec(s||'');return m?(/c\./.t
 function boxW(n){return n.col?CNW:NW;}
 function boxH(n){return n.col?CNH:NH;}
 
+function clipOg(s,n){if(s.length<=n)return s;const m=s.match(/^(.*\S)\s*(\(inferred\))$/i);if(m&&m[1].length<=n)return m[1];let cut=s.slice(0,n-1);const sp=Math.max(cut.lastIndexOf(' '),cut.lastIndexOf('('));if(sp>=4)cut=cut.slice(0,sp);return cut.replace(/[\s(\/-]+$/,'')+'\u2026';}
+function wrapName(s){if(s.length<=19)return [s];const w=s.split(' ');let l1='';let i=0;
+ while(i<w.length&&(l1+' '+w[i]).trim().length<=19){l1=(l1+' '+w[i]).trim();i++}
+ if(!l1){l1=s.slice(0,18)+'\u2026';return [l1]}
+ let l2=w.slice(i).join(' ');if(l2.length>20)l2=l2.slice(0,19)+'\u2026';return [l1,l2];}
+const NS='http://www.w3.org/2000/svg';
+function el(t,at,txt){const e=document.createElementNS(NS,t);for(const k in at)e.setAttribute(k,at[k]);if(txt!=null)e.textContent=txt;return e;}
+function matches(a,q){if(!q)return false;q=q.toLowerCase();const p=P[a];if(!p)return false;
+ return [p.name,p.place,p.origin,on(p.origin),p.born,p.died].some(v=>v&&String(v).toLowerCase().includes(q));}
+
 function buildTree(rootA,missing){
   /* Ancestors only — positions filled later by layoutChart */
   let deepest=0;
