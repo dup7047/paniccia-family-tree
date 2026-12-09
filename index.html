@@ -77,6 +77,7 @@ select,input[type=search]{min-height:44px;width:100%;background:var(--panel2);co
 .ev:hover{background:var(--panel2)}
 .ev .d{flex:none;width:92px;color:var(--acc);font:600 13px var(--sans);padding-top:2px}
 .ev .k{font-size:12px;color:var(--mut)}
+#map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.85) saturate(.5)}
 #map{height:480px;border-radius:12px;border:1px solid var(--line);background:#0d1016}
 #maplist{margin-top:10px;font-size:14px;color:var(--mut)}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#171c25;color:var(--tx)}
@@ -127,7 +128,7 @@ footer{color:var(--mut);font-size:13px;margin-top:28px}
  <p class="sub">Dated events, newest first. Tap an event to jump to that person. On the map, solid dots are town-level birthplaces; faded dashed dots are region- or country-only.</p>
  <div class="two"><div id="tl"></div><div><div id="map"></div><div id="maplist"></div></div></div>
 </section>
-<footer>Only people proven deceased are shown in full. Every record is a lead until marked confirmed. Map &copy; OpenStreetMap contributors &copy; CARTO.</footer>
+<footer>Only people proven deceased are shown in full. Every record is a lead until marked confirmed. Map data &copy; OpenStreetMap contributors (tiles darkened in the browser).</footer>
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
@@ -212,7 +213,7 @@ function draw(){
 function apply(){$('vp').setAttribute('transform',`translate(${view.x},${view.y}) scale(${view.k})`);}
 function box(){const r=$('svg').getBoundingClientRect();return {W:r.width,H:r.height};}
 function fit(){const {W,H}=box();
- let k=Math.min((W-40)/tree.width,(H-40)/tree.height);k=Math.max(.6,Math.min(1.1,k));
+ let k=Math.min((W-40)/tree.width,(H-40)/tree.height);k=Math.max(W>=900?.5:.6,Math.min(1.1,k));
  const r=tree.root;view.k=k;
  view.x=tree.width*k<=W-20?(W-tree.width*k)/2:W/2-r.px*k;
  view.y=tree.height*k<=H-20?(H-tree.height*k)/2:H-16-(r.py+NH)*k;
@@ -306,7 +307,7 @@ $('maplist').innerHTML=Object.keys(byPlace).map(pl=>`<div><strong style="color:v
 function initMap(){
  if(!window.L){$('map').innerHTML='<p class="sub" style="padding:16px">The map needs an internet connection to load. Birthplaces are listed below.</p>';return;}
  const map=L.map('map',{worldCopyJump:true,scrollWheelZoom:false}).setView([42,-30],2);
- L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; OSM &copy; CARTO',subdomains:'abcd',maxZoom:12}).addTo(map);
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap contributors',maxZoom:12}).addTo(map);
  const pts=[];
  Object.keys(byPlace).forEach(pl=>{const g=D.geo[pl],ppl=byPlace[pl],town=g.level==='town',c=oc(ppl[0].origin);pts.push([g.lat,g.lon]);
   const m=L.circleMarker([g.lat,g.lon],town?{radius:10,color:c,weight:2,fillColor:c,fillOpacity:.9}:{radius:15,color:c,weight:2,dashArray:'4 4',fillColor:c,fillOpacity:.15}).addTo(map);
