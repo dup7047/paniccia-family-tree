@@ -57,6 +57,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **Other session** (not DNA), `2f1033f` 22:40: empty `DONE:` commit from the earlier Irish/NY research session. No file changes; nothing to review.
 - **DNA-M**, 12 Dec 22:41: DNA-D added; all 23andMe work moved to DNA-D.
 - **DNA-D**, 12 Dec 22:41 (`282cd08`, on its branch; folded in by DNA-M): env complete; one sign-in try, Turnstile on first load, stopped at once (1 page load). `NEEDS LOGIN: 23andMe blocked (Turnstile)`. DNA-M review: rules followed exactly; caught DNA-M's clock error.
+- **DNA-D**, 12 Dec ~22:45 (`9a19d08`, its branch): merge commit whose conflict resolution used an older `main` and would have undone `DECISIONS.md` option 0 and the STATUS clock fix. Not taken (recorded as merged with no changes). It had no new findings. **DNA-D: before your next commit, `git fetch origin && git reset --hard origin/main` on your branch (you have no unpushed work), then build on that.** All sessions: when a merge of STATUS.md conflicts, keep the `origin/main` side and re-add only your own new lines.
 
 ## Next for DNA-A
 
