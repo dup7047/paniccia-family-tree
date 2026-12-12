@@ -49,3 +49,23 @@ Same index, Italy (Lazio marriages and deaths in Rome): other Zeppieri fathers i
 **What this means for the DNA test (WP-D3 step 3):** if one of Pio's Zeppieri matches descends from Alfredo Zeppieri and Maria Mizzoni, that match traces back to Vincenzo Zeppieri x Filomena Valeri, not to #18 x #19. The shared DNA could come through Zeppieri (Giacomo and Ambrogio could be brothers or cousins; not known), through Paniccia (Filomena's mother, Pietro's mother #37, and the Paniccia line of #8), or through both. So such a match on its own is **not** evidence for or against #18/#19. To place it, the next step is to see whether it appears in the Parente cousins' shared-match lists (Umberto side), then compare it with matches that have Paniccia but no Zeppieri ancestry.
 
 Note: Registro 318 (Nati 1898) stops at act 264 (16 Jun 1898). The rest of 1898 is in "Registro 319, suppl. 2". An earlier note said 1898 had no Z block in its index; the index is probably at the end of Reg. 319, which has not been checked yet.
+
+### Children of #18 Pietro Zeppieri x #19 Elisabetta Cervoni (Veroli Nati, Antenati)
+
+The Veroli birth indexes for 1891, 1893 and 1895 give each child with the father's first name ("Remo di Pietro"). Every "di Pietro" entry is checked against the act, because a second Pietro Zeppieri (x Rosa Pigliacelli) was also having children in these years.
+
+| Year, act | Child | Born | What the act says | Descendants possible? |
+|---|---|---|---|---|
+| 1891, act 250 (Reg. 306, p. 173) | Francesco | 2 Jun 1891, house in "Le Rovole" no. 62 | mother Elisabetta Cervoni, 21, daughter of Angelo and Salomè Cervoni; father Pietro, son of the late Ambrogio. Declarant **Maria Paniccia, 52, widow of Ambrogio Zeppieri**, who was at the birth. Margin: died 25 Jun 1892 (Morti act 117) | No |
+| 1893, act 43 (Reg. 309, ark an_ua36009448, p. 32) | Ettore | 23 Jan 1893, Rovole | father Pietro Zeppieri, 26, contadino, son of the late Ambrogio and Maria Paniccia; mother Elisabetta Cervoni, daughter of Angelo and Salomè Cervoni. "che non è vivo": not alive when registered | No |
+| 1894 | — | — | Reg. 311 is water-damaged and has no index; not yet paged through | open |
+| 1895, act 60 | Remo "di Pietro" | early 1895 | act being read | open |
+| 1896, act 445 | Salomè (index gives no father) | late 1896 | act being read; the name repeats #19's mother | open |
+| 1897, act 314 | Egeziaca | 30 Jun 1897 | already on the site (55% match to #9) | — |
+
+Other Zeppieri emigrants placed by the same indexes (none is a sibling of #9):
+- Enrico Angelo Antonio, 1891 act 282, son of **Flaminio**. He is probably the Enrico b. 2 Jul 1891 who was naturalized in Queens in 1946.
+- Giacomo, 1895 act 270, son of **Vincenzo**. He is probably James b. 7 Jul 1895, Oneida Co., NY, and so a brother of Alfredo (1898).
+- Biagio, son of **Giuseppe** (1893 index, act 33).
+
+**Facts gained about #37 Maria Paniccia:** she was 52 in June 1891 (born about 1839), Ambrogio's widow, and she acted as the attendant at her grandson's birth.
