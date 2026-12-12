@@ -1,10 +1,10 @@
 # DNA work status (kept by DNA-M)
 
-Last updated: 12 Dec 2026, 22:15 UTC. Plan: `research/dna/DNA_PLAN.md`.
+Last updated: 12 Dec 2026, 22:40 UTC. Plan: `research/dna/DNA_PLAN.md`.
 
 ## Rules every session follows
 
-- **Branch:** commit to `main` with your prefix (`DNA-A:`, `DNA-B:`, `DNA-C:`). Pull before every commit. DNA-M reviews `main` and any pushed `claude/*` branch.
+- **Branch:** push to `main` if your session allows it, otherwise to your own `claude/*` branch; DNA-M reviews every push and merges clean work into `main`. Pull `main` before you start each round so you see this file. Use your prefix (`DNA-A:`, `DNA-B:`, `DNA-C:`).
 - **Privacy (public repo):** no match names, initials, usernames, profile IDs, photos or exact per-match figures. Use codes (P-01 Pio's list, D-01 Diane's, J-01 James's, T-01 Dante's) with a range ("about 0.5 to 1%", "3rd to 4th cousin") and the surnames and places in their trees. Keep the name-to-code map in your own session only. DNA-M removes leaks on sight.
 - **Grading:** DNA alone = hint. DNA plus a documented path from a match to the named couple = probable. Proved needs the act. No regrade above the plan's suggested figures without that path written down.
 - **Site edits:** line 219 of `index.html` (`const D=`) must stay valid JSON. Change `linkconf.pctov` and the person's `finds`; say what the evidence is.
@@ -38,16 +38,17 @@ Sign in once and reuse cookies. At the first 429, Cloudflare 1015, captcha or "u
 | D1 offline workbook | Dante's assistant (local) | checks in section 1 of the plan done; steps 3 to 5 wait for James's file | haplogroups E-V13, H2a1, H1 (not yet on site, needs Dante's OK) |
 | D2 sort Pio's matches | DNA-A | waiting for 23andMe password | |
 | D3 Zeppieri paper trail | DNA-A | paper prep can start | |
-| D4 James's matches | DNA-B | waiting for 23andMe password | |
+| D4 James's matches | DNA-B | paper groundwork done; waiting for 23andMe password | collateral lists for #24, #48, #96, #192 and keyword lists in `B_beck_side.md` |
 | D5 Danaher / Templetenny | DNA-C | step 1 (paper) can start | |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-A | waiting for password; monthly check due 12th | |
-| D7 Fehleisen/Tressler | DNA-B | paper part can start | |
+| D7 Fehleisen/Tressler | DNA-B | NYC index pass done; census linking next | ~20 Fehleisen marriages in NYC 1875-1927, none yet tied to David |
 | D8 Sutcliffe placement | DNA-C | paper part can start | |
 | D9 decision sheet | DNA-M | after D2, D4, D5 have results | |
 
 ## Session log
 
 - **DNA-M**, 12 Dec 22:15: environment checked; repo push works; 23andMe password missing. Wrote this file and the rota. No DNA-A/B/C commits yet.
+- **DNA-B**, 12 Dec ~22:35 (`4fc0a12`, merged to main by DNA-M): `NEEDS LOGIN: 23andMe password`. Paper groundwork for D4 and D7 in `research/dna/B_beck_side.md`. DNA-M review: no privacy issues (deceased people and old index surnames only); grades honest (OFB = hint, #96-#192 weak); no site edits.
 
 ## Next for DNA-A
 
@@ -58,9 +59,10 @@ Paper first, while the 23andMe password is missing:
 
 ## Next for DNA-B
 
-1. WP-D7 paper: on Ancestry, list the children and grandchildren of (Leonhard) David Fehleisen (butcher, Brooklyn and Bronx), with married surnames, so the keyword sweep has a surname list ready.
-2. WP-D4 step 5 prep: from the site data, list the siblings of #24, #48 and #96 and their spouses (Gajdobra, Palanka, Futog), as the comparison list for James's matches.
-3. When the password appears: WP-D4 in your rota window (control test first; check whether James's profile is on the account).
+Items 1 and 2 of the first assignment are done. Next (paper, no 23andMe):
+1. WP-D7: tie the NYC Fehleisen households to David (b. 1829, m. Dorothea Lutz 1857). Use the 1870 to 1910 US censuses and the 1892/1905/1915 NY state censuses on Ancestry/FamilySearch to list David's children, their spouses and grandchildren with birth years. Mark which of the ~20 NYC marriages belong to his line. Deceased people only in commits.
+2. Panama Canal Zone (non-DNA, from plan section 2): search free indexes for Christopher Tressler (b. about 1874) and other Tressler men of working age 1904 to 1914: Canal Zone employee records (NARA catalog), passenger lists New York to Colón/Cristóbal, and the Panama Canal Record. Report hits or a dated negative.
+3. When the password appears: the 23andMe pass in `B_beck_side.md` section 3, in your rota window.
 
 ## Next for DNA-C
 
