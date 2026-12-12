@@ -29,7 +29,7 @@ Last updated: 13 Dec 2026, 00:00 UTC. Plan: `research/dna/DNA_PLAN.md`.
 | FamilySearch gave DNA-C a 429 at 22:10. All sessions: at most 1 FamilySearch search per 10 minutes, and stop for 1 hour at any 429 | 12 Dec 22:10 | |
 | NLI parish registers and irishgenealogy.ie behind Cloudflare bot checks; National Archives of Ireland census/tithe site not answering (DNA-C). FamilySearch's "Ireland, Catholic Parish Registers" index is the substitute | 12 Dec 22:00 | Templetenny images cannot be re-read |
 | Ancestry sign-in blocked by Cloudflare ("Browser Validation, Error 54") from the cloud servers (DNA-A, 23:15). Do not work around it. Use FamilySearch (count your views), Antenati, NYC Open Data, NLI registers, irishgenealogy.ie instead | 12 Dec 23:15 | Ontario/Canadian arrivals and Ancestry-only censuses unreachable |
-| FamilySearch views used today (all sessions, cap 40): DNA-A 2, DNA-B ~6, DNA-C 4, total ~12 | 12 Dec | Log your count in each commit |
+| FamilySearch views used today (all sessions, cap 40; DNA-D 6): DNA-A 2, DNA-B ~6, DNA-C 4, total ~12 | 12 Dec | Log your count in each commit |
 | James Beck's raw file not yet available (requested 10 Dec, up to 30 days) | 10 Dec | WP-D1 steps 3 to 5 (local, not a session) |
 
 ## Package board
@@ -58,6 +58,7 @@ Last updated: 13 Dec 2026, 00:00 UTC. Plan: `research/dna/DNA_PLAN.md`.
 - **Other session** (not DNA), `2f1033f` 22:40: empty `DONE:` commit from the earlier Irish/NY research session. No file changes; nothing to review.
 - **DNA-M**, 13 Dec 00:00: DNA-D added; all 23andMe work moved to DNA-D.
 - **DNA-D**, 12 Dec 22:41 UTC server clock (`DNA-D: NEEDS LOGIN`): env names checked (username, password, TOTP secret all set). One sign-in try: Turnstile on the first load; stopped at once. Now on paper work: Venezuela records route for #4 Umberto (WP-D6 paper part).
+- **DNA-D**, 12 Dec ~23:40 UTC server clock: WP-D6 records side for #4's Venezuela years (`D_matches.md`). FamilySearch (6 views): about 100 Paniccia entries in Venezuela (pre-war Lara group in Duaca/Barquisimeto with Colagiacomo, Testani, Fiacco; later Caracas/Valencia group), **none is #4 and none names a father Umberto Paniccia**. Dated negative added to #4's finds (`unverified`, no % change). New sweep keywords: Duaca, Barquisimeto, Lara, Colagiacomo, Testani, Fiacco. CISEI has no 1950s Venezuela coverage.
 
 ## Next for DNA-A
 
