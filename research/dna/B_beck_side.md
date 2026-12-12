@@ -35,9 +35,20 @@ Target: a match on Diane's mother's side who descends from #57 Margaret's likely
 
 **Free NYC index check (NYC Open Data, historical vital records indexes, 12 Dec 2026).** Fehleisen and its spellings (Fehliesen, Fehleison, Fehlesen, Fehleiser, Fehleinsen, Fehlleiser) appear in Brooklyn, Manhattan and the Bronx from 1866 on: about 20 marriages (1875 to 1927), 7 births (1881 to 1909) and about 20 deaths (1870 to 1948). There were clearly several Fehleisen households in New York, not only David's. Spouse surnames in those marriages: Heller, Spash, Martin, Stahl, Boll, Hoffman, Dambmann, Fitzpatrick, Hamberger, Voege, Keiderling, Kloppenburg, Igangold, Maurev (Maurer?), Wolf, Ortmann, Humphrey, Muller. **None of these is tied to David or to #57 yet.** They are a search list for match trees, nothing more.
 
+**FamilySearch NYC marriage index (12 Dec 2026, about 6 views): parents are indexed, and two lines tie to #114 x #115.**
+
+| Line | Index evidence | Descendant surnames to search for |
+|---|---|---|
+| **Johann (John) Fehleisen, b. c. 1842, likely brother of #57 (new)** | m. Rosine Kurz, Brooklyn, 1 May 1873; parents **David Fehleisen and Maria C. Gerst** (= #114, #115). Children: John b. c. 1875 (m. Mathilda Wolff 1915), Rosalie Marie Caroline b. c. 1884 (m. Frederick August Voege 1906) | Kurz/Kurtz, Wolff, Voege |
+| David Fehleisen, b. 1829, likely brother (already on the site) | as father with Caroline Lutz: Wilhelmine b. c. 1862 (m. Carl Hoffman 1895, then Friedrich Sinzinger 1896), Albert b. c. 1868 (m. Louisa Dambmann 1898; daughter Ida m. Frank De Mary 1925), Pauline b. c. 1873 (m. Adolph Boll 1893) | Lutz, Hoffman, Sinzinger, Dambmann, De Mary, Boll |
+| Rosina, b. c. 1848 "Oeshlingen", parents David Fehleisen and **Barbara Vogel** | m. George Spath, Manhattan, 1875. Half-sister of #57 only if #114 remarried. **Possible** | Spath |
+| Not ours as far as the index shows | Michael x Margaretha Schauffler (Göppingen), Michael x Margaretha Lutz, Matthias x Caroline Weiss, William x Marie Kaiser, Albert x Eva Korb | (leave aside) |
+
+Johann's marriage index gives no birthplace and the image was not seen, so he goes on the site as a **likely** collateral sibling of #57. Two Brooklyn sons of a David x Gerst couple living where #57 lived support the Ötlingen identification of #114/#115. They do not prove it, so no percentage was changed. The NYC certificate image site (a860-historicalvitalrecords) returned an Akamai 403, so I stopped trying it.
+
 Other leads already on the site: the Zion German Evangelical Lutheran Church, Brooklyn, baptisms 1862 to 1876 of Fehleisen children (parents not shown in the index); Johann Wilhelm Fehleisen (b. 1834), likely younger brother, to New York 1854.
 
-**Keyword list for Diane's list:** Fehleisen, Fehliesen, Felleisen, Gerst, Lutz, Merz, Tressler, Trissler, Trißler, Kirchheim, Ötlingen, Nürtingen, Württemberg, Karlsruhe, Glöckler, Brandt, Metz, Schieren.
+**Keyword list for Diane's list:** Fehleisen, Fehliesen, Felleisen, Gerst, Lutz, Kurz, Voege, Wolff, Hoffman, Sinzinger, Dambmann, Boll, Spath, Merz, Tressler, Trissler, Trißler, Kirchheim, Ötlingen, Nürtingen, Württemberg, Karlsruhe, Glöckler, Brandt, Metz, Schieren.
 
 **Grading rule:** a match plus a documented path to David Fehleisen (or another child of #114 x #115) supports #57 to #114/#115 at **probable**. No hit is not a negative.
 
