@@ -19,5 +19,7 @@ Hierarchy: https://adatbazisokonline.mnl.gov.hu/adatbazis/az-1828-evi-orszagos-o
 
 - **Hodschag (Hódság 36), 38 images, 334 rows (taken 21 Jul 1828):** no clear Beck. One uncertain row: p.10 r.90 'Andr: Breck' (possibly 'Beeck'), colonus, 1 person 18-60; low-medium as Beck. No Thomas or Abel. Look-alikes ruled out: Bessel (r.70), Resch (r.153/172/212/334), Kreps (r.251), Pötz (r.268). This suggests the tree-148 Hodschag Becks (Johann b. c.1712 family) had died out or left Hodschag as heads of household by 1828 (weak; the list counts only heads and adults 18-60).
 
+- **Bukin (18; 304 rows) and Parabuty/Parabutsch (72; 431 rows):** no Beck/Böck/Bek/Peck/Beeck, no Thomas, no Abel as surnames (subagent read, crops checked by zoom). Only Bekker (= Becker, a different surname): Bukin p.8 r.64 Fried.; Parabutsch r.288 Joannes, r.317 Matthias, r.383 Melchior, r.421 Josephus. So in 1828 there was no Beck household in Bukin, Parabutsch, Hodschag (except the uncertain 'Breck/Beeck') or Futog; the only Andreas Beck found is at Teuto-Palánka.
+
 ## 3. Status
 MNL free sources for Beck are now exhausted. Everything pre-1826 (Joseph's 1781 marriage and 1799 burial; Hodschag 1758-65 baptisms) needs the Serbian parish or diocesan originals, or the printed Ortssippenbücher (paid; not bought).
