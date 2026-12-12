@@ -21,12 +21,22 @@ Public file. Matches would appear here by code only (P-xx Pio, D-xx Diane, J-xx 
 
 Goal: find a records route for the family memory that #4 Umberto (b. Veroli 6 Feb 1924) worked in Venezuela, probably Caracas, between about 1948 and 1968, and for the rumor of a second family there. Living people are not named below.
 
-**FamilySearch, 12 Dec 2026 (DNA-D, server clock).** Views used: 1 unsigned (no results shown; does not count as a real search) + searches listed here.
+**FamilySearch, 12 Dec 2026 (DNA-D, server clock).** Views used by DNA-D today: 6 (1 unsigned with no results, 5 searches below), at least 10 minutes apart; no 429.
 
 | # | Search | Result |
 |---|---|---|
 | 1 | Surname Paniccia, any place Venezuela (fuzzy place), 100 per page, page 1 of 12 | 1,111 hits overall; **94 of the first 100 are real Paniccia records with a Venezuela event.** Collections: Venezuela Civil Registration 1843-2021; Catholic Church Records of the archdioceses of Caracas, Valencia and Barquisimeto. None names an Umberto Paniccia of the right age |
 | 2 | Umberto Paniccia, born 1923 to 1925, anywhere | 390 hits. #4 appears only in the US death index (b. 6 Feb 1924, d. 21 Feb 2009). The other Umberto Paniccias are the Schenectady man b. 1925 in Veroli (already excluded on the site; arrival 1947, d. 2022) and men with other wives. **No Venezuela record for #4** |
+| 3 | Father Umberto Paniccia, any Venezuela place, no principal surname | Rejected by FamilySearch ("add a last name"); counted as a view |
+| 4 | Surname Paniccia, any place exactly Duaca, Lara | 14 hits, all the Lara group above; no Italian comune stated |
+| 5 | Surname Paniccia, father Umberto Paniccia, anywhere | The father-Umberto hits are US families of other Umbertos (Virginia, Schenectady and others). **No Venezuelan record names a father Umberto Paniccia.** Below them come records with the father's given name blank, including the Caracas lead below |
+
+**Result (dated negative, index only):** no trace of #4 in the Venezuelan indexes, and no child recorded there with a father Umberto Paniccia. This does not disprove the family memory: a temporary worker who left no birth, marriage or death in Venezuela would not appear, and the indexes are incomplete. Added to #4's finds on the site as `unverified` (no % change).
+
+**Hand-offs:**
+- For the 23andMe sweep (whoever does it, WP-D6 and WP-D2): add the keywords **Duaca, Barquisimeto, Lara, Colagiacomo, Testani, Fiacco** next to Venezuela, Caracas, La Guaira, Valencia, Maracay. A Pio match with Lara ancestry is most likely the pre-war Paniccia group, a distant cousin line, **not** a second family of Umberto.
+- DNA-A (paper): the Lara group's Italian comune is unknown. Testani and Fiacco are Ciociaria surnames, and an earlier Ancestry note on #4 mentions a 1956 Testani arrival with an Angela Paniccia. If the Lara Paniccias came from Veroli, they may be the source of some unexplained Paniccia matches on Pio's list. Low priority.
+- Next records step for the Venezuela years (not online): the Comune di Veroli residence history ("certificato storico di residenza") for #4, and Italian consular or passport records. Those need a request by Dante; nothing was sent.
 
 What page 1 of search 1 shows (deceased people and family groups only):
 
