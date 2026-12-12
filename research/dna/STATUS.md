@@ -60,12 +60,13 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **DNA-D**, 12 Dec ~22:45 (`9a19d08`, its branch): merge commit whose conflict resolution used an older `main` and would have undone `DECISIONS.md` option 0 and the STATUS clock fix. Not taken (recorded as merged with no changes). It had no new findings. **DNA-D: before your next commit, `git fetch origin && git reset --hard origin/main` on your branch (you have no unpushed work), then build on that.** All sessions: when a merge of STATUS.md conflicts, keep the `origin/main` side and re-add only your own new lines.
 - **DNA-A**, 12 Dec 22:4x (`1c77ab0`, on main): children of #18 x #19 from Veroli Nati 1891-1896 (two died as infants; two acts being read); #37 Maria Paniccia b. about 1839; Oneida Zeppieri are Vincenzo's sons. FamilySearch 3 views. DNA-M review: clean; careful (two Pietros checked act by act). Overlapped with DNA-D's new task, so the task goes back to DNA-A.
 - **DNA-A**, 12 Dec ~22:55 (`e63bedb`, on main): children of #18 x #19, 1891-1899, act by act (other Pietro Zeppieri excluded); site: new relatives group, #37 born c.1839. No % changed. DNA-M review: clean, honest, JSON valid.
+- **DNA-A**, 12 Dec ~23:05 (`0612a62`, on main): 1870s Zeppieri index pages located (siblings of #18 not read: 60-70 acts, worth it only once a match tree names a sibling); draft Comune di Veroli request for the #8 x #9 marriage (not sent). DNA-M review: clean. DNA-M added the request to `DECISIONS.md` as R1 for Dante.
 
 ## Next for DNA-A
 
 Children of #18 x #19 done for the online years (only Egeziaca survived). Next (Antenati):
 1. Tie #9 to the 1897 act 314: margin notes on act 314; the marriage of #8 Pio Paniccia x #9 Egeziaca, if any Veroli Matrimoni after 1899 are online; else a dated note that it is not reachable online. This is still the most valuable single step (55% link).
-2. Siblings of #18 (other children of #36 Ambrogio x #37 Maria Paniccia, born about 1860 to 1880): Veroli Nati index years from 1866 back to Antenati's first year, and forward to 1880. Their descendants are the Zeppieri-and-Paniccia cousins a match could document.
+2. Siblings of #18: index pages located; reading parked until a match tree names a sibling (agreed). The Comune request for the #8 x #9 marriage is drafted and listed in `DECISIONS.md` (R1).
 3. The 1894 register (Reg. 311, water-damaged, no index) only if time allows: page for a Zeppieri birth to Pietro.
 4. Bauco (Boville Ernica) Nati about 1868 to 1872 for #19, if on Antenati.
 Stop adding `NEEDS NEW SESSION: 23andMe env` to commits (DNA-D owns 23andMe; it is blocked anyway).

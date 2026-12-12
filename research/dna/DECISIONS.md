@@ -32,6 +32,14 @@ DNA-M view: **0b** is the best balance; 0a if you prefer nothing to leave your c
 
 Not recommended: uploading Dante's own file anywhere (adds nothing beyond his parents); health interpretation sites; LivingDNA.
 
+## 1b. Record requests (paper, not DNA; need your OK to send)
+
+| # | Request | What it settles | Cost | Draft |
+|---|---|---|---|---|
+| R1 | Comune di Veroli, Stato Civile: full copy (or extract with parents) of the marriage of #8 Pio Paniccia x #9 Egeziaca Zeppieri, about 1920 to 1924 | Whether #9 is the Egeziaca born 30 Jun 1897 to #18 Pietro Zeppieri x #19 Elisabetta Cervoni. Today 55%; the act naming her parents would make it probable or proved, and lift #18, #19, #36 to #39 with it | Usually free or a small fee/stamp (**unconfirmed**) | Italian draft in `A_paniccia_side.md` ("Strongest paper step for #9"); you add name, address and ID |
+
+**DNA-M view: yes to R1.** It is the single most valuable paper step on the Paniccia side, and it needs no DNA access.
+
 ## 2. Message templates (generic; fill in privately)
 
 Rules: send from your own account only after you say yes; never paste DNA figures from other people; one message, one follow-up after a month at most.
