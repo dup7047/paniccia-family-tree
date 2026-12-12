@@ -1,6 +1,6 @@
 # DNA work status (kept by DNA-M)
 
-Last updated: 12 Dec 2026, 22:48 UTC. Plan: `research/dna/DNA_PLAN.md`.
+Last updated: 12 Dec 2026, 22:55 UTC. Plan: `research/dna/DNA_PLAN.md`.
 
 ## Rules every session follows
 
@@ -37,7 +37,7 @@ Sign in once and reuse cookies. At the first 429, Cloudflare 1015, captcha or "u
 |---|---|---|---|
 | D1 offline workbook | Dante's assistant (local) | checks in section 1 of the plan done; steps 3 to 5 wait for James's file | haplogroups E-V13, H2a1, H1 (not yet on site, needs Dante's OK) |
 | D2 sort Pio's matches | DNA-A | waiting for 23andMe password | |
-| D3 Zeppieri paper trail | DNA-A | paper prep can start | |
+| D3 Zeppieri paper trail | DNA-A | in progress (Antenati Veroli) | log in `A_paniccia_side.md` |
 | D4 James's matches | DNA-B | paper groundwork done; waiting for 23andMe password | collateral lists for #24, #48, #96, #192 and keyword lists in `B_beck_side.md` |
 | D5 Danaher / Templetenny | DNA-C | step 1 (paper) can start | |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-A | waiting for password; monthly check due 12th | |
@@ -49,6 +49,7 @@ Sign in once and reuse cookies. At the first 429, Cloudflare 1015, captcha or "u
 
 - **DNA-M**, 12 Dec 22:15: environment checked; repo push works; 23andMe password missing. Wrote this file and the rota. No DNA-A/B/C commits yet.
 - **DNA-B**, 12 Dec ~22:35 (`4fc0a12`, merged to main by DNA-M): `NEEDS LOGIN: 23andMe password`. Paper groundwork for D4 and D7 in `research/dna/B_beck_side.md`. DNA-M review: no privacy issues (deceased people and old index surnames only); grades honest (OFB = hint, #96-#192 weak); no site edits.
+- **DNA-A**, 12 Dec ~22:52 (`011d42e`, on main): session log started in `research/dna/A_paniccia_side.md`; `NEEDS NEW SESSION: 23andMe env`; working WP-D3 on Antenati. DNA-M review: clean.
 
 ## Next for DNA-A
 
