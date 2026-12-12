@@ -21,5 +21,7 @@ Hierarchy: https://adatbazisokonline.mnl.gov.hu/adatbazis/az-1828-evi-orszagos-o
 
 - **Bukin (18; 304 rows) and Parabuty/Parabutsch (72; 431 rows):** no Beck/Böck/Bek/Peck/Beeck, no Thomas, no Abel as surnames (subagent read, crops checked by zoom). Only Bekker (= Becker, a different surname): Bukin p.8 r.64 Fried.; Parabutsch r.288 Joannes, r.317 Matthias, r.383 Melchior, r.421 Josephus. So in 1828 there was no Beck household in Bukin, Parabutsch, Hodschag (except the uncertain 'Breck/Beeck') or Futog; the only Andreas Beck found is at Teuto-Palánka.
 
+- **Apatin (3.a/3.b; 893 rows):** no Beck/Böck/Bek/Peck/Beeck, Thomas or Abel surnames. One variant: 3.b p.7 r.518 'Simon: Back' (inquilinus, 1 son 18+), medium-high reading; possibly a Bäck/Beck variant (cf. Niclas Beck to Apatin 1765). About 10 Becker/Decker households (3.a r.86, 87, 89, 96, 118, 156, 194, 273, 444; 3.b r.795), a different surname.
+
 ## 3. Status
 MNL free sources for Beck are now exhausted. Everything pre-1826 (Joseph's 1781 marriage and 1799 burial; Hodschag 1758-65 baptisms) needs the Serbian parish or diocesan originals, or the printed Ortssippenbücher (paid; not bought).
