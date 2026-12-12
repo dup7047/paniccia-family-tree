@@ -72,6 +72,21 @@ Free NYC index checks today (GGG grooms and brides, all boroughs):
 
 Placing the match needs the match's own family tree or shared-match list (23andMe), so WP-D8 stays open.
 
+## 2b. Panama Canal Zone: Moore, Mansfield and Sutcliffe men (STATUS item 3)
+
+Searched the full OCR text of **The Canal Record, vols 1 to 9 (Sep 1907 to Aug 1916)** from archive.org (the same nine volumes DNA-B used), 12 Dec 2026, about 23:45 UTC. Targets: Ellen (Moore) Mansfield's brothers Andrew (b. about 1870), Thomas Francis (1871), John (1873), Joseph (1875/76), Dennis, William (1879), Redmond (1881), Richard (about 1884); Charles P. Mansfield's brothers (William d. 1900; Robert b. about 1876); the Sutcliffe sons Alfred, Christopher, Joseph and Morris; also Gerke and Danaher.
+
+| Name in the Canal Record | Where | Assessment |
+|---|---|---|
+| Moore, Joseph (service list, entered 14 Feb) | vols 4, 6 and 8 (yearly anniversary list) | Name fits Ellen's brother Joseph only by name. In June 1905 that Joseph was at home in Manhattan (NY State census), which neither fits nor rules out later Zone service. **Unlinked** |
+| Moore, William J (service list, entered 14 Nov); Moore, John J. C. (entered 3 Aug) | vols 4, 6 | Common names; no middle initials known for our William or John. **Unlinked** |
+| Other Moores (W. W., Wm. R., F. E., Frank E., Geo. W., John W., Joseph R., George, a labourer John Moore) | various | None matches our given names closely enough to follow |
+| Mansfield: J. S. / Julius S., Henry C. (clerk, long service), "J. Mansfield" (letter list) | vols 1, 2, 3, 5, 9 | Not Charles, William or Robert. **Not ours on present evidence** |
+| Sutcliffe, John W. (service list) | vol 4 | No John among #58's sons. **Not ours** |
+| Gerke, Danaher (any spelling) | | **No hit** |
+
+**Result: dated negative (12 Dec 2026) for the printed Canal Record**, with Joseph Moore as the only name worth a look if a personnel file route (NARA RG 185) ever opens. The Canal Record does not list every employee, so this is not a full negative for Panama.
+
 ## 3. Open items for the next session with 23andMe access
 
 1. Sweep Diane's list with the WP-D5 keywords **plus Dunlea, Dunleavy, Kilbeheny, Galtee, Kilnamona, Kiltankin, Clogheen and Newcastle**.
