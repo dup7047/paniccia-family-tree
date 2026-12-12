@@ -28,7 +28,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 | FamilySearch gave DNA-C a 429 at 22:10. All sessions: at most 1 FamilySearch search per 10 minutes, and stop for 1 hour at any 429 | 12 Dec 22:10 | |
 | NLI parish registers and irishgenealogy.ie behind Cloudflare bot checks; National Archives of Ireland census/tithe site not answering (DNA-C). FamilySearch's "Ireland, Catholic Parish Registers" index is the substitute | 12 Dec 22:00 | Templetenny images cannot be re-read |
 | Ancestry sign-in blocked by Cloudflare ("Browser Validation, Error 54") from the cloud servers (DNA-A, 22:16). Do not work around it. Use FamilySearch (count your views), Antenati, NYC Open Data, NLI registers, irishgenealogy.ie instead | 12 Dec 22:16 | Ontario/Canadian arrivals and Ancestry-only censuses unreachable |
-| FamilySearch views used today (all sessions, cap 40): DNA-A 2, DNA-B ~6, DNA-C 4, total ~12 | 12 Dec | Log your count in each commit |
+| FamilySearch views used today (all sessions, cap 40): DNA-A 4, DNA-B ~6, DNA-C 4, DNA-D ~2, total ~16 | 12 Dec | Log your count in each commit |
 | James Beck's raw file not yet available (requested 10 Dec, up to 30 days) | 10 Dec | WP-D1 steps 3 to 5 (local, not a session) |
 
 ## Package board
@@ -63,6 +63,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **DNA-A**, 12 Dec ~23:05 (`0612a62`, on main): 1870s Zeppieri index pages located (siblings of #18 not read: 60-70 acts, worth it only once a match tree names a sibling); draft Comune di Veroli request for the #8 x #9 marriage (not sent). DNA-M review: clean. DNA-M added the request to `DECISIONS.md` as R1 for Dante.
 - **Other session** (Beck, not DNA), `2932eda`: MNL register coverage and 1828 conscription (Andreas Bek at Teuto-Palánka). DNA-M glance: clean.
 - **DNA-D**, 12 Dec ~23:15 (`316040e`, its branch, merged by DNA-M; branch was reset as asked): `D_matches.md` with the Turnstile blocker and routes; Venezuela records pass for #4 (FamilySearch). DNA-M review: careful work; **one privacy fix**: the line on a privately held Caracas lead gave a living man's birth decade, marriage decade and mother's surname; trimmed to a pointer. (The original wording remains in DNA-D's branch history; not rewritten.)
+- **DNA-A**, 12 Dec ~23:25 (`fe03067`, on main): WP-D3 summary table; Bauco inventory (22 registers; #19 born before the first online year); 1871 Cervoni births and a Bauco Pietro Zeppieri (not #18) noted. DNA-M review: clean; grades honest.
 
 ## Next for DNA-A
 
@@ -70,7 +71,7 @@ Children of #18 x #19 done for the online years (only Egeziaca survived). Next (
 1. Tie #9 to the 1897 act 314: margin notes on act 314; the marriage of #8 Pio Paniccia x #9 Egeziaca, if any Veroli Matrimoni after 1899 are online; else a dated note that it is not reachable online. This is still the most valuable single step (55% link).
 2. Siblings of #18: index pages located; reading parked until a match tree names a sibling (agreed). The Comune request for the #8 x #9 marriage is drafted and listed in `DECISIONS.md` (R1).
 3. The 1894 register (Reg. 311, water-damaged, no index) only if time allows: page for a Zeppieri birth to Pietro.
-4. Bauco (Boville Ernica) Nati about 1868 to 1872 for #19, if on Antenati.
+4. Bauco: read the five 1871 Cervoni births (acts 27, 41, 69, 112, 117) for a child of Angelo x Salomè, and the Morti 1877, 1879, 1891 for #38 Angelo or #39 Salomè (Salomè's maiden name would settle the [?] in the 1890 act). Small, finite; then write DONE: DNA-A if nothing else is open.
 Stop adding `NEEDS NEW SESSION: 23andMe env` to commits (DNA-D owns 23andMe; it is blocked anyway).
 
 ## Next for DNA-B
