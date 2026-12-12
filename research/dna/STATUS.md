@@ -1,6 +1,6 @@
 # DNA work status (kept by DNA-M)
 
-Last updated: 12 Dec 2026, 22:40 UTC. Plan: `research/dna/DNA_PLAN.md`.
+Last updated: 12 Dec 2026, 22:48 UTC. Plan: `research/dna/DNA_PLAN.md`.
 
 ## Rules every session follows
 
@@ -27,7 +27,7 @@ Sign in once and reuse cookies. At the first 429, Cloudflare 1015, captcha or "u
 
 | Blocker | Since | Effect |
 |---|---|---|
-| `TWENTYTHREEANDME_PASSWORD` not set in the cloud environment (username and TOTP secret are set) | 12 Dec 22:10 | All match-list work (WP-D2, D4, D5 steps 2 to 4, D6, D7 keyword part) waits. Do paper work first, as assigned below |
+| `TWENTYTHREEANDME_PASSWORD` was added to the environment about 22:45, but running sessions do not see it (env loads only at session start). DNA-M checked 22:47: not visible. Each session: check (names only); if missing, put `NEEDS NEW SESSION: 23andMe env` in your next commit and keep to paper work. A replacement session should read this file first and take over that session's prefix and packages | 12 Dec 22:10 | All match-list work (WP-D2, D4, D5 steps 2 to 4, D6, D7 keyword part) waits. Do paper work first, as assigned below |
 | The plan's "local notes" on matches and the saved Templetenny and Veroli images are on Dante's machine, not in the repo | 12 Dec | Sessions rebuild what they need from 23andMe and public sites; do not ask for raw files |
 | James Beck's raw file not yet available (requested 10 Dec, up to 30 days) | 10 Dec | WP-D1 steps 3 to 5 (local, not a session) |
 
