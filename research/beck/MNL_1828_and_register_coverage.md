@@ -17,5 +17,7 @@ Hierarchy: https://adatbazisokonline.mnl.gov.hu/adatbazis/az-1828-evi-orszagos-o
 - **Bogáros (Torontál 12):** no Langenecker or Fischer (rows 1-336), consistent with the Langeneckers moving from Militics to Bogáros between 1828 and 1835. Schmid rows only.
 - **Gajdobra:** not listed under its own name in the Bács-Bodrog 1828 hierarchy (checked: no Gajdobra/Szépliget entry). Hodschag (36) exists; not yet read for Beck.
 
-## 3. Next free step from here
-Read Hodschag (Hódság 36) 1828 for Beck households (context for the tree-148 Hodschag Beck family). Everything pre-1826 needs the Serbian parish/diocesan originals.
+- **Hodschag (Hódság 36), 38 images, 334 rows (taken 21 Jul 1828):** no clear Beck. One uncertain row: p.10 r.90 'Andr: Breck' (possibly 'Beeck'), colonus, 1 person 18-60; low-medium as Beck. No Thomas or Abel. Look-alikes ruled out: Bessel (r.70), Resch (r.153/172/212/334), Kreps (r.251), Pötz (r.268). This suggests the tree-148 Hodschag Becks (Johann b. c.1712 family) had died out or left Hodschag as heads of household by 1828 (weak; the list counts only heads and adults 18-60).
+
+## 3. Status
+MNL free sources for Beck are now exhausted. Everything pre-1826 (Joseph's 1781 marriage and 1799 burial; Hodschag 1758-65 baptisms) needs the Serbian parish or diocesan originals, or the printed Ortssippenbücher (paid; not bought).
