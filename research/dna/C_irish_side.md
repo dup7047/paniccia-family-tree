@@ -47,6 +47,20 @@ Searched every variant (Danaher, Dannaher, Danagher, Dannagher, Danahar, Dinahan
 
 FamilySearch indexes the NLI registers as "Ireland, Catholic Parish Registers, 1740-1900", so the Templetenny entries may be searchable there without the NLI site. A broad search (Alice, father Michael Danaher, mother Johanna, 1838 to 1849) returned only Limerick families (Askeaton, Croom, Ballyagran). The targeted search on Ballyporeen hit a 429 and is queued.
 
+**Round 2 (12 Dec, 23:20 to 23:30 UTC), 3 more searches, one ended in a 429:**
+
+| Search | Result |
+|---|---|
+| Any record at Ballyporeen (exact place), surname beginning D, born 1834 to 1852 | Only 1901/1911 census, civil registration, dog licences and 1848 valuation books. **No "Catholic Parish Registers" entry for Ballyporeen at all.** Dunlea is a long-lived Ballyporeen name: an Alice Dunlea b. about 1841 (Tipperary) on Main Street, Ballyporeen in 1901, and another Alice Dunlea b. about 1837 (Cork) in the 1911 household of a Michael Dunlea there |
+| Alice, Ballyporeen, born 1838 to 1848 | **429** (23:21). FamilySearch paused for an hour |
+| Dannaher, Kilbeheny, born 1830 to 1855 | Only west and central Limerick Dannahers (Askeaton, Knockaderry, Rathkeale, Shanagolden, Limerick city). **No Kilbeheny entry** |
+
+What this says, for now: the Templetenny (Ballyporeen) and Kilbeheny Catholic registers seem **not to be in FamilySearch's index**, so FamilySearch cannot stand in for the NLI images for this couple. This rests on two searches and is not certain; one more direct check (the 1840 marriage, surname Dunlea, Ballyporeen) is queued for after the pause. If that also comes back empty, WP-D5 step 1 can go no further from cloud servers: the register images have to be re-read on Dante's machine (NLI) or by a session that can pass the NLI site.
+
+The Dunlea Alices of Ballyporeen are interesting only as naming context (Alice was a name in use in the Dunlea family there). They are **not** #61: #61 was in New York by about 1865.
+
+**23andMe log (for DNA-M):** at 23:21 UTC this session loaded the 23andMe sign-in page once more (the password had become visible), waited 40 s, and saw the same Turnstile. Nothing was clicked or entered. This was after STATUS.md's 22:41 "no session opens 23andMe" rule, which this session had not yet pulled; it will not happen again. 23andMe page loads by DNA-C today: 2.
+
 ## 2. WP-D8: Sutcliffe match placement (paper part)
 
 Children of #58 Joseph Sutcliffe and #59 Elizabeth Gerke (from the site data): Alfred (b. about 1870), Christopher (1871), Christina (1873), Elizabeth A. (#29, 1875), Barbara (1877), Joseph (1879), Minnie (1880/81) and Morris (about 1889, NY).
