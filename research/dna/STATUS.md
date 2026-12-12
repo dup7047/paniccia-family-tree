@@ -28,7 +28,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 | FamilySearch gave DNA-C a 429 at 22:10. All sessions: at most 1 FamilySearch search per 10 minutes, and stop for 1 hour at any 429 | 12 Dec 22:10 | |
 | NLI parish registers and irishgenealogy.ie behind Cloudflare bot checks; National Archives of Ireland census/tithe site not answering (DNA-C). FamilySearch's "Ireland, Catholic Parish Registers" index is the substitute | 12 Dec 22:00 | Templetenny images cannot be re-read |
 | Ancestry sign-in blocked by Cloudflare ("Browser Validation, Error 54") from the cloud servers (DNA-A, 22:16). Do not work around it. Use FamilySearch (count your views), Antenati, NYC Open Data, NLI registers, irishgenealogy.ie instead | 12 Dec 22:16 | Ontario/Canadian arrivals and Ancestry-only censuses unreachable |
-| FamilySearch views used today (all sessions, cap 40): DNA-A 4, DNA-B ~6, DNA-C 4, DNA-D ~2, total ~16 | 12 Dec | Log your count in each commit |
+| FamilySearch views used today (all sessions, cap 40): DNA-A 4, DNA-B ~8, DNA-C 4, DNA-D ~2, total ~18 | 12 Dec | Log your count in each commit |
 | James Beck's raw file not yet available (requested 10 Dec, up to 30 days) | 10 Dec | WP-D1 steps 3 to 5 (local, not a session) |
 
 ## Package board
@@ -41,7 +41,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 | D4 James's matches | DNA-D (23andMe), DNA-B (paper) | paper groundwork done; waiting for DNA-D | collateral lists for #24, #48, #96, #192 and keyword lists in `B_beck_side.md` |
 | D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1 partly done (Griffith's); registers blocked | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-D (23andMe and records), DNA-A (paper) | 23andMe part blocked; Venezuela records pass done | FamilySearch: ~1,100 Paniccia records in Venezuela (Lara cluster pre-WWII; Caracas/Valencia group 1930s-60s); **no record of #4 Umberto in Venezuela**. Weak negative only |
-| D7 Fehleisen/Tressler | DNA-B (paper), DNA-D (keywords) | FamilySearch marriage index pass done; site updated | Johann (b. c. 1842, parents David x Maria C. Gerst) added as likely sibling of #57; David b. 1829's line listed; descendant surnames for the match sweep. No % changed |
+| D7 Fehleisen/Tressler | DNA-B (paper), DNA-D (keywords) | marriage, death and census index passes done; site updated | Johann (b. c. 1842, parents David x Maria C. Gerst) added as likely sibling of #57; David b. 1829's line listed; descendant surnames for the match sweep. No % changed |
 | D8 Sutcliffe placement | DNA-C (paper), DNA-D (match tree) | NYC index pass done; needs match tree | No Selbig marriage in NYC 1887-1950; no Sutcliffe x Hilton; lead: Kings 1904 Christina Sutcliffe x Burton Philbrook |
 | D9 decision sheet | DNA-M | draft: options, prices, templates done; match list waits for D2, D4, D5 | `DECISIONS.md`. Premium only for v5 samples: Pio yes, Diane and Dante (v3) no |
 
@@ -64,6 +64,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **Other session** (Beck, not DNA), `2932eda`: MNL register coverage and 1828 conscription (Andreas Bek at Teuto-Palánka). DNA-M glance: clean.
 - **DNA-D**, 12 Dec ~23:15 (`316040e`, its branch, merged by DNA-M; branch was reset as asked): `D_matches.md` with the Turnstile blocker and routes; Venezuela records pass for #4 (FamilySearch). DNA-M review: careful work; **one privacy fix**: the line on a privately held Caracas lead gave a living man's birth decade, marriage decade and mother's surname; trimmed to a pointer. (The original wording remains in DNA-D's branch history; not rewritten.)
 - **DNA-A**, 12 Dec ~23:25 (`fe03067`, on main): WP-D3 summary table; Bauco inventory (22 registers; #19 born before the first online year); 1871 Cervoni births and a Bauco Pietro Zeppieri (not #18) noted. DNA-M review: clean; grades honest.
+- **DNA-B**, 12 Dec ~23:15 (`f269941`, merged by DNA-M): Dorothea/Caroline Lutz conflict documented as unresolved; David's and Johann's children filled in; possible Johann Wilhelm x Maria Kaiser line (Oyster Bay) as a lead on #57; Panama Canal Record 1907-16 searched, **no Tressler** (dated negative; NARA catalog down). DNA-M review: clean (all born 1900 or earlier), grades honest, JSON valid; DNA-M added one missing full stop in the site text.
 
 ## Next for DNA-A
 
@@ -76,10 +77,10 @@ Stop adding `NEEDS NEW SESSION: 23andMe env` to commits (DNA-D owns 23andMe; it 
 
 ## Next for DNA-B
 
-Items 1 and 2 of the first assignment are done. Next (paper, no 23andMe):
-0. Fix the Dorothea / Caroline Lutz conflict for David b. 1829's wife (one record says which?).
-1. WP-D7: confirm Johann (b. c. 1842) in an Ötlingen baptism if the Ancestry Ötlingen collection covers 1840 to 1845; then tie the NYC Fehleisen households to David (b. 1829). Use the 1870 to 1910 US censuses and the 1892/1905/1915 NY state censuses on Ancestry/FamilySearch to list David's children, their spouses and grandchildren with birth years. Mark which of the ~20 NYC marriages belong to his line. Deceased people only in commits.
-2. Panama Canal Zone (non-DNA, from plan section 2): search free indexes for Christopher Tressler (b. about 1874) and other Tressler men of working age 1904 to 1914: Canal Zone employee records (NARA catalog), passenger lists New York to Colón/Cristóbal, and the Panama Canal Record. Report hits or a dated negative.
+D7 paper and the Tressler Panama check are done as far as free sources go. Remaining small items:
+1. NARA catalog (catalog.archives.gov) when it is back: Canal Zone personnel (RG 185) search for Tressler; record the result or a dated negative.
+2. Johann Wilhelm (b. 1834): an Ötlingen baptism and the 1854 emigration record, to lift the Kaiser line from possible (Ancestry is blocked; use FamilySearch's Württemberg collections, 1 search per 10 minutes).
+3. Then write `DONE: DNA-B` with what is still open (the 23andMe pass, waiting on Dante's choice in `DECISIONS.md` option 0). DNA-M may reassign you after that.
 
 ## Next for DNA-C
 
