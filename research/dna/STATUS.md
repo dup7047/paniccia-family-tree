@@ -7,7 +7,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **Branch:** push to `main` if your session allows it, otherwise to your own `claude/*` branch; DNA-M reviews every push and merges clean work into `main`. Pull `main` before you start each round so you see this file. Use your prefix (`DNA-A:`, `DNA-B:`, `DNA-C:`, `DNA-D:`).
 - **Privacy (public repo):** living non-matches too: no birth decade + marriage + parent surname combinations that point at a living person (DNA-M trimmed one on 12 Dec). No match names, initials, usernames, profile IDs, photos or exact per-match figures. Use codes (P-01 Pio's list, D-01 Diane's, J-01 James's, T-01 Dante's) with a range ("about 0.5 to 1%", "3rd to 4th cousin") and the surnames and places in their trees. Keep the name-to-code map in your own session only. DNA-M removes leaks on sight.
 - **Grading:** DNA alone = hint. DNA plus a documented path from a match to the named couple = probable. Proved needs the act. No regrade above the plan's suggested figures without that path written down.
-- **Site edits:** line 219 of `index.html` (`const D=`) must stay valid JSON. Change `linkconf.pctov` and the person's `finds`; say what the evidence is.
+- **Site edits:** line 219 of `index.html` (`const D=`) must stay valid JSON. The whole site is that one line, so pull `main` right before you edit it and push soon after, to avoid conflicts. Change `linkconf.pctov` and the person's `finds`; say what the evidence is.
 - No messages, uploads, purchases or trials. FamilySearch: 40 views a day across all four sessions (assume 10 each).
 
 ## 23andMe: DNA-D only (from 12 Dec 22:41 UTC)
@@ -28,7 +28,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 | FamilySearch gave DNA-C a 429 at 22:10. All sessions: at most 1 FamilySearch search per 10 minutes, and stop for 1 hour at any 429 | 12 Dec 22:10 | |
 | NLI parish registers and irishgenealogy.ie behind Cloudflare bot checks; National Archives of Ireland census/tithe site not answering (DNA-C). FamilySearch's "Ireland, Catholic Parish Registers" index is the substitute | 12 Dec 22:00 | Templetenny images cannot be re-read |
 | Ancestry sign-in blocked by Cloudflare ("Browser Validation, Error 54") from the cloud servers (DNA-A, 22:16). Do not work around it. Use FamilySearch (count your views), Antenati, NYC Open Data, NLI registers, irishgenealogy.ie instead | 12 Dec 22:16 | Ontario/Canadian arrivals and Ancestry-only censuses unreachable |
-| FamilySearch views used today (all sessions, cap 40): DNA-A 4, DNA-B ~8, DNA-C 4, DNA-D ~2, total ~18 | 12 Dec | Log your count in each commit |
+| FamilySearch views used today (all sessions, cap 40): DNA-A 4, DNA-B ~12, DNA-C 4, DNA-D ~2, total ~22 | 12 Dec | Log your count in each commit |
 | James Beck's raw file not yet available (requested 10 Dec, up to 30 days) | 10 Dec | WP-D1 steps 3 to 5 (local, not a session) |
 
 ## Package board
@@ -65,6 +65,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **DNA-D**, 12 Dec ~23:15 (`316040e`, its branch, merged by DNA-M; branch was reset as asked): `D_matches.md` with the Turnstile blocker and routes; Venezuela records pass for #4 (FamilySearch). DNA-M review: careful work; **one privacy fix**: the line on a privately held Caracas lead gave a living man's birth decade, marriage decade and mother's surname; trimmed to a pointer. (The original wording remains in DNA-D's branch history; not rewritten.)
 - **DNA-A**, 12 Dec ~23:25 (`fe03067`, on main): WP-D3 summary table; Bauco inventory (22 registers; #19 born before the first online year); 1871 Cervoni births and a Bauco Pietro Zeppieri (not #18) noted. DNA-M review: clean; grades honest.
 - **DNA-B**, 12 Dec ~23:15 (`f269941`, merged by DNA-M): Dorothea/Caroline Lutz conflict documented as unresolved; David's and Johann's children filled in; possible Johann Wilhelm x Maria Kaiser line (Oyster Bay) as a lead on #57; Panama Canal Record 1907-16 searched, **no Tressler** (dated negative; NARA catalog down). DNA-M review: clean (all born 1900 or earlier), grades honest, JSON valid; DNA-M added one missing full stop in the site text.
+- **DNA-B**, 12 Dec ~23:35 (`e6ea080`, `115a7a4`, merged by DNA-M): #114 David remarried Marie Barbara Vogel, Ötlingen 1846 (index; groom's parents match his 1827 marriage), so #115 died 1843-46 and Rosina (m. Spath, NYC 1875) is a likely half-sister of #57; Johann's 1841 baptism (index). Old Rosina find relabelled superseded. DNA-M review: clean, honest (no % change), JSON valid. Merge conflict on line 219 resolved to DNA-B's line plus DNA-M's full stop; checked nothing from main was lost.
 
 ## Next for DNA-A
 
@@ -79,7 +80,7 @@ Stop adding `NEEDS NEW SESSION: 23andMe env` to commits (DNA-D owns 23andMe; it 
 
 D7 paper and the Tressler Panama check are done as far as free sources go. Remaining small items:
 1. NARA catalog (catalog.archives.gov) when it is back: Canal Zone personnel (RG 185) search for Tressler; record the result or a dated negative.
-2. Johann Wilhelm (b. 1834): an Ötlingen baptism and the 1854 emigration record, to lift the Kaiser line from possible (Ancestry is blocked; use FamilySearch's Württemberg collections, 1 search per 10 minutes).
+2. (Johann b. 1841 and the Vogel remarriage done.) Johann Wilhelm (b. 1834): an Ötlingen baptism and the 1854 emigration record; also #115's burial 1843-46 if indexed, to lift the Kaiser line from possible (Ancestry is blocked; use FamilySearch's Württemberg collections, 1 search per 10 minutes).
 3. Then write `DONE: DNA-B` with what is still open (the 23andMe pass, waiting on Dante's choice in `DECISIONS.md` option 0). DNA-M may reassign you after that.
 
 ## Next for DNA-C
