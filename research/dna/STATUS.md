@@ -28,7 +28,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 | FamilySearch gave DNA-C 429s at 22:10 and 23:21 (DNA-C paused to ~00:25). All sessions: at most 1 FamilySearch search per 10 minutes, and stop for 1 hour at any 429 | 12 Dec 22:10 | |
 | NLI parish registers and irishgenealogy.ie behind Cloudflare bot checks; National Archives of Ireland census/tithe site not answering (DNA-C). FamilySearch's "Ireland, Catholic Parish Registers" index is the substitute | 12 Dec 22:00 | Templetenny images cannot be re-read |
 | Ancestry sign-in blocked by Cloudflare ("Browser Validation, Error 54") from the cloud servers (DNA-A, 22:16). Do not work around it. Use FamilySearch (count your views), Antenati, NYC Open Data, NLI registers, irishgenealogy.ie instead | 12 Dec 22:16 | Ontario/Canadian arrivals and Ancestry-only censuses unreachable |
-| FamilySearch views used today (all sessions, cap 40): DNA-A 4, DNA-B ~12, DNA-C 7, DNA-D 6, total ~29 | 12 Dec | Log your count in each commit |
+| FamilySearch views used today (all sessions, cap 40): DNA-A 4, DNA-B ~13, DNA-C 7, DNA-D 6, total ~30 | 12 Dec | Log your count in each commit |
 | James Beck's raw file not yet available (requested 10 Dec, up to 30 days) | 10 Dec | WP-D1 steps 3 to 5 (local, not a session) |
 
 ## Package board
@@ -69,6 +69,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **DNA-C**, 12 Dec ~23:35 (`6e96fd6`, merged by DNA-M): FamilySearch round 2 (3 searches, one 429): Ballyporeen and Kilbeheny Catholic registers appear not to be indexed; Dunlea a long-lived Ballyporeen name (context only, correctly not tied to #61). Logged one extra 23andMe sign-in page load at 23:21 (Turnstile, nothing entered) made before it pulled the 22:41 rule. DNA-M review: clean, honest; the slip is logged and will not recur. 23andMe page loads today, all sessions: 3 (C 2, D 1).
 - **DNA-D**, 12 Dec ~23:40 (`605611f`, merged by DNA-M by hand): Venezuela records pass finished (5 FamilySearch searches): no Venezuelan record of #4 and none naming a father Umberto Paniccia; dated negative added to #4 (`unverified`, no % change); new sweep keywords Duaca, Barquisimeto, Lara, Colagiacomo, Testani, Fiacco. DNA-M review: grading honest. **DNA-D did not reset its branch**, so it still carried the living-person details DNA-M had trimmed; the trimmed wording is kept on main. Conflicts in index.html and STATUS.md resolved by DNA-M (DNA-D's #4 find added onto main's data; nothing lost). **DNA-D: run `git fetch origin && git reset --hard origin/main` now, before any further work, and do not restore that line.**
 - **DNA-C**, 12 Dec ~23:50 (`a1badf5`, merged by DNA-M): Canal Record 1907-16 searched for the Moore, Mansfield, Sutcliffe men (and Gerke, Danaher): dated negative; Joseph Moore is a name-only lead for a future NARA RG 185 check. DNA-M review: clean, honest. Panama by printed sources is now done for all maternal men (DNA-B Tressler, DNA-C the rest).
+- **DNA-B**, 12 Dec ~23:55 (`3c3268e`, merged by DNA-M): FamilySearch Ötlingen index: no #115 burial 1843-46 and no Johann Wilhelm 1834 baptism, correctly called an index gap, not a register negative; Kaiser line stays possible. DNA-M review: clean, honest. Item 2 done; left: NARA retry, then `DONE: DNA-B`.
 
 ## Next for DNA-A
 
