@@ -1,6 +1,6 @@
 # DNA session B: Beck side (WP-D4, WP-D7), 12 Dec 2026
 
-**Status: NEEDS LOGIN: 23andMe password.** `TWENTYTHREEANDME_PASSWORD` is not set in this session (username and TOTP secret are). No 23andMe page was loaded, so nothing below comes from match lists yet. Environment variables only load when a session starts, so the password needs a new session (or a restart of this one) to arrive.
+**Status (12 Dec, 23:10 UTC):** 23andMe now belongs to DNA-D only, and it is blocked by Cloudflare Turnstile (see `STATUS.md`). DNA-B has never loaded a 23andMe page. Nothing below comes from match lists; this file is paper and record work only.
 
 Not done yet, all needing the login: whether James Beck has a profile on the account; whether his raw-data download is requested or ready (report only); the Beck vs Marinyak/Rieder split; the keyword sweeps; the Fehleisen/Tressler check on Diane's list.
 
@@ -31,7 +31,7 @@ Source for #96 and #192 families: Gajdobra family book (OFB), as read on 10 Dec 
 
 ## 2. WP-D7 groundwork: Fehleisen and Tressler
 
-Target: a match on Diane's mother's side who descends from #57 Margaret's likely brother David (Leonhard David) Fehleisen (b. 1829 Ötlingen, d. 1909 Bronx; m. Dorothea Lutz 1857) or another child of #114 x #115. Such a match would be about Diane's 4th cousin, so roughly a coin toss whether one shows at all.
+Target: a match on Diane's mother's side who descends from #57 Margaret's likely brother David (Leonhard David) Fehleisen (b. 1829 Ötlingen, d. 1909 Bronx; m. 1857 to Dorothea Lutz per the marriage index, but Caroline Lutz on three later records; see the table) or another child of #114 x #115. Such a match would be about Diane's 4th cousin, so roughly a coin toss whether one shows at all.
 
 **Free NYC index check (NYC Open Data, historical vital records indexes, 12 Dec 2026).** Fehleisen and its spellings (Fehliesen, Fehleison, Fehlesen, Fehleiser, Fehleinsen, Fehlleiser) appear in Brooklyn, Manhattan and the Bronx from 1866 on: about 20 marriages (1875 to 1927), 7 births (1881 to 1909) and about 20 deaths (1870 to 1948). There were clearly several Fehleisen households in New York, not only David's. Spouse surnames in those marriages: Heller, Spash, Martin, Stahl, Boll, Hoffman, Dambmann, Fitzpatrick, Hamberger, Voege, Keiderling, Kloppenburg, Igangold, Maurev (Maurer?), Wolf, Ortmann, Humphrey, Muller. **None of these is tied to David or to #57 yet.** They are a search list for match trees, nothing more.
 
@@ -39,20 +39,29 @@ Target: a match on Diane's mother's side who descends from #57 Margaret's likely
 
 | Line | Index evidence | Descendant surnames to search for |
 |---|---|---|
-| **Johann (John) Fehleisen, b. c. 1842, likely brother of #57 (new)** | m. Rosine Kurz, Brooklyn, 1 May 1873; parents **David Fehleisen and Maria C. Gerst** (= #114, #115). Children: John b. c. 1875 (m. Mathilda Wolff 1915), Rosalie Marie Caroline b. c. 1884 (m. Frederick August Voege 1906) | Kurz/Kurtz, Wolff, Voege |
-| David Fehleisen, b. 1829, likely brother (already on the site) | as father with Caroline Lutz: Wilhelmine b. c. 1862 (m. Carl Hoffman 1895, then Friedrich Sinzinger 1896), Albert b. c. 1868 (m. Louisa Dambmann 1898; daughter Ida m. Frank De Mary 1925), Pauline b. c. 1873 (m. Adolph Boll 1893) | Lutz, Hoffman, Sinzinger, Dambmann, De Mary, Boll |
+| **Johann (John) Fehleisen, b. c. 1842, likely brother of #57 (new)** | m. Rosine Kurz, Brooklyn, 1 May 1873; parents **David Fehleisen and Maria C. Gerst** (= #114, #115). Children: John b. 20 Feb 1874, d. 1948 Brooklyn (m. Mathilda Wolff 1915; his death index names his father "John L."), Rosa, Lilie b. Jun 1878 (1900 census, with mother Rosine), Rosalie Marie Caroline b. c. 1884 (m. Frederick August Voege 1906) | Kurz/Kurtz, Wolff, Voege |
+| David Fehleisen, b. 1829, likely brother (already on the site) | **Wife's name conflict, unresolved:** the 22 Mar 1857 Manhattan marriage index has "Leonard Fehleison" x **Dorothea** Lutz (b. c. 1836, Germany); Wilhelmine's 1895 and 1896 marriages and Albert's 1938 death name the mother **Caroline** Lutz. One woman with two given names, or two wives. As father with Caroline Lutz: Wilhelmine b. c. 1862 (m. Carl Hoffman 1895, then Friedrich Sinzinger 1896), Albert b. 27 Apr 1868, d. 21 May 1938 Bronx (m. Louisa Dambmann 1898; daughters Ida M., m. Frank De Mary 1925, and Elsie C.), Pauline b. c. 1873 (m. Adolph Boll 1893) | Lutz, Hoffman, Sinzinger, Dambmann, De Mary, Boll |
 | Rosina, b. c. 1848 "Oeshlingen", parents David Fehleisen and **Barbara Vogel** | m. George Spath, Manhattan, 1875. Half-sister of #57 only if #114 remarried. **Possible** | Spath |
-| Not ours as far as the index shows | Michael x Margaretha Schauffler (Göppingen), Michael x Margaretha Lutz, Matthias x Caroline Weiss, William x Marie Kaiser, Albert x Eva Korb | (leave aside) |
+| Joh. Wilhelm Fehleisen x Maria Kaiser, m. Brooklyn 30 Sep 1866 (no parents indexed) | **Possible** = Johann Wilhelm b. 1834 Ötlingen, emigrated 1854. Family at Oyster Bay, Nassau Co., by 1900: John W. b. 1871, Louis G. b. 1874, Emily A. b. c. 1881 (m. August Kramer 1914), Fred C. b. c. 1884 (m. Martha Ortmann 1920) | Kaiser, Kramer, Ortmann; place Oyster Bay, Farmingdale |
+| Not ours as far as the index shows | Michael x Margaretha Schauffler (Louis b. 1847 Göppingen), Michael x Margaretha Lutz, Matthias x Caroline Weiss, Albert x Eva Korb (Elma b. 1860 Newark) | (leave aside) |
 
 Johann's marriage index gives no birthplace and the image was not seen, so he goes on the site as a **likely** collateral sibling of #57. Two Brooklyn sons of a David x Gerst couple living where #57 lived support the Ötlingen identification of #114/#115. They do not prove it, so no percentage was changed. The NYC certificate image site (a860-historicalvitalrecords) returned an Akamai 403, so I stopped trying it.
 
 Other leads already on the site: the Zion German Evangelical Lutheran Church, Brooklyn, baptisms 1862 to 1876 of Fehleisen children (parents not shown in the index); Johann Wilhelm Fehleisen (b. 1834), likely younger brother, to New York 1854.
 
-**Keyword list for Diane's list:** Fehleisen, Fehliesen, Felleisen, Gerst, Lutz, Kurz, Voege, Wolff, Hoffman, Sinzinger, Dambmann, Boll, Spath, Merz, Tressler, Trissler, Trißler, Kirchheim, Ötlingen, Nürtingen, Württemberg, Karlsruhe, Glöckler, Brandt, Metz, Schieren.
+**Keyword list for Diane's list:** Fehleisen, Fehliesen, Felleisen, Gerst, Lutz, Kurz, Kaiser, Kramer, Ortmann, Oyster Bay, Voege, Wolff, Hoffman, Sinzinger, Dambmann, Boll, Spath, Merz, Tressler, Trissler, Trißler, Kirchheim, Ötlingen, Nürtingen, Württemberg, Karlsruhe, Glöckler, Brandt, Metz, Schieren.
 
 **Grading rule:** a match plus a documented path to David Fehleisen (or another child of #114 x #115) supports #57 to #114/#115 at **probable**. No hit is not a negative.
 
-## 3. Plan for the 23andMe pass (when the password is set)
+## 3. Panama Canal Zone: Tressler men (non-DNA, plan section 2)
+
+Target: Christopher (Christian) Tressler, b. c. 1874, and the other Tressler men of working age 1904 to 1914 (Louis J., b. 1870; Louis Jr., b. 1896, too young).
+
+- **The Canal Record, vols 1 to 9 (Sep 1907 to Aug 1916)**, full text from archive.org (`canalrecord1152isth`, `panamacanalrecor02isth`, `canalrecord3152isth` to `canalrecord7152isth`, `panamacanalr8191415isth`, `panamacanalr9191516isth`). It prints employee lists, lodge officers, letters held at post offices and deaths. Searched Tressler, Trissler, Tresler, Treissler, Fehleisen: **no hit**. Control words show the OCR works: Moore 244, Mansfield 10, Sutcliffe 1. **Dated negative (12 Dec 2026) for the printed Canal Record.** It does not cover every employee: the personnel files are at NARA (RG 185), not indexed online for free.
+- **NARA catalog:** "Site Under Maintenance" on 12 Dec 2026, 23:05 UTC. Retry later.
+- For DNA-C (their names, not mine to work): the Canal Record has a Sutcliffe, John W. (letter list, vol 4, 1910-11) and Mansfields J. S. / Julius S. and Henry C. (vols 1, 2, 3, 5, 9). Unlinked to our families.
+
+## 4. Plan for a 23andMe pass (DNA-D, if access ever works)
 
 About 9 page loads, 3 an hour, 20 to 30 seconds apart; stop at the first rate limit, captcha or unusual-activity warning.
 
