@@ -6,9 +6,21 @@ Started 12 Dec 2026. Public file: no match names, initials, usernames, IDs or ex
 
 | Package | Status |
 |---|---|
-| WP-D2 sort Pio's matches | Waiting: the 23andMe password is not visible in this session's environment |
-| WP-D3 Zeppieri paper trail | In progress: public records (Antenati Veroli) |
-| WP-D6 Venezuela/Panama sweeps | Waiting: 23andMe |
+| WP-D2 sort Pio's matches | Blocked: 23andMe shows a Cloudflare Turnstile check to cloud browsers (see STATUS.md). No 23andMe page was opened by DNA-A |
+| WP-D3 Zeppieri paper trail | Paper half done for the online years (see below). The DNA half waits for the match lists |
+| WP-D6 Venezuela/Panama sweeps | Blocked: 23andMe |
+
+**Summary of WP-D3 so far (records only, no match data):**
+
+| Finding | Grade | Site change |
+|---|---|---|
+| #18 Pietro Zeppieri x #19 Elisabetta **Cervoni** married Veroli 1 Dec 1890 (act 78). Parents: Ambrogio (dead) x Maria Paniccia; Angelo x Salomè Cervoni of Bauco | the couple: proved by the act; that they are #9's parents: still 55%, tied to the 1897 child | #19 renamed Cervoni; #19/#36/#37 40→45%; #38 Angelo Cervoni 35%, #39 Salomè 30% added |
+| Their children in the online registers 1891-1899: Francesco 1891 (d. 1892), Ettore 1893 (not alive), Egeziaca 1897, Maria 1899 (stillborn) | proved per act | family list added under Relatives |
+| #37 Maria Paniccia was 52 in June 1891 (born about 1839), widow of Ambrogio | proved per act | born date added |
+| The Oneida Co., NY Zeppieri (Alfredo 1898 x Maria Mizzoni; Giacomo/James 1895) are sons of **Vincenzo** Zeppieri x Filomena Valeri, whose mother was a Paniccia. Enrico (Queens) is a son of Flaminio | proved per act / index | none (not our line) |
+| At least three Pietro Zeppieri were fathers in Veroli 1887-1899 (x Cervoni, x Mar[i]oli, x Pigliacelli) | — | warning in #18's notes |
+
+**What this means for the DNA test:** a Zeppieri match with Mizzoni in its tree probably descends from Vincenzo's family. It may share DNA with Pio through Paniccia rather than Zeppieri. It is not evidence for #18/#19 until its path is written down. Surviving siblings of #9, if any, were born after 1899, which is not online. The marriage of #8 x #9 (about 1922-23) is the single record that would settle #9's parents. A draft request to the Comune is below; it has not been sent.
 
 ## WP-D3. Zeppieri paper trail (records only)
 
@@ -90,3 +102,7 @@ The marriage of #8 Pio Paniccia and #9 Egeziaca Zeppieri (Veroli, probably 1922-
 > Se la copia integrale non fosse possibile, è sufficiente un estratto che riporti i nomi dei genitori degli sposi.
 > Ringrazio per la disponibilità. [nome, indirizzo, documento: to be filled in by Dante]
 
+
+### Bauco (Boville Ernica), for #19 and #38/#39
+
+Antenati has 22 Bauco registers, with gaps: Nati 1871, 1874, 1894, 1895, 1897, 1899; Matrimoni 1872, 1876, 1892, 1897; Morti 1877, 1879, 1891; banns 1877-1899 (scattered years). #19 was born about 1869-70, before the first online birth year. The 1871 birth index (Reg. 77, [an_ua36011632](https://antenati.cultura.gov.it/ark:/12657/an_ua36011632), pp. 47-48) lists Cervoni births as acts 27 Marianna, 41 Francesco, 69 Rosa, 112 Giuseppe and 117 Loreta. Any of them could be a younger sibling of #19 (a child of Angelo). Not read: the 1871 acts are long narrative entries, four or five per spread. A Pietro Zeppieri was also born in Bauco in 1871 (act 76); he is not #18, who was born about 1864-66. The Bauco Morti 1877, 1879 and 1891 could hold #38 Angelo or #39 Salomè. Not read yet.
