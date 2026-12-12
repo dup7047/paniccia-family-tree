@@ -4,6 +4,18 @@ Draft of 12 Dec 2026 by DNA-M. **Not final:** the "who to message" list waits fo
 
 Answer each line yes / no / later.
 
+## 0. First decision: who reads the 23andMe match lists?
+
+23andMe shows a Cloudflare "verify you are human" check to our cloud sessions (twice on 12 Dec, nothing entered), so **no session can read the match lists**. Every DNA package except the paper work depends on them. Choices:
+
+| # | Route | Effort for you | Notes |
+|---|---|---|---|
+| 0a | **You do the steps yourself** in your own browser, following the short checklist the sessions prepared (search words, which "relatives in common" lists to open, in order), and record results privately | About 2 to 3 hours, can be split | Most private. Sessions then code and use the results |
+| 0b | You **export or screenshot** the lists (DNA Relatives list, relatives-in-common pages for 6 to 8 anchor matches) into a private folder a session can read | About 1 hour | Screenshots contain names: keep them out of the repo; the session writes codes only |
+| 0c | Pause the DNA match work and keep to paper | None | Packages D2, D4, D5 (steps 2-4), D6, D7, D8 stay open |
+
+DNA-M view: **0b** is the best balance; 0a if you prefer nothing to leave your computer.
+
 ## 1. Options
 
 | # | Option | What it unlocks for this tree | Cost (12 Dec 2026) | Privacy | DNA-M view |

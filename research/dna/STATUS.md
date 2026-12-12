@@ -1,6 +1,6 @@
 # DNA work status (kept by DNA-M)
 
-Last updated: 13 Dec 2026, 00:00 UTC. Plan: `research/dna/DNA_PLAN.md`.
+Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this file were wrong by about +1 h 15 min and have been corrected to commit times. Plan: `research/dna/DNA_PLAN.md`.
 
 ## Rules every session follows
 
@@ -10,9 +10,9 @@ Last updated: 13 Dec 2026, 00:00 UTC. Plan: `research/dna/DNA_PLAN.md`.
 - **Site edits:** line 219 of `index.html` (`const D=`) must stay valid JSON. Change `linkconf.pctov` and the person's `finds`; say what the evidence is.
 - No messages, uploads, purchases or trials. FamilySearch: 40 views a day across all four sessions (assume 10 each).
 
-## 23andMe: DNA-D only (from 13 Dec 00:00 UTC)
+## 23andMe: DNA-D only (from 12 Dec 22:41 UTC)
 
-**DNA-D** (new session, can see the password) now owns **all** 23andMe match-list work. DNA-A, DNA-B and DNA-C do paper and record work only: do not open 23andMe, and stop adding `NEEDS NEW SESSION: 23andMe env` to commits.
+**DNA-D** owns all 23andMe match-list work, **but its one sign-in try hit Turnstile (22:41), so 23andMe is blocked; see Blockers.** DNA-A, DNA-B and DNA-C do paper and record work only: do not open 23andMe, and stop adding `NEEDS NEW SESSION: 23andMe env` to commits.
 
 - Cap 12 page loads an hour on the shared login: DNA-D up to 10, DNA-M 2 (spot-checks, usually unused). 20 to 30 s between loads.
 - DNA-D tries the sign-in **once**. If Cloudflare Turnstile, a captcha, a 429 or an "unusual activity" notice shows: stop, commit `NEEDS LOGIN: 23andMe blocked`, no retry for 24 hours, and switch to paper work. Never solve or bypass a check.
@@ -24,10 +24,10 @@ Last updated: 13 Dec 2026, 00:00 UTC. Plan: `research/dna/DNA_PLAN.md`.
 |---|---|---|
 | `TWENTYTHREEANDME_PASSWORD` not visible to DNA-A/B/C (env loads only at session start). **Resolved by DNA-D**, which can see it | 12 Dec 22:10 | none now for A/B/C |
 | The plan's "local notes" on matches and the saved Templetenny and Veroli images are on Dante's machine, not in the repo | 12 Dec | Sessions rebuild what they need from 23andMe and public sites; do not ask for raw files |
-| **23andMe sign-in page (auth.23andme.com) shows a Cloudflare Turnstile check to the headless browser** (DNA-C, about 22:00, 1 page load). So even a new session with the password may be blocked. DNA-D makes the one try (see above) | 12 Dec 22:00 | All 23andMe work |
+| **23andMe is unreachable from the cloud servers.** DNA-C (about 22:00) and DNA-D (22:41, new session with the password visible) both got Cloudflare Turnstile on the first sign-in page load. Not clicked, not solved, nothing entered. **No session opens 23andMe before 13 Dec 22:41 UTC**, and after that only if Dante says the route has changed. Realistic routes, for Dante to choose (see `DECISIONS.md` option 0): Dante does the match-list steps himself in his own browser, or exports/screenshots the lists for a session to code | 12 Dec 22:41 | All 23andMe work (WP-D2, D4, D5 steps 2-4, D6, D7 keywords, D8 tree) |
 | FamilySearch gave DNA-C a 429 at 22:10. All sessions: at most 1 FamilySearch search per 10 minutes, and stop for 1 hour at any 429 | 12 Dec 22:10 | |
 | NLI parish registers and irishgenealogy.ie behind Cloudflare bot checks; National Archives of Ireland census/tithe site not answering (DNA-C). FamilySearch's "Ireland, Catholic Parish Registers" index is the substitute | 12 Dec 22:00 | Templetenny images cannot be re-read |
-| Ancestry sign-in blocked by Cloudflare ("Browser Validation, Error 54") from the cloud servers (DNA-A, 23:15). Do not work around it. Use FamilySearch (count your views), Antenati, NYC Open Data, NLI registers, irishgenealogy.ie instead | 12 Dec 23:15 | Ontario/Canadian arrivals and Ancestry-only censuses unreachable |
+| Ancestry sign-in blocked by Cloudflare ("Browser Validation, Error 54") from the cloud servers (DNA-A, 22:16). Do not work around it. Use FamilySearch (count your views), Antenati, NYC Open Data, NLI registers, irishgenealogy.ie instead | 12 Dec 22:16 | Ontario/Canadian arrivals and Ancestry-only censuses unreachable |
 | FamilySearch views used today (all sessions, cap 40): DNA-A 2, DNA-B ~6, DNA-C 4, total ~12 | 12 Dec | Log your count in each commit |
 | James Beck's raw file not yet available (requested 10 Dec, up to 30 days) | 10 Dec | WP-D1 steps 3 to 5 (local, not a session) |
 
@@ -47,21 +47,22 @@ Last updated: 13 Dec 2026, 00:00 UTC. Plan: `research/dna/DNA_PLAN.md`.
 
 ## Session log
 
-- **DNA-M**, 12 Dec 22:15: environment checked; repo push works; 23andMe password missing. Wrote this file and the rota. No DNA-A/B/C commits yet.
-- **DNA-B**, 12 Dec ~22:35 (`4fc0a12`, merged to main by DNA-M): `NEEDS LOGIN: 23andMe password`. Paper groundwork for D4 and D7 in `research/dna/B_beck_side.md`. DNA-M review: no privacy issues (deceased people and old index surnames only); grades honest (OFB = hint, #96-#192 weak); no site edits.
-- **DNA-A**, 12 Dec ~22:52 (`011d42e`, on main): session log started in `research/dna/A_paniccia_side.md`; `NEEDS NEW SESSION: 23andMe env`; working WP-D3 on Antenati. DNA-M review: clean.
-- **DNA-B**, 12 Dec ~23:05 (`df0bef4`, merged by DNA-M): `NEEDS NEW SESSION: 23andMe env`. FamilySearch NYC marriage index (~6 views): new collateral branch "Siblings of #57" (David b. 1829, Johann b. c. 1842), a find on #57, and a possible-only lead on #114 (Rosina, mother Barbara Vogel). DNA-M review: no privacy issue (all born before 1885); grading honest (index only, no % change); JSON valid. One inconsistency to fix: David b. 1829's wife is "Dorothea Lutz" in `B_beck_side.md` section 2 and "Caroline Lutz" in the new find.
-- **DNA-A**, 12 Dec ~23:15 (`3826e14`, on main): WP-D3 prep from FamilySearch (2 views); Ancestry blocked by Cloudflare. DNA-M review: clean (pre-1910 births only; one 2002 obituary, deceased); grading honest.
-- **DNA-C**, 12 Dec ~23:25 (`909e7e0`, merged by DNA-M): `NEEDS NEW SESSION: 23andMe env; NEEDS LOGIN: 23andMe blocked` (Turnstile). Paper pass in `research/dna/C_irish_side.md`: Griffith's for Danaher/Dunlea/Mansfield around Ballyporeen; NYC index checks for Sutcliffe. DNA-M review: clean (deceased only); grades honest (Dunlea reading and Mansfield-in-Clogheen-union kept as hint/context); no site edits.
-- **DNA-A**, 12 Dec ~23:40 (`198d938`, on main): Antenati: #18 x #19 marriage 1890, #19 = Cervoni of Bauco; site regraded (#19/#36/#37 40->45; #38/#39 new at 35/30; 1 gap added). DNA-M review: clean; grading honest (every raise capped by the 55% #9 identification); JSON valid.
+- **DNA-M**, 12 Dec 22:10: environment checked; repo push works; 23andMe password missing. Wrote this file and the rota. No DNA-A/B/C commits yet.
+- **DNA-B**, 12 Dec ~22:00 (`4fc0a12`, merged to main by DNA-M): `NEEDS LOGIN: 23andMe password`. Paper groundwork for D4 and D7 in `research/dna/B_beck_side.md`. DNA-M review: no privacy issues (deceased people and old index surnames only); grades honest (OFB = hint, #96-#192 weak); no site edits.
+- **DNA-A**, 12 Dec ~22:05 (`011d42e`, on main): session log started in `research/dna/A_paniccia_side.md`; `NEEDS NEW SESSION: 23andMe env`; working WP-D3 on Antenati. DNA-M review: clean.
+- **DNA-B**, 12 Dec 22:14 (`df0bef4`, merged by DNA-M): `NEEDS NEW SESSION: 23andMe env`. FamilySearch NYC marriage index (~6 views): new collateral branch "Siblings of #57" (David b. 1829, Johann b. c. 1842), a find on #57, and a possible-only lead on #114 (Rosina, mother Barbara Vogel). DNA-M review: no privacy issue (all born before 1885); grading honest (index only, no % change); JSON valid. One inconsistency to fix: David b. 1829's wife is "Dorothea Lutz" in `B_beck_side.md` section 2 and "Caroline Lutz" in the new find.
+- **DNA-A**, 12 Dec 22:16 (`3826e14`, on main): WP-D3 prep from FamilySearch (2 views); Ancestry blocked by Cloudflare. DNA-M review: clean (pre-1910 births only; one 2002 obituary, deceased); grading honest.
+- **DNA-C**, 12 Dec 22:19 (`909e7e0`, merged by DNA-M): `NEEDS NEW SESSION: 23andMe env; NEEDS LOGIN: 23andMe blocked` (Turnstile). Paper pass in `research/dna/C_irish_side.md`: Griffith's for Danaher/Dunlea/Mansfield around Ballyporeen; NYC index checks for Sutcliffe. DNA-M review: clean (deceased only); grades honest (Dunlea reading and Mansfield-in-Clogheen-union kept as hint/context); no site edits.
+- **DNA-A**, 12 Dec 22:27 (`198d938`, on main): Antenati: #18 x #19 marriage 1890, #19 = Cervoni of Bauco; site regraded (#19/#36/#37 40->45; #38/#39 new at 35/30; 1 gap added). DNA-M review: clean; grading honest (every raise capped by the 55% #9 identification); JSON valid.
 - **Other session** (not DNA), `2f1033f` 22:40: empty `DONE:` commit from the earlier Irish/NY research session. No file changes; nothing to review.
-- **DNA-M**, 13 Dec 00:00: DNA-D added; all 23andMe work moved to DNA-D.
+- **DNA-M**, 12 Dec 22:41: DNA-D added; all 23andMe work moved to DNA-D.
+- **DNA-D**, 12 Dec 22:41 (`282cd08`, on its branch; folded in by DNA-M): env complete; one sign-in try, Turnstile on first load, stopped at once (1 page load). `NEEDS LOGIN: 23andMe blocked (Turnstile)`. DNA-M review: rules followed exactly; caught DNA-M's clock error.
 
 ## Next for DNA-A
 
 The weakest link is now #9 = the Egeziaca of Nati 1897 act 314 (55%). Next (paper, Antenati):
 1. Tie #9 to act 314: the marriage of #8 Pio Paniccia x #9 Egeziaca (Veroli Matrimoni, about 1915 to 1925; check the margin annotations on act 314 too), or #9's death or her children's birth acts naming her parents. One act naming her father Pietro lifts #9 -> #18/#19 well above 55%.
-2. Other children of #18 x #19, Veroli Nati 1891 to 1910 (Z entries in each year's index): these are the siblings whose descendants would be Pio's Zeppieri cousins. List them, including emigrants and marriage margins.
+2. (Moved to DNA-D: children of #18 x #19, Veroli Nati 1891 to 1910.)
 3. Bauco (Boville Ernica) Nati about 1868 to 1872 for #19, if on Antenati (gap added on the site).
 
 ## Next for DNA-B
@@ -80,13 +81,9 @@ Step 1 is as far as the blocked register sites allow. Next (paper; FamilySearch 
 
 ## Next for DNA-D
 
-All page loads within the cap above; one sign-in try only. In this order:
-1. Sign in once. Note which profiles the account holds (Pio, Diane, Dante, James?) and, for James, whether the raw-data download is requested or ready (report only, do not download).
-2. Control test of the match search box on Pio's list ("Veroli"; expect at least 3 hits). If it does not search profile text, sweep by paging instead.
-3. **WP-D2** (Pio): relatives in common for the three Parente cousins -> Umberto side; then the top Zeppieri, Recine and De Persis/Notarnicola matches. Tag the top 60. Keyword counts: Scifelli, Giglio, Sant'Angelo, Alatri, Ripi, Arnara, Torrice, Cerroni, **Cervoni, Bauco, Boville**, Campoli, Testa, Sirizzotti, Palma, Tulli, **Mizzoni, Mastronardi, Valeri**. Note which Zeppieri matches are Mizzoni-line (they do not test #18/#19; see `A_paniccia_side.md`).
-4. **WP-D4** (James, if on the account): split Beck vs Marinyak/Rieder, keywords in `B_beck_side.md` section 1.
-5. **WP-D5 steps 2 to 4** (Diane): keywords in the plan plus `C_irish_side.md` section 3 (Dunlea, Kilbeheny, Kilnamona, Kiltankin, Clogheen, Newcastle).
-6. **WP-D7** keywords on Diane's list (`B_beck_side.md` section 2, incl. Kurz, Voege, Wolff, Sinzinger, Dambmann, Boll, Spath). **WP-D8**: the Sutcliffe match's tree (Hilton, Selbig).
-7. **WP-D6** sweeps (Venezuela, Panama) and the 12th-of-month new-match check.
+23andMe is blocked (see Blockers); the list kept below in `D_matches.md` terms waits for Dante's choice. Meanwhile, paper work split off from DNA-A (Antenati, Veroli):
+1. Children of #18 Pietro Zeppieri x #19 Elisabetta Cervoni (m. 1 Dec 1890): Veroli Nati 1891 to 1910, Z entries in each year's index; record each child, the act number and any marriage margin. These are the siblings of #9 whose descendants would be Pio's Zeppieri cousins. DNA-A keeps the #9 identification and Bauco.
+2. Then the Veroli Morti for the same years (infant deaths), so the list of surviving siblings is right.
+3. Write to `A_paniccia_side.md` under a "DNA-D" heading (deceased people only; anyone born after 1925 by first name and year only, or left out).
 
-Write results to `research/dna/D_matches.md` by code only, with relationship range and tree surnames/places. Never names, initials, usernames, IDs, photos or exact per-match figures.
+The 23andMe order of work (for whoever gets access): sign-in; profiles on the account and James's raw-data status; control search "Veroli"; WP-D2 with keywords incl. Cervoni, Bauco, Boville, Mizzoni, Mastronardi, Valeri; WP-D4 (`B_beck_side.md` s.1); WP-D5 (`C_irish_side.md` s.3); WP-D7 (`B_beck_side.md` s.2); WP-D8; WP-D6.
