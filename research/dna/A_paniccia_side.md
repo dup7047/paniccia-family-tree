@@ -59,9 +59,11 @@ The Veroli birth indexes for 1891, 1893 and 1895 give each child with the father
 | 1891, act 250 (Reg. 306, p. 173) | Francesco | 2 Jun 1891, house in "Le Rovole" no. 62 | mother Elisabetta Cervoni, 21, daughter of Angelo and Salomè Cervoni; father Pietro, son of the late Ambrogio. Declarant **Maria Paniccia, 52, widow of Ambrogio Zeppieri**, who was at the birth. Margin: died 25 Jun 1892 (Morti act 117) | No |
 | 1893, act 43 (Reg. 309, ark an_ua36009448, p. 32) | Ettore | 23 Jan 1893, Rovole | father Pietro Zeppieri, 26, contadino, son of the late Ambrogio and Maria Paniccia; mother Elisabetta Cervoni, daughter of Angelo and Salomè Cervoni. "che non è vivo": not alive when registered | No |
 | 1894 | — | — | Reg. 311 is water-damaged and has no index; not yet paged through | open |
-| 1895, act 60 | Remo "di Pietro" | early 1895 | act being read | open |
-| 1896, act 445 | Salomè (index gives no father) | late 1896 | act being read; the name repeats #19's mother | open |
+| 1895, act 60 (Reg. 312, p. 41) | Remo "di Pietro" | 6 Feb 1895 | father is a **different Pietro** (34, son of Pasquale Zeppieri), mother Caterina Mar[i]oli | not this family |
+| 1896 | — | — | Zeppieri acts checked: 57 Emilia (father Giuseppe of Pasquale), 145 Alessandro (Angelo of Giovanni), 314 Luisa (Giuseppe, fabbro), 315 Costanza (Beniamino?), 369 Giulia (Raffaele of Pasquale), 445 Salomè (Benedetto; stillborn). None is Pietro's. "Massimina Maria 221" not found at act 221 | none found |
 | 1897, act 314 | Egeziaca | 30 Jun 1897 | already on the site (55% match to #9) | — |
+| 1898 | — | — | no child possible: Egeziaca was born Jun 1897 and Maria Jan 1899 | — |
+| 1899, act 40 (Reg. 320, p. 28) | Maria | 21 Jan 1899, house "la Spelunca[?]" no. 80 | father Pietro (son of the late Ambrogio and Maria Paniccia), mother Elisabetta Cervoni (daughter of Angelo and Salomè Cervoni). "che non è viva"; margin "nata morta" | No |
 
 Other Zeppieri emigrants placed by the same indexes (none is a sibling of #9):
 - Enrico Angelo Antonio, 1891 act 282, son of **Flaminio**. He is probably the Enrico b. 2 Jul 1891 who was naturalized in Queens in 1946.
@@ -69,3 +71,5 @@ Other Zeppieri emigrants placed by the same indexes (none is a sibling of #9):
 - Biagio, son of **Giuseppe** (1893 index, act 33).
 
 **Facts gained about #37 Maria Paniccia:** she was 52 in June 1891 (born about 1839), Ambrogio's widow, and she acted as the attendant at her grandson's birth.
+
+**Result:** in the online years, Egeziaca (1897) is the only child of #18 x #19 who survived infancy. So no siblings of #9 with living descendants can be documented from Antenati. Any such siblings were born in 1900 or later, and Veroli registers after 1899 are not online. For DNA, this means a Zeppieri match can be tied to #18/#19 only through (a) a post-1900 sibling of #9, which needs the Comune's records or the match's own tree, or (b) a sibling of #18 (other children of #36 Ambrogio x #37 Maria Paniccia, born about 1860-1880) or of #19 (Cervoni of Bauco). The Veroli Nati 1871-1880 indexes would show Ambrogio's younger children. That is the next paper step.
