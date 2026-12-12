@@ -37,7 +37,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 |---|---|---|---|
 | D1 offline workbook | Dante's assistant (local) | checks in section 1 of the plan done; steps 3 to 5 wait for James's file | haplogroups E-V13, H2a1, H1 (not yet on site, needs Dante's OK) |
 | D2 sort Pio's matches | DNA-D (23andMe), DNA-A (paper) | waiting for DNA-D | |
-| D3 Zeppieri paper trail | DNA-A | in progress | #18 x #19 marriage found (Veroli 1890 act 78): #19 is Elisabetta **Cervoni** of Bauco; #19/#36/#37 to 45%, #38/#39 added as leads. Alfredo (Oneida, m. Mizzoni) is son of Vincenzo Zeppieri, **not** a sibling of #9, so a Mizzoni-line match does not test #18/#19. Weak point remains: is the 1897 Egeziaca #9 (55%)? |
+| D3 Zeppieri paper trail | DNA-A | in progress; children of #18 x #19 being listed | #18 x #19 marriage found (Veroli 1890 act 78): #19 is Elisabetta **Cervoni** of Bauco; #19/#36/#37 to 45%, #38/#39 added as leads. Alfredo (Oneida, m. Mizzoni) is son of Vincenzo Zeppieri, **not** a sibling of #9, so a Mizzoni-line match does not test #18/#19. Weak point remains: is the 1897 Egeziaca #9 (55%)? |
 | D4 James's matches | DNA-D (23andMe), DNA-B (paper) | paper groundwork done; waiting for DNA-D | collateral lists for #24, #48, #96, #192 and keyword lists in `B_beck_side.md` |
 | D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1 partly done (Griffith's); registers blocked | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-D (23andMe), DNA-A (paper) | waiting for DNA-D; monthly check due 12th | |
@@ -58,12 +58,13 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **DNA-M**, 12 Dec 22:41: DNA-D added; all 23andMe work moved to DNA-D.
 - **DNA-D**, 12 Dec 22:41 (`282cd08`, on its branch; folded in by DNA-M): env complete; one sign-in try, Turnstile on first load, stopped at once (1 page load). `NEEDS LOGIN: 23andMe blocked (Turnstile)`. DNA-M review: rules followed exactly; caught DNA-M's clock error.
 - **DNA-D**, 12 Dec ~22:45 (`9a19d08`, its branch): merge commit whose conflict resolution used an older `main` and would have undone `DECISIONS.md` option 0 and the STATUS clock fix. Not taken (recorded as merged with no changes). It had no new findings. **DNA-D: before your next commit, `git fetch origin && git reset --hard origin/main` on your branch (you have no unpushed work), then build on that.** All sessions: when a merge of STATUS.md conflicts, keep the `origin/main` side and re-add only your own new lines.
+- **DNA-A**, 12 Dec 22:4x (`1c77ab0`, on main): children of #18 x #19 from Veroli Nati 1891-1896 (two died as infants; two acts being read); #37 Maria Paniccia b. about 1839; Oneida Zeppieri are Vincenzo's sons. FamilySearch 3 views. DNA-M review: clean; careful (two Pietros checked act by act). Overlapped with DNA-D's new task, so the task goes back to DNA-A.
 
 ## Next for DNA-A
 
 The weakest link is now #9 = the Egeziaca of Nati 1897 act 314 (55%). Next (paper, Antenati):
 1. Tie #9 to act 314: the marriage of #8 Pio Paniccia x #9 Egeziaca (Veroli Matrimoni, about 1915 to 1925; check the margin annotations on act 314 too), or #9's death or her children's birth acts naming her parents. One act naming her father Pietro lifts #9 -> #18/#19 well above 55%.
-2. (Moved to DNA-D: children of #18 x #19, Veroli Nati 1891 to 1910.)
+2. Children of #18 x #19, Veroli Nati 1891 to 1910 (back with DNA-A, already under way: Francesco 1891 d. 1892, Ettore 1893 stillborn; 1894 register unindexed; Remo 1895 and Salomè 1896 being read). Then the Morti for infant deaths.
 3. Bauco (Boville Ernica) Nati about 1868 to 1872 for #19, if on Antenati (gap added on the site).
 
 ## Next for DNA-B
@@ -82,9 +83,9 @@ Step 1 is as far as the blocked register sites allow. Next (paper; FamilySearch 
 
 ## Next for DNA-D
 
-23andMe is blocked (see Blockers); the list kept below in `D_matches.md` terms waits for Dante's choice. Meanwhile, paper work split off from DNA-A (Antenati, Veroli):
-1. Children of #18 Pietro Zeppieri x #19 Elisabetta Cervoni (m. 1 Dec 1890): Veroli Nati 1891 to 1910, Z entries in each year's index; record each child, the act number and any marriage margin. These are the siblings of #9 whose descendants would be Pio's Zeppieri cousins. DNA-A keeps the #9 identification and Bauco.
-2. Then the Veroli Morti for the same years (infant deaths), so the list of surviving siblings is right.
-3. Write to `A_paniccia_side.md` under a "DNA-D" heading (deceased people only; anyone born after 1925 by first name and year only, or left out).
+23andMe is blocked (see Blockers). The Zeppieri siblings task went back to DNA-A (already under way). Paper work for DNA-D:
+1. **Write `research/dna/CHECKLIST_23andMe.md`**: the step-by-step for Dante if he picks option 0a or 0b in `DECISIONS.md`. In order: which profile, which list, which search words (from `B_beck_side.md`, `C_irish_side.md`, the D2 list), which 6 to 8 anchor matches' "relatives in common" to open (described by role, e.g. "the closest Parente cousin", never by name), and a blank recording table by code. For 0b, say exactly which pages to screenshot and that the screenshots stay out of the repo. Aim for something Dante can do in about an hour.
+2. Lucia's side paper prep for WP-D2 (Antenati): #22 Recine of Ripi and #23 Lucia De Persis. List siblings of #11 Angela Recine and of #22, from Ripi Nati in the years given on the site, so Recine and De Persis matches can be placed later. Write to a new file `research/dna/D_lucia_side.md`. Deceased people only.
+3. Before your next commit: `git fetch origin && git reset --hard origin/main` on your branch (see the log entry above).
 
 The 23andMe order of work (for whoever gets access): sign-in; profiles on the account and James's raw-data status; control search "Veroli"; WP-D2 with keywords incl. Cervoni, Bauco, Boville, Mizzoni, Mastronardi, Valeri; WP-D4 (`B_beck_side.md` s.1); WP-D5 (`C_irish_side.md` s.3); WP-D7 (`B_beck_side.md` s.2); WP-D8; WP-D6.
