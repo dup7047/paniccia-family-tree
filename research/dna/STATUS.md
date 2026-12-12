@@ -1,6 +1,6 @@
 # DNA work status (kept by DNA-M)
 
-Last updated: 12 Dec 2026, 22:55 UTC. Plan: `research/dna/DNA_PLAN.md`.
+Last updated: 12 Dec 2026, 23:10 UTC. Plan: `research/dna/DNA_PLAN.md`.
 
 ## Rules every session follows
 
@@ -41,7 +41,7 @@ Sign in once and reuse cookies. At the first 429, Cloudflare 1015, captcha or "u
 | D4 James's matches | DNA-B | paper groundwork done; waiting for 23andMe password | collateral lists for #24, #48, #96, #192 and keyword lists in `B_beck_side.md` |
 | D5 Danaher / Templetenny | DNA-C | step 1 (paper) can start | |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-A | waiting for password; monthly check due 12th | |
-| D7 Fehleisen/Tressler | DNA-B | NYC index pass done; census linking next | ~20 Fehleisen marriages in NYC 1875-1927, none yet tied to David |
+| D7 Fehleisen/Tressler | DNA-B | FamilySearch marriage index pass done; site updated | Johann (b. c. 1842, parents David x Maria C. Gerst) added as likely sibling of #57; David b. 1829's line listed; descendant surnames for the match sweep. No % changed |
 | D8 Sutcliffe placement | DNA-C | paper part can start | |
 | D9 decision sheet | DNA-M | draft: options, prices, templates done; match list waits for D2, D4, D5 | `DECISIONS.md`. Premium only for v5 samples: Pio yes, Diane and Dante (v3) no |
 
@@ -50,6 +50,7 @@ Sign in once and reuse cookies. At the first 429, Cloudflare 1015, captcha or "u
 - **DNA-M**, 12 Dec 22:15: environment checked; repo push works; 23andMe password missing. Wrote this file and the rota. No DNA-A/B/C commits yet.
 - **DNA-B**, 12 Dec ~22:35 (`4fc0a12`, merged to main by DNA-M): `NEEDS LOGIN: 23andMe password`. Paper groundwork for D4 and D7 in `research/dna/B_beck_side.md`. DNA-M review: no privacy issues (deceased people and old index surnames only); grades honest (OFB = hint, #96-#192 weak); no site edits.
 - **DNA-A**, 12 Dec ~22:52 (`011d42e`, on main): session log started in `research/dna/A_paniccia_side.md`; `NEEDS NEW SESSION: 23andMe env`; working WP-D3 on Antenati. DNA-M review: clean.
+- **DNA-B**, 12 Dec ~23:05 (`df0bef4`, merged by DNA-M): `NEEDS NEW SESSION: 23andMe env`. FamilySearch NYC marriage index (~6 views): new collateral branch "Siblings of #57" (David b. 1829, Johann b. c. 1842), a find on #57, and a possible-only lead on #114 (Rosina, mother Barbara Vogel). DNA-M review: no privacy issue (all born before 1885); grading honest (index only, no % change); JSON valid. One inconsistency to fix: David b. 1829's wife is "Dorothea Lutz" in `B_beck_side.md` section 2 and "Caroline Lutz" in the new find.
 
 ## Next for DNA-A
 
@@ -61,7 +62,8 @@ Paper first, while the 23andMe password is missing:
 ## Next for DNA-B
 
 Items 1 and 2 of the first assignment are done. Next (paper, no 23andMe):
-1. WP-D7: tie the NYC Fehleisen households to David (b. 1829, m. Dorothea Lutz 1857). Use the 1870 to 1910 US censuses and the 1892/1905/1915 NY state censuses on Ancestry/FamilySearch to list David's children, their spouses and grandchildren with birth years. Mark which of the ~20 NYC marriages belong to his line. Deceased people only in commits.
+0. Fix the Dorothea / Caroline Lutz conflict for David b. 1829's wife (one record says which?).
+1. WP-D7: confirm Johann (b. c. 1842) in an Ötlingen baptism if the Ancestry Ötlingen collection covers 1840 to 1845; then tie the NYC Fehleisen households to David (b. 1829). Use the 1870 to 1910 US censuses and the 1892/1905/1915 NY state censuses on Ancestry/FamilySearch to list David's children, their spouses and grandchildren with birth years. Mark which of the ~20 NYC marriages belong to his line. Deceased people only in commits.
 2. Panama Canal Zone (non-DNA, from plan section 2): search free indexes for Christopher Tressler (b. about 1874) and other Tressler men of working age 1904 to 1914: Canal Zone employee records (NARA catalog), passenger lists New York to Colón/Cristóbal, and the Panama Canal Record. Report hits or a dated negative.
 3. When the password appears: the 23andMe pass in `B_beck_side.md` section 3, in your rota window.
 
