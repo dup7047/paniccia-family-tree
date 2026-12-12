@@ -25,10 +25,10 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 | `TWENTYTHREEANDME_PASSWORD` not visible to DNA-A/B/C (env loads only at session start). **Resolved by DNA-D**, which can see it | 12 Dec 22:10 | none now for A/B/C |
 | The plan's "local notes" on matches and the saved Templetenny and Veroli images are on Dante's machine, not in the repo | 12 Dec | Sessions rebuild what they need from 23andMe and public sites; do not ask for raw files |
 | **23andMe is unreachable from the cloud servers.** DNA-C (about 22:00) and DNA-D (22:41, new session with the password visible) both got Cloudflare Turnstile on the first sign-in page load. Not clicked, not solved, nothing entered. **No session opens 23andMe before 13 Dec 22:41 UTC**, and after that only if Dante says the route has changed. Realistic routes, for Dante to choose (see `DECISIONS.md` option 0): Dante does the match-list steps himself in his own browser, or exports/screenshots the lists for a session to code | 12 Dec 22:41 | All 23andMe work (WP-D2, D4, D5 steps 2-4, D6, D7 keywords, D8 tree) |
-| FamilySearch gave DNA-C a 429 at 22:10. All sessions: at most 1 FamilySearch search per 10 minutes, and stop for 1 hour at any 429 | 12 Dec 22:10 | |
+| FamilySearch gave DNA-C 429s at 22:10 and 23:21 (DNA-C paused to ~00:25). All sessions: at most 1 FamilySearch search per 10 minutes, and stop for 1 hour at any 429 | 12 Dec 22:10 | |
 | NLI parish registers and irishgenealogy.ie behind Cloudflare bot checks; National Archives of Ireland census/tithe site not answering (DNA-C). FamilySearch's "Ireland, Catholic Parish Registers" index is the substitute | 12 Dec 22:00 | Templetenny images cannot be re-read |
 | Ancestry sign-in blocked by Cloudflare ("Browser Validation, Error 54") from the cloud servers (DNA-A, 22:16). Do not work around it. Use FamilySearch (count your views), Antenati, NYC Open Data, NLI registers, irishgenealogy.ie instead | 12 Dec 22:16 | Ontario/Canadian arrivals and Ancestry-only censuses unreachable |
-| FamilySearch views used today (all sessions, cap 40): DNA-A 4, DNA-B ~12, DNA-C 4, DNA-D ~2, total ~22 | 12 Dec | Log your count in each commit |
+| FamilySearch views used today (all sessions, cap 40): DNA-A 4, DNA-B ~12, DNA-C 7, DNA-D ~2, total ~25 | 12 Dec | Log your count in each commit |
 | James Beck's raw file not yet available (requested 10 Dec, up to 30 days) | 10 Dec | WP-D1 steps 3 to 5 (local, not a session) |
 
 ## Package board
@@ -39,7 +39,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 | D2 sort Pio's matches | DNA-D (23andMe), DNA-A (paper) | waiting for DNA-D | |
 | D3 Zeppieri paper trail | DNA-A | in progress; children of #18 x #19 listed for 1891-1899 | #18 x #19 marriage found (Veroli 1890 act 78): #19 is Elisabetta **Cervoni** of Bauco; #19/#36/#37 to 45%, #38/#39 added as leads. Alfredo (Oneida, m. Mizzoni) is son of Vincenzo Zeppieri, **not** a sibling of #9, so a Mizzoni-line match does not test #18/#19. Children 1891-99: Francesco (d. 1892), Ettore and Maria (stillborn), Egeziaca 1897: **only Egeziaca survived**, so no documented siblings of #9 with descendants before 1900 (later Veroli births not online). Weak point remains: is the 1897 Egeziaca #9 (55%)? |
 | D4 James's matches | DNA-D (23andMe), DNA-B (paper) | paper groundwork done; waiting for DNA-D | collateral lists for #24, #48, #96, #192 and keyword lists in `B_beck_side.md` |
-| D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1 partly done (Griffith's); registers blocked | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
+| D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1: Griffith's done; Templetenny/Kilbeheny Catholic registers seem **not indexed** on FamilySearch (one check left); NLI images need Dante's machine (`DECISIONS.md` R2) | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-D (23andMe and records), DNA-A (paper) | 23andMe part blocked; Venezuela records pass done | FamilySearch: ~1,100 Paniccia records in Venezuela (Lara cluster pre-WWII; Caracas/Valencia group 1930s-60s); **no record of #4 Umberto in Venezuela**. Weak negative only |
 | D7 Fehleisen/Tressler | DNA-B (paper), DNA-D (keywords) | marriage, death and census index passes done; site updated | Johann (b. c. 1842, parents David x Maria C. Gerst) added as likely sibling of #57; David b. 1829's line listed; descendant surnames for the match sweep. No % changed |
 | D8 Sutcliffe placement | DNA-C (paper), DNA-D (match tree) | NYC index pass done; needs match tree | No Selbig marriage in NYC 1887-1950; no Sutcliffe x Hilton; lead: Kings 1904 Christina Sutcliffe x Burton Philbrook |
@@ -66,6 +66,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **DNA-A**, 12 Dec ~23:25 (`fe03067`, on main): WP-D3 summary table; Bauco inventory (22 registers; #19 born before the first online year); 1871 Cervoni births and a Bauco Pietro Zeppieri (not #18) noted. DNA-M review: clean; grades honest.
 - **DNA-B**, 12 Dec ~23:15 (`f269941`, merged by DNA-M): Dorothea/Caroline Lutz conflict documented as unresolved; David's and Johann's children filled in; possible Johann Wilhelm x Maria Kaiser line (Oyster Bay) as a lead on #57; Panama Canal Record 1907-16 searched, **no Tressler** (dated negative; NARA catalog down). DNA-M review: clean (all born 1900 or earlier), grades honest, JSON valid; DNA-M added one missing full stop in the site text.
 - **DNA-B**, 12 Dec ~23:35 (`e6ea080`, `115a7a4`, merged by DNA-M): #114 David remarried Marie Barbara Vogel, Ötlingen 1846 (index; groom's parents match his 1827 marriage), so #115 died 1843-46 and Rosina (m. Spath, NYC 1875) is a likely half-sister of #57; Johann's 1841 baptism (index). Old Rosina find relabelled superseded. DNA-M review: clean, honest (no % change), JSON valid. Merge conflict on line 219 resolved to DNA-B's line plus DNA-M's full stop; checked nothing from main was lost.
+- **DNA-C**, 12 Dec ~23:35 (`6e96fd6`, merged by DNA-M): FamilySearch round 2 (3 searches, one 429): Ballyporeen and Kilbeheny Catholic registers appear not to be indexed; Dunlea a long-lived Ballyporeen name (context only, correctly not tied to #61). Logged one extra 23andMe sign-in page load at 23:21 (Turnstile, nothing entered) made before it pulled the 22:41 rule. DNA-M review: clean, honest; the slip is logged and will not recur. 23andMe page loads today, all sessions: 3 (C 2, D 1).
 
 ## Next for DNA-A
 
@@ -85,10 +86,10 @@ D7 paper and the Tressler Panama check are done as far as free sources go. Remai
 
 ## Next for DNA-C
 
-Step 1 is as far as the blocked register sites allow. Next (paper; FamilySearch at most 1 search per 10 minutes):
-1. FamilySearch "Ireland, Catholic Parish Registers, 1740-1900": Ballyporeen/Templetenny, 1838 to 1850, father Michael with any Danaher/Dinehor spelling, and the 1840 marriage. Then Kilbeheny (Co. Limerick) for the same couple. Record townland and sponsors.
-2. WP-D8: Christina Sutcliffe x Burton Philbrook (1904): test whether this is #29's sister (1910/1920 census, FamilySearch). Selbig in Nassau County and Florida (FamilySearch, Find a Grave if reachable).
-3. Panama Canal Zone (plan section 2), Irish/English men of working age 1904 to 1914: the Moore brothers (b. 1870 to 1884), Mansfield brothers, Sutcliffe brothers (Alfred, Christopher, Joseph, Morris). Free indexes only (NARA catalog, Panama Canal Record, passenger lists to Colón/Cristóbal). DNA-B does the Tressler men.
+1. After the FamilySearch pause (~00:25): the one queued direct check (1840 marriage, surname Dunlea, Ballyporeen). If empty, write a dated negative: WP-D5 step 1 can go no further from cloud servers (now `DECISIONS.md` R2 for Dante).
+2. WP-D8: Christina Sutcliffe x Burton Philbrook (Kings 1904): is she #29's sister? (1910/1920 census on FamilySearch.)
+3. Panama: DNA-B found in the Canal Record a Sutcliffe, John W. (letter list, vol 4, 1910-11) and Mansfields J. S./Julius S. and Henry C. (vols 1, 2, 3, 5, 9). Test whether any belongs to our Sutcliffe or Mansfield families (ages, birthplaces in censuses). Moore is too common there (244 hits): skip unless a first name from the tree matches.
+4. Then `DONE: DNA-C` with what stays open (23andMe pass; NLI images).
 
 ## Next for DNA-D
 

@@ -38,6 +38,8 @@ Not recommended: uploading Dante's own file anywhere (adds nothing beyond his pa
 |---|---|---|---|---|
 | R1 | Comune di Veroli, Stato Civile: full copy (or extract with parents) of the marriage of #8 Pio Paniccia x #9 Egeziaca Zeppieri, about 1920 to 1924 | Whether #9 is the Egeziaca born 30 Jun 1897 to #18 Pietro Zeppieri x #19 Elisabetta Cervoni. Today 55%; the act naming her parents would make it probable or proved, and lift #18, #19, #36 to #39 with it | Usually free or a small fee/stamp (**unconfirmed**) | Italian draft in `A_paniccia_side.md` ("Strongest paper step for #9"); you add name, address and ID |
 
+| R2 | Re-read, on your own computer, the saved NLI Templetenny (Ballyporeen) register images: the 1840 marriage of Michael Dinehor/Dinachur x Johanna Denlay/Dinlay and the 31 Dec 1842 baptism of Alicia. Note the townland (Griffith's suggests Kilnamona or Kiltankin), the sponsors, and whether the bride's name could be Dunlea | Whether #61 Alice Danaher is the 1842 Alicia; Dunlea vs Donnelly for #123 | Free (images already saved) | Nothing to send. The NLI site and FamilySearch are closed to the cloud sessions |
+
 **DNA-M view: yes to R1.** It is the single most valuable paper step on the Paniccia side, and it needs no DNA access.
 
 ## 2. Message templates (generic; fill in privately)
