@@ -43,7 +43,7 @@ Sign in once and reuse cookies. At the first 429, Cloudflare 1015, captcha or "u
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-A | waiting for password; monthly check due 12th | |
 | D7 Fehleisen/Tressler | DNA-B | NYC index pass done; census linking next | ~20 Fehleisen marriages in NYC 1875-1927, none yet tied to David |
 | D8 Sutcliffe placement | DNA-C | paper part can start | |
-| D9 decision sheet | DNA-M | after D2, D4, D5 have results | |
+| D9 decision sheet | DNA-M | draft: options, prices, templates done; match list waits for D2, D4, D5 | `DECISIONS.md`. Premium only for v5 samples: Pio yes, Diane and Dante (v3) no |
 
 ## Session log
 
