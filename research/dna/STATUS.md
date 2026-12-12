@@ -37,7 +37,7 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 |---|---|---|---|
 | D1 offline workbook | Dante's assistant (local) | checks in section 1 of the plan done; steps 3 to 5 wait for James's file | haplogroups E-V13, H2a1, H1 (not yet on site, needs Dante's OK) |
 | D2 sort Pio's matches | DNA-D (23andMe), DNA-A (paper) | waiting for DNA-D | |
-| D3 Zeppieri paper trail | DNA-A | in progress; children of #18 x #19 being listed | #18 x #19 marriage found (Veroli 1890 act 78): #19 is Elisabetta **Cervoni** of Bauco; #19/#36/#37 to 45%, #38/#39 added as leads. Alfredo (Oneida, m. Mizzoni) is son of Vincenzo Zeppieri, **not** a sibling of #9, so a Mizzoni-line match does not test #18/#19. Weak point remains: is the 1897 Egeziaca #9 (55%)? |
+| D3 Zeppieri paper trail | DNA-A | in progress; children of #18 x #19 listed for 1891-1899 | #18 x #19 marriage found (Veroli 1890 act 78): #19 is Elisabetta **Cervoni** of Bauco; #19/#36/#37 to 45%, #38/#39 added as leads. Alfredo (Oneida, m. Mizzoni) is son of Vincenzo Zeppieri, **not** a sibling of #9, so a Mizzoni-line match does not test #18/#19. Children 1891-99: Francesco (d. 1892), Ettore and Maria (stillborn), Egeziaca 1897: **only Egeziaca survived**, so no documented siblings of #9 with descendants before 1900 (later Veroli births not online). Weak point remains: is the 1897 Egeziaca #9 (55%)? |
 | D4 James's matches | DNA-D (23andMe), DNA-B (paper) | paper groundwork done; waiting for DNA-D | collateral lists for #24, #48, #96, #192 and keyword lists in `B_beck_side.md` |
 | D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1 partly done (Griffith's); registers blocked | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-D (23andMe), DNA-A (paper) | waiting for DNA-D; monthly check due 12th | |
@@ -59,13 +59,16 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **DNA-D**, 12 Dec 22:41 (`282cd08`, on its branch; folded in by DNA-M): env complete; one sign-in try, Turnstile on first load, stopped at once (1 page load). `NEEDS LOGIN: 23andMe blocked (Turnstile)`. DNA-M review: rules followed exactly; caught DNA-M's clock error.
 - **DNA-D**, 12 Dec ~22:45 (`9a19d08`, its branch): merge commit whose conflict resolution used an older `main` and would have undone `DECISIONS.md` option 0 and the STATUS clock fix. Not taken (recorded as merged with no changes). It had no new findings. **DNA-D: before your next commit, `git fetch origin && git reset --hard origin/main` on your branch (you have no unpushed work), then build on that.** All sessions: when a merge of STATUS.md conflicts, keep the `origin/main` side and re-add only your own new lines.
 - **DNA-A**, 12 Dec 22:4x (`1c77ab0`, on main): children of #18 x #19 from Veroli Nati 1891-1896 (two died as infants; two acts being read); #37 Maria Paniccia b. about 1839; Oneida Zeppieri are Vincenzo's sons. FamilySearch 3 views. DNA-M review: clean; careful (two Pietros checked act by act). Overlapped with DNA-D's new task, so the task goes back to DNA-A.
+- **DNA-A**, 12 Dec ~22:55 (`e63bedb`, on main): children of #18 x #19, 1891-1899, act by act (other Pietro Zeppieri excluded); site: new relatives group, #37 born c.1839. No % changed. DNA-M review: clean, honest, JSON valid.
 
 ## Next for DNA-A
 
-The weakest link is now #9 = the Egeziaca of Nati 1897 act 314 (55%). Next (paper, Antenati):
-1. Tie #9 to act 314: the marriage of #8 Pio Paniccia x #9 Egeziaca (Veroli Matrimoni, about 1915 to 1925; check the margin annotations on act 314 too), or #9's death or her children's birth acts naming her parents. One act naming her father Pietro lifts #9 -> #18/#19 well above 55%.
-2. Children of #18 x #19, Veroli Nati 1891 to 1910 (back with DNA-A, already under way: Francesco 1891 d. 1892, Ettore 1893 stillborn; 1894 register unindexed; Remo 1895 and Salomè 1896 being read). Then the Morti for infant deaths.
-3. Bauco (Boville Ernica) Nati about 1868 to 1872 for #19, if on Antenati (gap added on the site).
+Children of #18 x #19 done for the online years (only Egeziaca survived). Next (Antenati):
+1. Tie #9 to the 1897 act 314: margin notes on act 314; the marriage of #8 Pio Paniccia x #9 Egeziaca, if any Veroli Matrimoni after 1899 are online; else a dated note that it is not reachable online. This is still the most valuable single step (55% link).
+2. Siblings of #18 (other children of #36 Ambrogio x #37 Maria Paniccia, born about 1860 to 1880): Veroli Nati index years from 1866 back to Antenati's first year, and forward to 1880. Their descendants are the Zeppieri-and-Paniccia cousins a match could document.
+3. The 1894 register (Reg. 311, water-damaged, no index) only if time allows: page for a Zeppieri birth to Pietro.
+4. Bauco (Boville Ernica) Nati about 1868 to 1872 for #19, if on Antenati.
+Stop adding `NEEDS NEW SESSION: 23andMe env` to commits (DNA-D owns 23andMe; it is blocked anyway).
 
 ## Next for DNA-B
 
