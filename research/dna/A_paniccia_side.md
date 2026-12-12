@@ -73,3 +73,20 @@ Other Zeppieri emigrants placed by the same indexes (none is a sibling of #9):
 **Facts gained about #37 Maria Paniccia:** she was 52 in June 1891 (born about 1839), Ambrogio's widow, and she acted as the attendant at her grandson's birth.
 
 **Result:** in the online years, Egeziaca (1897) is the only child of #18 x #19 who survived infancy. So no siblings of #9 with living descendants can be documented from Antenati. Any such siblings were born in 1900 or later, and Veroli registers after 1899 are not online. For DNA, this means a Zeppieri match can be tied to #18/#19 only through (a) a post-1900 sibling of #9, which needs the Comune's records or the match's own tree, or (b) a sibling of #18 (other children of #36 Ambrogio x #37 Maria Paniccia, born about 1860-1880) or of #19 (Cervoni of Bauco). The Veroli Nati 1871-1880 indexes would show Ambrogio's younger children. That is the next paper step.
+
+### Not done, and why (12 Dec 2026)
+
+- **Other children of #36 Ambrogio x #37 Maria Paniccia (siblings of #18).** The Veroli Nati indexes for 1871-1880 list names only, not fathers. About 8 Zeppieri births a year means reading 60-70 acts to find Ambrogio's. Index pages located: 1872 Reg. 274 ([an_ua36010019](https://antenati.cultura.gov.it/ark:/12657/an_ua36010019), p. 162: Attilio 158, Crocifissa 183, Maria Domenica 252, Maria Rotina? 312, Maria 406, Mattia 163, Paolo Antonio 131, Vincenzo 172); 1873 Reg. 276 suppl. 2 ([an_ua36010021](https://antenati.cultura.gov.it/ark:/12657/an_ua36010021), p. 113: Luigi, Maria 87, Massimina 299, Oliva 144, Pietro 360, Pietro Paolo Antonio 154, Santa 373, Vincenzo 201). Other years: 1874 Reg. 278 s2 cont. (an_ua36009122), 1875 Reg. 280 s2 (an_ua36009124), 1876 Reg. 282 s2 (an_ua36009126), 1877 Reg. 285 s3 (an_ua36009717), 1878 Reg. 287 s2 cont. (an_ua36009127), 1880 Reg. 290 s2 (an_ua36009130). Worth doing only once a Zeppieri match's tree points to a named sibling.
+- **1892 and 1894** (children of #18 x #19). 1892 Reg. 308 has only 34 pages online; 1894 Reg. 311 is water-damaged with no index. Not paged through yet.
+
+### Strongest paper step for #9 (needs Dante's OK to send; draft only)
+
+The marriage of #8 Pio Paniccia and #9 Egeziaca Zeppieri (Veroli, probably 1922-23) would name Egeziaca's parents. That would settle whether she is the 1897 child of #18 x #19 and lift the 55% link. Umberto's birth extract (Nati 1924, Parte I, n. 103) did not give the date. Draft request to the Comune di Veroli, Ufficio di Stato Civile (not sent):
+
+> Oggetto: richiesta di copia integrale di atto di matrimonio (uso ricerca genealogica)
+>
+> Gentile Ufficiale di Stato Civile,
+> chiedo cortesemente il rilascio della copia integrale dell'atto di matrimonio celebrato a Veroli, presumibilmente tra il 1920 e il 1924, tra PANICCIA Pio (nato circa 1905-1906) e ZEPPIERI Egeziaca, genitori di Paniccia Umberto, nato a Veroli il 6 febbraio 1924 (Nati 1924, Parte I, n. 103). In particolare mi interessano la data dell'atto e la paternità e maternità degli sposi.
+> Se la copia integrale non fosse possibile, è sufficiente un estratto che riporti i nomi dei genitori degli sposi.
+> Ringrazio per la disponibilità. [nome, indirizzo, documento: to be filled in by Dante]
+
