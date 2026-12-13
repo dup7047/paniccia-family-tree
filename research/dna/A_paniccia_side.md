@@ -192,3 +192,17 @@ Antenati holds only 11 Torrice registers: Nati 1873, 1879, 1880, 1891; Matrimoni
 - **Zeppieri in Torrice:** one entry only, **Nati 1891 act 6** (Reg. 258, an_ua36011483 p. 4): Pietro Zeppieri, born 8 Jan 1891, contrada Sant'Antonio, son of **Antonio Zeppieri, 40, agricoltore of Torrice**, by an unmarried woman not named. No link to #36 Ambrogio or #37 Maria Paniccia. No Zeppieri in the other Torrice indexes read (the 1880 index is water-damaged and only partly legible).
 - **Paniccia in Torrice:** common. Deaths 1887 (Carmela, Liberatore, Angelo), 1895 (Enrico, Maria, Sebastiano, Giovanni, Loreto, Giacomo); marriages 1877 (Luigi, Angelo Maria, Maria Giovanna). **Torrice Matrimoni 1890 act 1 (Part II, 24 Sep 1890):** Tommaso **De Carolis**, 57, widower, son of the late Giovanni Battista and Maria Teodora Cervoni[?], married Teodora **Paniccia**, 36, daughter of Arcangelo Paniccia and Mariangela **De Persis**, all of Torrice.
 - **Why it matters for the match lists (hint only):** Pio's Zeppieri cluster has Torrice grandparents and a Decarolis surname, and his De Persis cluster is listed as "likely Lucia side". This act shows **Paniccia, De Persis and De Carolis families intermarrying in Torrice**, and #18's brother Domenico married an Orduini of Torrice. So a Torrice-rooted match could share DNA with Pio through Paniccia (#37's family, or #8's line) rather than through Zeppieri or Lucia's side. Side-tagging with the cousin anchors (WP-D2) must come before any conclusion. Nothing changed on the site.
+
+### 1897 Zeppieri births checked for children of Domenico Zeppieri x Rosaria Orduini (13 Dec 2026)
+
+Both 1897 volumes paged by the margin names (Reg. 316 an_ua36009925; Reg. 316 cont. an_ua36009724).
+
+| Act | Child | Father |
+|---|---|---|
+| 62 | Cristina | Flaminio |
+| 65 | Daniele Cesare Alfonso | Francesco (wife Marzoli) |
+| 125 (index 133) | Annunziata | Luigi, son of Pietro and Brigida Quattrociocchi |
+| 136 | Giovanni (stillborn) | Luigi, son of Pietro and Brigida Quattrociocchi |
+| 510 | Assunta | Giacomo, son of Giovanni Battista |
+
+Gaetano (index 274) and Michelina (index 398) were not found at those act numbers; the index numbers in this volume are offset in places. **Result:** no child of Domenico among the five 1897 acts read. The 1898 list (12 acts) is still to do. Low yield, so this thread is paused.
