@@ -243,3 +243,8 @@ Replacement method, now running:
 - **None.** "Thomas" occurs only as a first name (GLANZ Thomas).
 - So the Hodschag OSB gives no Ortenau origin for Jakob Thoma (#386) or Anna Maria Hehn (#387), who married at Hodschag on 7 Jun 1756.
 - Added to the site as unverified context finds.
+
+### MNL tithe registers (E 159) and porta tax lists (E 158) — FS views: 0
+- E 159 (cameral leased tithes): 89 Bács records from 1700–1791, including 1755, 1758, 1760, 1763 and 1765. All are county-level administration (lease contracts, income statements, council-minute extracts, Grassalkovich instructions). None is indexed under Hódság, Hodsag or Gajdobra, and none is a payer list by name.
+- E 158 (porta/dica conscriptions): 2 Bács records; nothing for Hódság or Gajdobra.
+- **No 1750s–60s Hodschag name list in any MNL online database** (E 156, E 158, E 159; the 1828 census has no Gajdobra sheet).
