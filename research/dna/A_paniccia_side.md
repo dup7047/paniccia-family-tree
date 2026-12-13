@@ -112,3 +112,23 @@ Antenati has 22 Bauco registers, with gaps: Nati 1871, 1874, 1894, 1895, 1897, 1
 | Act | Child | Father (and his parents) | Sibling of #19? |
 |---|---|---|---|
 | 27 (p. 12), 17 Mar 1871 | Marianna | Crisante Cervoni, 27, contadino, son of **Angelo** and the late Anna Zaccaglioni[?] | No. Crisante (b. about 1844) is a son of *an* Angelo Cervoni by a wife who had died by 1871. If this is #38 Angelo, Crisante would be a half-brother of #19, with #39 Salomè a second wife. Not proven: Angelo is a common name |
+| 41 (p. 17), 20 Apr 1871 | Francesco | Lorenzo Cervoni, 23, son of Giovanni and the late Anna Bettini[?] | No |
+| 69 (p. 26), 4 Jul 1871 | Rosa | Luigi Cervini (index "Cervini"), about 45, son of the late Pietro | No |
+| 112 (p. 42), 24 Nov 1871 | Giuseppe | Desiderio Cervoni, 35, son of the late Girolamo | No |
+| 117 (p. 43), 10 Dec 1871 | Loreta | Arcangelo Cervoni, 29, son of Giovanni | No |
+
+Bauco deaths: the 1891 register (Reg. 713, water-damaged) has a Salomè Cervoni, act 26, 9 Mar 1891. She was about 28, unmarried, daughter of the late Domenico, so **not #39**. The register labelled 1877 (Reg. 711, index headed 1876) has an Angelo Cervoni at act 5. He is not #38, who was alive in Dec 1890. The 1879 register (Reg. 712, 11 pages) has no index page; not paged through.
+
+## DONE: DNA-A (13 Dec 2026)
+
+Every free paper route that answers WP-D3's question within reach of this server has been tried. **WP-D2 and WP-D6 have NOT been done:** 23andMe was never reached (Cloudflare Turnstile; no 23andMe page opened by DNA-A).
+
+Still open, in order of value:
+1. **Marriage of #8 Pio x #9 Egeziaca** (Veroli, about 1922-23): not online. A draft request to the Comune is above; it needs Dante's OK to send. This is the record that would settle #9's parents.
+2. **WP-D2 and WP-D6** (Pio's match list, Venezuela/Panama sweeps, monthly watch): need 23andMe access by a route Dante chooses (his own browser, or exports).
+3. **WP-D3 DNA half:** once a Zeppieri match's tree is known, check it against the family above. A Mizzoni-linked match points first to Vincenzo Zeppieri's family, not #18/#19.
+4. **Siblings of #18** (Ambrogio x Maria Paniccia's children): 60-70 Veroli 1870s birth acts to read (indexes give no fathers). Index pages are listed above.
+5. **1892 and 1894** Veroli births (partial and water-damaged): page through for a child of #18 x #19.
+6. **Bauco:** 1879 deaths (no index); Crisante Cervoni as a possible half-brother of #19.
+
+FamilySearch views used by DNA-A: 4. Ancestry: blocked (Cloudflare), not worked around.
