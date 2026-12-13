@@ -46,3 +46,20 @@ The **1781 Szépliget visitation** (24 images) is from #192's marriage year; vis
 ## Recommendation for BKM / Dante
 1. **Highest-value paid item so far:** 15 days of KFL Matricula-Historia-online (about EUR 9): Hódság KEM 1759-1772 (113 images) and 1772-1796 (274 images); Hódság visitations 1760/1762/1767; Szépliget visitations 1767/1781. Read Beck and Thoma entries 1759-1772 first (baptisms of #193, of Beck children c.1755-1765, Hodschag Beck marriages).
 2. Ask whether the 1.d household lists have been uploaded since 2018 (Dante, by email; drafts allowed).
+
+## S5d: Historical Archive Sombor (Istorijski arhiv Sombor), holder of the Hodschag originals (13-14 Dec 2026)
+
+| Site / query | Request | Result |
+|---|---|---|
+| https://www.arhivsombor.org.rs/ (home page) | 1 | **HTTP 403 "Access Forbidden - Malware detected"** (nginx filter on this server's requests). **Blocked**, stopped; no other page of the site tried |
+| Web search (2 queries: "Istorijski arhiv Sombor matične knjige Odžaci 1759 digitalizovane"; "arhivsombor.org.rs matične knjige rimokatolička župa Odžaci fond kopija cena usluga") | - | No register list, no fonds signature and no fee schedule for Odžaci/Hodschag church books found. Only an archive-hosted paper on its court fonds (Tatjana Stevančev, 'Fondovi sreskih sudova u IA Sombor': the archive holds 548 fonds, its territory includes Odžaci) |
+
+**Result: unknown / blocked.**
+- **Free online viewing:** no evidence. The only known digital copy is KFL's (Matricula-Historia, paid), where the originals are recorded as held by the Sombor archive (KFL.VIII.8.b. Hódság_vol_337, vol_338).
+- **Index:** none found online. The Hodschag OFB (Tuffner/Schuy 1995, CD, paid) is the published index of these registers.
+- **Sombor fonds/signature:** not found. The KFL reference (KFL.VIII.8.b. Hódság_vol_337/338) is the best citable reference.
+- **Copy fees:** not found.
+
+**Not searched:** any other page of arhivsombor.org.rs (blocked); the Archives of Vojvodina's church-register list (a different archive); Internet Archive Vojvodina register uploads (BKM: Odžaci scans are 1833+ only).
+
+**For Dante (own browser may pass the filter):** arhivsombor.org.rs: look for 'Matične knjige' / 'Zbirka matičnih knjiga', the Odžaci Roman Catholic parish fonds and the fee list ('Cenovnik usluga'); or ask the archive by email (draft only; no contact from sessions).
