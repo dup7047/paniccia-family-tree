@@ -278,3 +278,11 @@ Replacement method, now running:
 - Incidental:
   - Image 024, entry 116/1911: #51 Marianna Schmidt's death, already on the site. Re-read: house Újfutak **137**, cause "aggkór", priest Raile Károly. Added as a find to #51.
   - Image 017, entry 54/1911 (31 Mar 1911): Halász Klára, 2 days old, daughter of János, railway porter, and **"Mernyák (Marnyák?) Viktória"**, Ófutak 481. Not clearly "Marinyák". This is only a name-similarity note for the Marinyák line (#13 Victoria Marinyák), not linked.
+- Progress: images 025–088 (Oct 1911 to Apr 1915) read. **No Langenecker Apollónia / Beck Jakabné, and no Beck Jakab.**
+- Unrelated Becks seen:
+  - Kliegl Éva, whose mother was Beck Margit (1911).
+  - Back Mária (1911).
+  - Greifenstein György, mason, husband of Beck Magdolna (31 Dec 1914, image 078).
+- Incidental:
+  - Image 040, page 32, entry 93: **Orbán Károly**, factory worker, husband of **Wurtz Anna**, Újfutak, about 38, died Sep 1912 (buried 26 Sep 1912). He was the first husband of the Anna Wurtz whom #24 Jakob married in 1918, which corroborates the 1918 entry ("widow of Orbán Károly").
+  - Image 077: list of Futog men killed in the war (1914).
