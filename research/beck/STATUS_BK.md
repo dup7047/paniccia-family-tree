@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 15:16 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 15:17 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -90,6 +90,7 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 | `506c62b` start | 0/25 | log in `FSBK_images.md`; scope Niederschopfheim baptisms 1735-52, Thennenbach/Freiamt Becks 1730-60 |
 | `4ece5e3` catalog | 0/25 | Niederschopfheim: baptisms 1717-45 (DGS 8099760) and 1767-1809; **1745-67 only an index** (DGS 8099761, start of film). Plan: index B pages first |
 | `9946a11` catalog | 0/25 | **Tennenbach: no baptisms 1714-1809 filmed** (DGS 8104133), so the Thennenbach Beck cannot be tested on FamilySearch |
+| `5ed62f1` DONE: FSBK | **2/25** | Both films (Niederschopfheim DGS 8099760/8099761; Tennenbach DGS 8104133) are **restricted to FamilySearch Centers**: no entry read. FSBK finished; 23 views unused. Center-visit list is under Needs Dante |
 
 **FamilySearch-only steps waiting (not FSBK's):** BK2: Hehn cards (DGS 8016405 images about 3060-3140), then the T-range film for Thoma.
 
