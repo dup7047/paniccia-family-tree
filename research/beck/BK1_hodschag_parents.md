@@ -354,3 +354,7 @@ Ellis Island index via the JewishGen gold engine (plain HTML). "Marinyak" gives 
   - **Jakab Marinyak, "Csacza"** (Čadca, the district town for Čierne), 31, married, 5 Oct 1909, *Kronprinzessin Cecilie*.
   - **Gyuri Marinyak**, 37, 8 Apr 1895, *Friesland* (b. c.1858).
   - These may be kin of #52 who stayed in the Kysuce area. Unproven.
+- Newspaper corroboration for the Queens 1931 Jacob Beck (#24 lead):
+  - **NYS Historic Newspapers** search: Cloudflare "Just a moment" challenge (403). Stopped.
+  - **Fulton History** (fultonhistory.com / fultonsearch.org): no response from this network.
+  - The JewishGen gold engine covers Ellis Island 1892–1924 only. `arrivalPort=castlefree` does not switch to Castle Garden (tested on Fehleisen/Tressler).
