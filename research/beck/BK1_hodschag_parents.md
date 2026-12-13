@@ -306,3 +306,8 @@ Replacement method, now running:
 - **z-1900-1906 complete** (images 004–099, Jan 1901 to Dec 1905; the last 1906 entries are crossed out because they continue in D VI). **No Apollónia Langenecker / Beck Jakabné.**
   - The window is now **Jan 1898 – Dec 1900** (z-1896-1900, downloading), or a death outside Futog parish.
   - Collateral: image 037 (late 1902), Brenner Antal, labourer, husband of **Langenecker Éva**.
+- **z-1896-1900 read from image 037 (Dec 1897) to the end (late 1900). No Apollónia Langenecker / Beck Jakabné.**
+  - Control: image 073 (Jul 1899), Beck Apollonia, daughter of András and Fischer Marianna. She is #24's sister, already on the site.
+  - Collateral: image 050 (1898), Orbán Károly, child of Károly and Würtz Anna.
+- **CONCLUSION:** #25 Apollonia's death is **not** in the Futog RC death books from Jan 1898 to Aug 1923 (about 420 images read). She probably died outside Futog parish, or emigrated. Site find added to #25.
+- #24 Jakob: not in Futog deaths Nov 1921 – Aug 1923, and 1923–37 is negative too; probably died after 1937 or elsewhere.
