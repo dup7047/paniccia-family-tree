@@ -104,6 +104,7 @@ Dante supplied five sanitized clues from 23andMe detail pages. Work them as **pa
 | 3. P-97 (Zeppieri and Cervini; paternal grandfather from Frosinone province; also matches a Recine) | DNA-D | Is "Cervini" the same family as #19 Elisabetta **Cervoni** of Bauco? |
 | 4. D-06 (Diane's paternal 2C, 1C1R to #6 James; a Hungarian-named shared match) | DNA-B | Which of James's grandparent couples (#24 x #25 Beck, or #26 x #27 Marinyak) D-06 descends from, via NY records of their children |
 | 5. D-05 (Diane's maternal 1C1R, Ellen Tressler side; surnames Powell, Cardinale) | DNA-C | Where Powell or Cardinale married into the #14 Tressler x #15 Mansfield families |
+- **DNA-D**, 13 Dec, Round 2 clue 3 (`D_cervoni.md`): Bauco births 1871/1874/1894/1895/1897 and marriages 1872/1892/1897 (Antenati). **Cervini = Cervoni not shown**: 11 fathers read, and each man keeps one spelling (Cervini: Luigi fu Pietro, Pietro fu Vincenzo, Domenico di Luca, Rocco; Cervoni: all others). Two loose overlaps noted (hint only). No Zeppieri in the Bauco marriage indexes; no child of #38 Angelo found; no Recine in Bauco. P-97's Cervini = Bauco place hint only. No site edits. FamilySearch views: 0.
 
 ## Next for DNA-A
 
