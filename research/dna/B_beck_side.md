@@ -90,7 +90,7 @@ Sources: NYC Open Data marriage index (1866-1937) and death index (1862-1948), f
 
 | Sibling | Marriage (NYC index) | 1940 census (FamilySearch index) | Children known |
 |---|---|---|---|
-| Joseph, b. c.1900 Hungary | **Joseph Marinak x Veronica Luhmann, Manhattan, 18 Mar 1925** (cert 9526) | Queens Village, Queens: Joseph 40 (b. Hungary), Veronica (b. c.1907 NY) | **Victoria (b. 1926), Joseph (b. 1930)** |
+| Joseph, b. c.1900 Hungary | **Joseph Marinak x Veronica Luhmann, Manhattan, 18 Mar 1925** (cert 9526) | Queens, 1940: Joseph 40 (b. Hungary), Veronica (b. c.1907 NY) | **two children, born after 1925** (names withheld: living-person rule, DNA-M) |
 | August, b. 10 Sep 1903 | **August J. Marinak x Margaret R. Brogle, Manhattan, 3 Jan 1926** (cert 155) | Bronx: August (b. c.1905) and Margaret (b. c.1907) | none listed in the index entry |
 | Rose, b. 30 Aug 1905 (public tree: d. 1965) | not found under any Marinak spelling to 1937 | not found as Marinak | unknown |
 | Helen, b. 7 Jan 1907 | not found to 1937 | Bronx, single, b. c.1907 | none in 1940 |
@@ -101,7 +101,7 @@ Sources: NYC Open Data marriage index (1866-1937) and death index (1862-1948), f
 
 Not siblings of #13 and not counted: August **Anton** Marinyak (b. 1896 Budapest) x Caroline L. Maurer, Manhattan 1919 (cert 12067; the site already notes he is not a proven child of #26); Michael Marinak (b. c.1911 NJ) x Mary Ondreika, 1937. The Bronx death of Rose Marinak, 4 Mar 1932, aged 58 (cert 2107), is #27 (already on the site).
 
-**Marinyak reading:** in 1940, only **Joseph x Veronica Luhmann** is documented with children (a daughter born 1926 and a son born 1930). Their children's children would be Diane's 2C, the right degree for D-06. August, Julius Jr. and Mary Berkland were married by 1940; their children would have been born mostly after 1940. Rose and Anton are unresolved.
+**Marinyak reading:** in 1940, only **Joseph x Veronica Luhmann** is documented with children (two, born after 1925). Their children's children would be Diane's 2C, the right degree for D-06. August, Julius Jr. and Mary Berkland were married by 1940; their children would have been born mostly after 1940. Rose and Anton are unresolved.
 
 ### 6b. Beck side (siblings of #12 Aloys; parents #24 Jakob x #25 Apollonia Langenecker)
 
