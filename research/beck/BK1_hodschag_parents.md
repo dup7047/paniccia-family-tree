@@ -311,3 +311,14 @@ Replacement method, now running:
   - Collateral: image 050 (1898), Orbán Károly, child of Károly and Würtz Anna.
 - **CONCLUSION:** #25 Apollonia's death is **not** in the Futog RC death books from Jan 1898 to Aug 1923 (about 420 images read). She probably died outside Futog parish, or emigrated. Site find added to #25.
 - #24 Jakob: not in Futog deaths Nov 1921 – Aug 1923, and 1923–37 is negative too; probably died after 1937 or elsewhere.
+
+## NYC death index (NYC Open Data 797j-9xvg), BKM item (13 Dec) — FS views: 0
+- **#25 Apollonia:** Beck/Peck with Ap-/Appol-/Paul-/Pol- forenames, all years. Deaths 1898–1918 are only the 1906 entries aged 62 and 66, which don't fit. **Negative** (finding graded "unverified", per the convention).
+- **#24 Jakob (b. 31 May 1865):** 22 Jacob/Jakob Beck/Peck deaths 1922–48. Best fit: **Jacob Beck, Queens, 2 Dec 1931, age 66, cert. 7587**. Alternative: Jakob Beck, Queens, 9 Jun 1928, age 60, cert. 3854. Others are off by age or borough:
+  - 1939 Manhattan, 73;
+  - 1940 Richmond, 77;
+  - 1942 Manhattan, 70;
+  - 1930 Kings, 70.
+  - Added as a **lead (possible, 15–20%)** to #24. He is not shown ever to have left Futog.
+- The certificate viewer a860-historicalvitalrecords.nyc.gov returned **Access Denied (Akamai)** to curl and to the headless browser. Not bypassed.
+- **NEEDS DANTE (free):** open the 1931 Queens death certificate 7587 (Jacob Beck) at a860-historicalvitalrecords.nyc.gov in a normal browser. Check the parents (Andreas Beck × Marianna Fischer?), birthplace (Futog/Hungary/Yugoslavia), informant (Aloys?) and address (Long Island City / Queens Village?).
