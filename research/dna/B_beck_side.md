@@ -79,3 +79,41 @@ Every free route in this session's scope is used. Still open:
 - **NARA RG 185** search for Tressler: catalog under maintenance on both tries.
 - **Ötlingen register images** (to see the 1841, 1846 and 1847 entries rather than index lines, find #115's burial and Johann Wilhelm's 1834 baptism): Ancestry is blocked by a bot check; the FamilySearch index has no burial or 1834 baptism.
 - The Dorothea vs Caroline Lutz conflict for David b. 1829's wife.
+
+## 6. Round 2, clue 4: D-06 (13 Dec 2026)
+
+**Question:** D-06 is Diane's paternal 2C (about 3-6%), so a 1C1R of #6 James: a grandchild of a sibling of #12 Aloys Beck or of #13 Victoria Marinyak. Which sibling lines are documented in New York with children who could have grandchildren? This is **not** an identification of D-06.
+
+Sources: NYC Open Data marriage index (1866-1937) and death index (1862-1948), free; FamilySearch indexes (NYC marriages 1829-1938, 1940 census): 3 search pages plus 1 sign-in this round. People born after 1925 appear by first name and birth year only.
+
+### 6a. Marinyak side (siblings of #13 Victoria; parents #26 Julius x #27 Rose Rieder)
+
+| Sibling | Marriage (NYC index) | 1940 census (FamilySearch index) | Children known |
+|---|---|---|---|
+| Joseph, b. c.1900 Hungary | **Joseph Marinak x Veronica Luhmann, Manhattan, 18 Mar 1925** (cert 9526) | Queens Village, Queens: Joseph 40 (b. Hungary), Veronica (b. c.1907 NY) | **Victoria (b. 1926), Joseph (b. 1930)** |
+| August, b. 10 Sep 1903 | **August J. Marinak x Margaret R. Brogle, Manhattan, 3 Jan 1926** (cert 155) | Bronx: August (b. c.1905) and Margaret (b. c.1907) | none listed in the index entry |
+| Rose, b. 30 Aug 1905 (public tree: d. 1965) | not found under any Marinak spelling to 1937 | not found as Marinak | unknown |
+| Helen, b. 7 Jan 1907 | not found to 1937 | Bronx, single, b. c.1907 | none in 1940 |
+| Anton, b. 23 Dec 1908 | not found to 1937 | not found by name. A "Rita Marinak" (b. c.1908 NY, Bronx) with children (b. 1927 and 1929) may be his wife: **not tested** | unknown |
+| Mary Helen, 1910-1989 | **Mary H. Marinak x Raymond C. Berkland, Bronx, 4 Sep 1937** (cert 7499) | Bronx, University Ave, with her widowed father #26 | none listed |
+| Julius Jr., b. c.1913 | not found to 1937 | Bronx: Julius (b. c.1913) with wife Isabelle (b. c.1914) | none listed |
+| Gyula, b. 1898 Budapest | | | probably died young (site note) |
+
+Not siblings of #13 and not counted: August **Anton** Marinyak (b. 1896 Budapest) x Caroline L. Maurer, Manhattan 1919 (cert 12067; the site already notes he is not a proven child of #26); Michael Marinak (b. c.1911 NJ) x Mary Ondreika, 1937. The Bronx death of Rose Marinak, 4 Mar 1932, aged 58 (cert 2107), is #27 (already on the site).
+
+**Marinyak reading:** in 1940, only **Joseph x Veronica Luhmann** is documented with children (a daughter born 1926 and a son born 1930). Their children's children would be Diane's 2C, the right degree for D-06. August, Julius Jr. and Mary Berkland were married by 1940; their children would have been born mostly after 1940. Rose and Anton are unresolved.
+
+### 6b. Beck side (siblings of #12 Aloys; parents #24 Jakob x #25 Apollonia Langenecker)
+
+| Sibling | Marriage | Notes |
+|---|---|---|
+| Maria, b. 18 Aug 1891 | **Nick Brandt x "Mari Beck", Manhattan, 9 Jan 1915** (NYC Open Data cert 1569; the site's "no. 734" is a different series) | 1920 census (site): Bronx, son Jacob A. (b. c.1916) |
+| **Apollonia, b. 24 Jun 1893** (or Rozina, b. 3 Mar 1896) | **NEW: Appolonia Beck, b. c.1896 Hungary, parents "Jacob" and "Appolonia Langenecker", married Ewald Zippel, Manhattan, 24 Nov 1924** (FamilySearch NYC marriage index; NYC Open Data cert 35231) | The parents' names match #24 x #25 exactly, so this is a **likely** sister of #12. The stated age fits Rozina (1896) better than Apollonia (1893); the first name fits Apollonia. Ewald Zippel died Bronx, 30 Dec 1929, aged 34 (cert 10115). A Harry A. Zippel died Bronx, 17 Nov 1931, aged 6 months (possibly their child, not tested) |
+| Anna, b. 1 Sep 1889 | not found | |
+| Rozina, b. 3 Mar 1896 | **not** the "Rozi Beck" who married Julius Schwarz, Manhattan, 17 Sep 1913: FamilySearch gives that bride's parents as Anton Beck and Regina Weiss (ruled out, 13 Dec) | |
+
+**Zippel follow-up (FamilySearch, 13 Dec 10:42 UTC, 1 search):** Ewald Zippel's death record (Bronx, 30 Dec 1929, buried 2 Jan 1930) gives him born c.1895 in Germany, son of Louis Zippel and Lena May. Zippel households in the Bronx 1925-1950 (1930 and 1940 census indexes, deaths): **no Apollonia, Pauline or Polly Zippel** and no Zippel children of the right age with an Ewald or Apollonia parent. She was a widow by April 1930, so she probably remarried, was indexed under a different spelling, or lived outside the Bronx. NYC Open Data marriage index 1930-1937: **no Zippel bride** of any first name, so no NYC remarriage under that surname to 1937. 1930 census by first name Apollonia, born Hungary, New York (FamilySearch, 13 Dec 11:00): the only Bronx woman of the right age, 'Appaliona Gass' (b. c.1896, wife of Otto Gass), is ruled out: Otto Gass married Apollonia Eschbach in Manhattan in 1911 (NYC cert 28816). Still open: the 1930 census by other first-name forms (Pauline, Polly, Paula) (Apollonia/Pauline/Polly) with a Hungarian birthplace, and a remarriage after 1937 or outside NYC.
+
+**Beck reading:** two of Aloys's sisters were in New York (Maria Brandt from 1915; Apollonia Zippel from 1924), (the 1913 'Rozi Beck x Julius Schwarz' is another family). The Brandt line had a son by 1916, so it fits the right generation. Whether the Zippel couple left children is the next question (1930 census).
+
+**What this means for D-06:** both sides have candidate lines of the right generation: the Marinyak side through Joseph x Veronica Luhmann, the Beck side through Brandt and possibly Zippel or Schwarz. The Hungarian-named shared match fits either side, since both families came from Hungary (Futog Becks are Danube Swabian; the Marinyaks are from Budapest). The deciding step is relatives-in-common on 23andMe: if D-06 shares matches with D-09 (the Hungary-located match) and with known Rieder/Mór matches, that points to the Marinyak side; Brandt, Zippel or Schwarz surnames in D-06's tree would point to the Beck side. That waits on `DECISIONS.md` option 0.
