@@ -203,3 +203,17 @@ Real hits, all read:
 Remaining open free routes for BK1:
 - this sweep;
 - Google Books snippets (quota resets tomorrow).
+
+### Correction: UB Freiburg full-text coverage (Dec 13, 2026 11:37 AM ET)
+Control queries show the full-text search only works where OCR exists:
+- *Schau-ins-Land* 1900: "Breisgau", "Freiburg" and "Kirche" each return only the baseline pages; the page OCR is empty.
+- *Die Ortenau* 1929: "Offenburg" returns 3 pages (baseline). By contrast, 1950 returns 47 and 1960 returns 148.
+
+So:
+- The *Schau-ins-Land* full-text sweep (1873–1908) proves nothing; it has been stopped.
+- The *Die Ortenau* zeros for volumes before about 1950 prove nothing either.
+- The post-1950 *Die Ortenau* result stands.
+
+Replacement method, now running:
+- Article titles (METS LABELs) for every *Schau-ins-Land* volume 1873–2015 and *Die Ortenau* 1910–1949, grepped for Ungarn, Auswander-, Hodschag, Batschka, Banat, Kolonist, Tennenbach and Schopfheim.
+- Any matching article will be read page by page from the images or OCR.
