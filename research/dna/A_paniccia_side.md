@@ -132,3 +132,16 @@ Still open, in order of value:
 6. **Bauco:** 1879 deaths (no index); Crisante Cervoni as a possible half-brother of #19.
 
 FamilySearch views used by DNA-A: 4. Ancestry: blocked (Cloudflare), not worked around.
+
+### Bauco marriages, follow-up after DONE (13 Dec 2026)
+
+Looking for children of #38 Angelo Cervoni x #39 Salomè who married in Bauco (they would be Cervoni cousins for the 2 Cervoni/Cervini matches on Pio's list). Indexes of Bauco Matrimoni 1892 (Reg. 520, an_ua36009911) and 1897 (Reg. 521, an_ua36009912) read; every Cervoni act opened:
+
+| Act | Spouse named Cervoni | Parents | Angelo's child? |
+|---|---|---|---|
+| 1892, 21 (p. 15), 17 Oct 1892 | Teresa, 23, x Francesco Baldassarra | Arcangelo and Rosa Sordilli | No |
+| 1892, Part II, 2 | Giovanni Battista, x Rosa Viselli | transcription of a marriage elsewhere; not opened | ? |
+| 1897, 7 (p. 6), 14 Mar 1897 | Maria Luisa, 17, x Arcangelo Cocco | Domenico and Antonia Mollica | No |
+| 1897, 22 (p. 13), 20 Dec 1897 | Pietro, 54, x Filomena Bottoni | the late Arcangelo and Rosa Sordilli | No |
+
+So none of the Bauco Cervoni marriages online is a child of #38. Bauco had several Cervoni families (fathers Angelo, Arcangelo, Crisante, Desiderio, Domenico, Giovanni, Lorenzo). A Cervoni match on Pio's list therefore does not point to #19 by surname alone.
