@@ -101,6 +101,8 @@ Sources: NYC Open Data marriage index (1866-1937) and death index (1862-1948), f
 
 Not siblings of #13 and not counted: August **Anton** Marinyak (b. 1896 Budapest) x Caroline L. Maurer, Manhattan 1919 (cert 12067; the site already notes he is not a proven child of #26); Michael Marinak (b. c.1911 NJ) x Mary Ondreika, 1937. The Bronx death of Rose Marinak, 4 Mar 1932, aged 58 (cert 2107), is #27 (already on the site).
 
+**1950 census (FamilySearch index, 13 Dec 12:20 UTC, 1 search, surname Marinak, New York):** Julius Jr. (b. c.1913) with Isabel, Queens Village, no children listed. August L. Marinak (b. 1921) with wife Helen, Bronx: probably the son of August **Anton** Marinyak (b. 1896) x Caroline Maurer, the family not proven to be #26's (site note), so not counted. Thomas G. Marinak (b. 1926), wife (b. 1928) and a son (b. 1949), Bronx, and Thomas A. Marinak (b. 1929), Yonkers: parents not shown in the index, so not placed. Joseph x Veronica's household is not found under Marinak in 1950 (moved, or indexed under another spelling). Michael x Elizabeth Marinak (b. 1889/1890, Hungary/Czechoslovakia) are another family.
+
 **Marinyak reading:** in 1940, only **Joseph x Veronica Luhmann** is documented with children (a daughter born 1926 and a son born 1930). Their children's children would be Diane's 2C, the right degree for D-06. August, Julius Jr. and Mary Berkland were married by 1940; their children would have been born mostly after 1940. Rose and Anton are unresolved.
 
 ### 6b. Beck side (siblings of #12 Aloys; parents #24 Jakob x #25 Apollonia Langenecker)
