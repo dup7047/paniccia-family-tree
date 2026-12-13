@@ -43,7 +43,7 @@ Method: each year's annual index (at the end of the volume) was read for R entri
 | 1896 | Reg. 315 suppl. 2, p. 163 | 360 | Loreta | (already on site) | | child of #22 |
 
 **No Recina/Recine birth** in the indexes for 1872, 1874, 1882, 1883, 1886, 1888, 1891, 1892, 1893, 1897, 1898 or 1899 (each year's R section read; Recchia, Renzi and similar names skipped).
-**Not checked (no usable index online):** 1877 (the suppl. register has no index; the main Reg. 283 not tried), 1879 (Reg. 288 has no index at the end), 1881 and 1884 (only a fragment of about 20 pages is online), 1889 (no register online), 1894 (Reg. 311 has no index at the end). Children of #44 x #45 or of #22 x #23 born in those years would be missed.
+**Not checked (no usable index online):** 1877 (neither Reg. 283 nor Reg. 284 suppl. 2 has an index at either end; checked 13 Dec), 1879 (Reg. 288: no index at the front or the end; checked 13 Dec), 1881 and 1884 (only a fragment of about 20 pages is online), 1889 (no register online), 1894 (Reg. 311: no index at the front or the end; checked 13 Dec). These three years can only be covered by reading each act's name box, about 150 to 280 viewer pages a year. Children of #44 x #45 or of #22 x #23 born in those years would be missed.
 
 **#44's mother:** 1873 act 250 (read earlier) gave "Amelia Fantini(?)"; 1876 act 355 and 1880 act 9 read "Aurelia C?rsini" and "Aurelia F?rsini"; **1895 act 145 writes it clearly as "Aurelia Faustini".** Taken together: **#89 = Aurelia Faustini**, of Ripi.
 

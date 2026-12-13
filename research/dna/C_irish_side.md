@@ -93,6 +93,33 @@ Searched the full OCR text of **The Canal Record, vols 1 to 9 (Sep 1907 to Aug 1
 
 **Result: dated negative (12 Dec 2026) for the printed Canal Record**, with Joseph Moore as the only name worth a look if a personnel file route (NARA RG 185) ever opens. The Canal Record does not list every employee, so this is not a full negative for Panama.
 
+## 4. Round 4 (13 Dec, from 06:10 UTC): new free sources
+
+### 4a. Emigrant Savings Bank depositor database (Anbinder, Ó Gráda and Wegge, v5.1, Harvard Dataverse)
+
+The full database (15,730 depositors, accounts opened 1850 to 1858, with native townland, parish, parents and siblings) was downloaded and searched locally.
+
+| Search | Result |
+|---|---|
+| Depositor or alternate surname Danaher, Dannaher, Danagher, Dahner, Danaker, Danahin, Dinahor/Dinehor, Dunlea, Dunlay, Denlay | **None** |
+| Danaher/Dunlea anywhere in a depositor's family fields | Only unrelated people (a Hugh Danaher as a spouse, b. Westmeath side; a mother née Dunlea of Cork city) |
+| Born in Templetenny, Kilbeheny, Shanrahan/Clogheen, Ballybacon or Mitchelstown (Brigown) | About 40 depositors (e.g. Denis Quinn b. 1821 Templetenny; Barry, Kiely and McGrath of Kilbeheny). **None names a Danaher, Dunlea or Donnelly parent, sibling or spouse** |
+| Mansfield | Only the known Michael Mansfield of Mount Uniacke (brother Patrick "in US"), already on #60 as a lead |
+| Moore with a Burke wife or mother; Thomas Moore | One Thomas Moore, of Tedavnet (Monaghan), arrived single in 1848: too early for #62 (b. about 1839). Not ours |
+| Burke/Redmond; Daniel Doherty | Nothing that fits #63 or Alice's second husband |
+
+**Dated negative (13 Dec 2026).** The family was not among the bank's 1850s depositors, which fits a later arrival.
+
+### 4b. Alice before her marriage (FamilySearch, 1 search)
+
+Alice Danaher, born 1840 to 1848, resident in New York 1850 to 1865 (1850 and 1860 US census, 1855 NY State census): **no fitting entry.** The near hits are Donahue/Donoho girls with other parents. Together with 4a this points to Alice (and probably Johanna) arriving **after 1860**, shortly before her marriage to Patrick Mansfield (Charles b. about 1866). So no list of Alice's siblings can come from 1850s New York records. Next best route for her siblings: passenger lists 1860 to 1866, which can't be reached free from here (Ancestry blocked), and the Templetenny baptisms (NLI, R2).
+
+### 4c. Johanna Danaher's death (FamilySearch, 1 search)
+
+Johanna Danaher, died 1880 to 1895, New York: the 1887 Manhattan death already on the site (2 Jan 1887, age 62, cert. 597367) **does not appear in FamilySearch's NYC Municipal Deaths index**. The top results are other Danahers (a Johanna Veronica, b. 1873, d. 1909; an infant John J., 1888) and Donohue/Donahue women. So her parents and spouse can't be read from the free index. The certificate image (NYC Municipal Archives site, blocked from here) is the route, and it is worth pulling: a death return of 1887 gives birthplace, years in the US, parents' names and burial. Added to the open list.
+
+FamilySearch views today (13 Dec): 4.
+
 ## DONE: DNA-C (13 Dec 2026, about 00:45 UTC)
 
 Every free route in scope that works from cloud servers has been tried. What stays open, and why:
@@ -104,6 +131,7 @@ Every free route in scope that works from cloud servers has been tried. What sta
 | Kilbeheny (Co. Limerick) Catholic register for Dannaher | Not found in FamilySearch's index; NLI blocked | Same as R2 |
 | Tithe Applotment, 1901/1911 census site | National Archives of Ireland not answering | Retry from another network |
 | WP-D8 placement of the Sutcliffe match | Needs the match's tree (23andMe) | Option 0. Surnames to look for: Schuler/Schular, Smith (Minnie), Bruce and Ormerod (Christopher), Tressler |
+| Johanna Danaher's 1887 death certificate (Manhattan cert. 597367) | NYC Municipal Archives site (a860-historicalvitalrecords) blocked from here (403) | Pull the image from Dante's machine; it should name her parents and birthplace |
 | Panama personnel files | NARA catalog down; RG 185 not indexed free | Retry later; Joseph Moore is the only name-level lead |
 
 FamilySearch views by DNA-C: 12 Dec 7 (two 429s); 13 Dec 2. 23andMe page loads by DNA-C: 2 (both the sign-in page, Turnstile, nothing entered).
