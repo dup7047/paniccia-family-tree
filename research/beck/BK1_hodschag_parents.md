@@ -29,3 +29,15 @@ Session BK1 (session_01BoesKWJ2y4qc327vN7yJxX), 13 Dec 2026. Free sources only; 
 ## NEEDS DANTE (paid or physical routes, not taken)
 - Ortssippenbuch Hodschag (Harjung/Reimann 1976 printed, or Tuffner/Schuy 1995 CD, about EUR 30): the Johann x Katharina family page and the 'Josef Beck' widower and witness entries; any note "nach Gajdobra".
 - A look-up in the FamilySearch Library copy (943 B4do ser. B v. 9) by someone on site.
+
+## Hacker, Baden volume, read in full (borrowed on archive.org with the free account, 13 Dec)
+Werner Hacker, *Auswanderungen aus Baden und dem Breisgau* (1980), archive.org item bwb_W8-BNQ-270 (borrowed 1 h; in-book search for "Beck", 13 hits; page image read). Printed page 243 (reader n246), entries 491-516. Right-hand columns = destination code and date:
+- **496** Beck Anton, Niederschopfheim, nach U. - Fkb. | **U 1749/52**
+- **497** Beck († Johann's), Bgrs Wwe, Bötzingen, mit Kdrn - 61/841 HR 2096. | **Si 1749 08 26** (Si = probably Siebenbürgen; not Hodschag)
+- **499** Beck (o Vornamen!), Thennenbach, in Hodschag. - Schäfer (LV 101). | **U vor 1762**
+- **500** Beck (o Vornamen!), Niederschopfheim, in Hodschag. - Schäfer. | **U vor 1762**
+- Others on the page (no Hungary link to Hodschag/Gajdobra): 494 Leonhard (Bahlingen) ?U? 1740; 495 Maria (Kippenheim) ?U? 1745; 501 Barbara (Friesenheim) 1763; 503 Johann (Winden/Bühl) ?U? 1769; 504 Bartol & Franziska (Griesheim) in Kubin, U 1770; 505 Jacob (Winden) ?U 1771.
+- Other hits: p.268 (reader) 'Brandel Jacob, Holzhausen ... hat ∞ in U: Mgdl Beck verw. † Jos Schäfer, Stetten, die 1762 nach U gezogen war' (a widow Magdalena Beck in Hungary 1762); p.380 'Math H (∞ 1759 AM Beck)'.
+
+**Reading:** two Beck families from Baden (Breisgau: Thennenbach near Emmendingen; Ortenau: Niederschopfheim near Offenburg) were in Hodschag before 1762 (Hacker citing Schäfer, LV 101). An Anton Beck left Niederschopfheim for Hungary 1749/52; Falzboden's Hodschag OFB pages mention an **Anton Beck family** in Hodschag. If that is the same Anton, Niederschopfheim is a candidate home village of a Hodschag Beck line, and Anton is a candidate father of #192 Joseph alongside Johann (c.1712) and the widower Josef (c.1721). All LEAD level (name + place only).
+**Next (needs a paid/physical source):** the Hodschag OSB family of Anton Beck (children, any Joseph c.1755-60); Niederschopfheim baptisms of Anton Beck's children before 1749/52 (Offenburg-area Catholic books; Archion/matricula status not checked here).
