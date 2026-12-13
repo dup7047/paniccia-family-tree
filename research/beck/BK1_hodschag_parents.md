@@ -328,3 +328,9 @@ Replacement method, now running:
   - Beck women Anna/Rosina/Maria/Apollonia 1900–24: no hit from a Futog-area town.
   - "Beck, Apolonia", 28, 1901, from "Siaman…" is too young for #25 (b. 1867).
   - So the 1931 Queens Jacob Beck stays an unconfirmed lead (about 15–20%) until the certificate is seen.
+- Supporting check: NYC death index for #24's second wife **Anna Beck née Würtz (b. 31 Mar 1878)**, Beck/Peck, Anna/Annie, 1922–48, age fitting 1878 ±1 (39 Anna Becks in total):
+  - **Anna Beck, Bronx, 1 Apr 1932, age 54, cert. 3246**;
+  - Annie Beck, Manhattan, 31 Mar 1932, age 53, cert. 8061.
+  - None in Queens.
+  - Name and age only; not on the site. The Bronx one is worth a look alongside Queens 1931 cert. 7587, because daughter Maria Brandt lived on Arthur Ave, Bronx.
+- **NEEDS DANTE (free):** the same a860 viewer for Bronx 1932 death cert. 3246 (Anna Beck). Check for husband Jakob, maiden name Würtz/Wurtz, and birthplace Futog.
