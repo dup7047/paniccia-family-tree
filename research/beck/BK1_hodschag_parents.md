@@ -159,3 +159,20 @@ No change to #192's parentage grades beyond the already-recorded weakening of th
   - the Hodschag OSB (Harjung/Reimann 1976; about EUR 30, or the FamilySearch Library 943 B4do ser. B v. 9);
   - Lotz 1929, pp. 29–87;
   - FamilySearch, once Dante lifts the no-FS order.
+
+## Post-DONE extra sweep (Dec 13, 2026 10:15 AM ET) — FS views: 0
+
+- **MNL Urbaria et Conscriptiones (E 156)**, searched for Hódság/Hodsag/Hodschag, Gajdobra/Gaidobra, Palanka:
+  - Gajdobra: 11 records. Those before 1828 are lists of crown-estate places or unnamed estate descriptions:
+    - UC 54:13 (1748, praedium list);
+    - UC 74:46 (1749);
+    - UC 187:37 (1790);
+    - UC 188:29 (1791: 1182 souls, 119¼ sessions, no names in the regest);
+    - UC 204:12 (1791: 191 tenants, totals only).
+  - Only UC 244:1(f) (1828) is "201 sessions by name", which is too late; the 1828 census is already covered.
+  - Hódság: only UC 241:2 (an 1846 placeholder).
+  - **No 1750s–60s colonist name list in E 156.**
+- **Hungaricana** (library and archives): HTTP 403 Forbidden, also in a normal headless browser. Not pursued.
+- **Google Books API**: 429 (daily quota). Stopped per the rule.
+- **Web search** for a Hodschag HOG settler list: none online.
+- **UB Freiburg *Die Ortenau* sweep** for "Hodschag" (1910–2015): running; results to follow.
