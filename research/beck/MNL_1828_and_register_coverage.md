@@ -15,7 +15,11 @@ Hierarchy: https://adatbazisokonline.mnl.gov.hu/adatbazis/az-1828-evi-orszagos-o
 - **Futog (Neo-Futtok 62; Vetus-Futtok 104.a/b), 107 images:** no Beck in 1828. Schmidt: Neo r.64 'Mich. Schmid(t)' (colonus, 3; possibly #102); Herner: Vetus r.334 'Conradus Herner'; Fischer?: Vetus r.366 'Albertus Fiffer/Fisser' (medium-low). No Abel/Franz/Langenecker.
 - **Militics (Nemes 61, Rácz 81):** Rácz r.196 'Daniel Langeneker' (colonus, 1 son 18+; high); Rácz r.292 'Leopold Langenecker'. Schmidt: r.172 Seb., r.293 Bernard, r.297 Joseph; Fischer: Nemes r.3 Vidua, Rácz r.66 Antonius, r.283 Sim.; 'Franc: Böck/Böch' Nemes r.43 (medium).
 - **Bogáros (Torontál 12):** no Langenecker or Fischer (rows 1-336), consistent with the Langeneckers moving from Militics to Bogáros between 1828 and 1835. Schmid rows only.
-- **Gajdobra:** not listed under its own name in the Bács-Bodrog 1828 hierarchy (checked: no Gajdobra/Szépliget entry). Hodschag (36) exists; not yet read for Beck.
+- **Gajdobra:** not listed under its own name in the Bács-Bodrog 1828 hierarchy (checked: no Gajdobra/Szépliget entry). **Re-checked 13 Dec (BK1):**
+  - The online Bács-Bodrog list is numbered alphabetically and skips no. 31, exactly where "Gajdobra" falls (30 Feketehegy, 32 Gákova).
+  - So Gajdobra's 1828 sheet is absent from the database (lost or not digitised), not filed under another name.
+  - Other numbers also missing: 2, 3, 6, 7, 23, 24, 31, 38, 50, 57, 59, 74, 75, 88, 94, 97, 103-105, 108.
+  - No free route to a Gajdobra 1828 Beck household. Hodschag (36) exists; not yet read for Beck.
 
 - **Hodschag (Hódság 36), 38 images, 334 rows (taken 21 Jul 1828):** no clear Beck. One uncertain row: p.10 r.90 'Andr: Breck' (possibly 'Beeck'), colonus, 1 person 18-60; low-medium as Beck. No Thomas or Abel. Look-alikes ruled out: Bessel (r.70), Resch (r.153/172/212/334), Kreps (r.251), Pötz (r.268). This suggests the tree-148 Hodschag Becks (Johann b. c.1712 family) had died out or left Hodschag as heads of household by 1828 (weak; the list counts only heads and adults 18-60).
 
