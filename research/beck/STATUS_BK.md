@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 14:43 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 14:48 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -71,6 +71,7 @@ FamilySearch stays stopped for every session until 14 Dec (UTC). Work these non-
 | Owner | Route | What to look for |
 |---|---|---|
 | **BK1** | **Bayer, 'Wenn die Kirchenbücher reden (Niederschopfheim)', *Die Ortenau* 79 (1999), pp. 439-444.** *Die Ortenau* is digitised at UB Freiburg (unreachable earlier today: retry once) and possibly at BLB digital (reachable for BK1 today) | Emigrants to Hungary from Niederschopfheim, any Anton Beck or Beck family, dates |
+| **BK1 (next, from 14:48)** | **Finkbeiner, 'Auswanderung aus der Ortenau nach Hodschag', *Die Ortenau* 84 (2004), pp. 90 to the end** at UB Freiburg (dl.ub.uni-freiburg.de/diglit/ortenau2004/...). Pages 90-97 were read on 11 Dec (no Beck, Thoma, Hehn); **p. 98 onward was never read** (503 then). Then search UB Freiburg's *Die Ortenau* volumes for 'Hodschag' and 'Gajdobra' (other emigrant lists, village histories) | Beck, Thoma, Hehn emigrants with home village and year; any 'nach Ungarn' Beck from Niederschopfheim, Goldscheuer, Marlen |
 | **BK1** | **Online OFBs: Hodschag, Gajdobra, Filipovo** (ofb.genealogy.net, online-ofb.de): one retry each; stop at Anubis | Beck families; the 'ähnliche Personen in anderen OFBs' box for I1113 (#192); Magdalena Beck x Dominik Thoma 1780 |
 | **BK2** | **Matricula and Landesarchiv Baden-Württemberg** (Kirchenbuchduplikate; Niederschopfheim registers online from 1806 only) | Later Becks in Niederschopfheim and their naming patterns (Anton, Joseph, Johann); notes on relatives in Hungary |
 | **BK2** | **Thennenbach / Emmendingen area** (Tennenbach monastery parish, Freiamt; Emmendingen local histories, Landesarchiv online finding aids) | Beck emigrants to Hungary before 1762 |
@@ -119,6 +120,8 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 ## Log
 
 - **BK2**, 13 Dec 14:25 (`7032574`, `feb2490`, on branch `claude/dna-b-beck-side-f81im5`, merged by BKM): `BK2_origin_and_thoma.md`. No pre-1826 Hodschag books on FamilySearch; Apatin family book (Schuy 2006, family 5729 for Hehn) print-only; Wilhelm-Kallbrunner (DGS 8005635) locked to FamilySearch Centers; Hofkammerarchiv Batschka card file online but **A-B cards missing** (no Beck card); Hehn cards narrowed to images 3050-3150 of DGS 8016405. No parents added for #386/#387. BKM review: accurate, honest, site data unchanged (re-serialised only). **Over the FamilySearch cap: about 36 views by BK2 today; total about 57.** All sessions stop FamilySearch until 14 Dec.
+- **BK1**, 13 Dec (`e7d8c11`): Bayer 1999 *Die Ortenau* 79 pp. 439-444 read at UB Freiburg (works now): no Beck, no emigrants. *Mein Heimatland* part I = emigration of colonists (the part that could name families), not online. 20 BLB newspaper hits on Hodschag 1929-56: no Beck; settlers 1756-64 from Goldscheuer and Marlen, then Black Forest and Freiburg area. Clean, no site edit, FS 0.
+- **BKM**, 13 Dec 14:48: **next for BK1** (below).
 - **BKM**, 13 Dec 14:43: HathiTrust (Cloudflare challenge) and Google Books API (429, shared quota) blocked; logged in the routes table. No FamilySearch.
 - **BKM**, 13 Dec 14:42: *Mein Heimatland* 1929 parts I-II: archive.org full text (7 citing works) and catalog: only part III is online (confirmed, item 'reklame-und-denkmalschutz-1929'). Found via a 1934 review (*Volk und Rasse*, archive.org): Schäfer's parts I-II carry colonist name lists from the Ortenau and Breisgau; and **Lotz, *Aus der Vergangenheit der Gemeinde Odzaci* (1929)** is the archive-based Hodschag settlement history (not online; Needs Dante). Eimann, *Der deutsche Kolonist* (1822): Gajdobra described only (1,775 Catholic Germans, settled under Maria Theresa), no names. No FamilySearch.
 - **BK1**, 13 Dec (`1b1b7a9`, BLB part): BLB digital is reachable: Heid, *Badischer Bauern-Kalender* 1937 p. 95 (Hodschag-area settlers from Ortenau, Breisgau, Black Forest, Upper Rhine; Goldscheuer, Marlen); *Badische Kultur und Geschichte* 1929 review of *Mein Heimatland* Heft 6 (no names). *Mein Heimatland* 1929 not digitised at BLB. Clean. (Correction to BKM's earlier note: BLB **digital** works; BK2's Anubis block was on the separate regionalia.blb-karlsruhe.de.)
