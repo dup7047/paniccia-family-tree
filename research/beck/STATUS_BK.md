@@ -24,9 +24,9 @@ Last updated: 13 Dec 2026, 23:37 UTC. **Current plan: `FABLE_beck_origin_plan_v2
 
 ## Reassignment log
 
-- 13 Dec 23:58 UTC: FSBK finished S5d (blocked) and gets **S5f** (Zorn 1974 dissertation). BK1: no v2 commit yet; status asked.
+- 13 Dec 23:57 UTC: FSBK finished S5d (blocked) and gets **S5f** (Zorn 1974 dissertation). BK1: no v2 commit yet; status asked.
 
-- 13 Dec 23:58 UTC: BK2 finished S5b and gets **S5e** (open the two ÖStA items) until 08:00 UTC 14 Dec, then closes S7 with one Google Books and one Hungaricana retry (urbarium rows included).
+- 13 Dec 23:57 UTC: BK2 finished S5b and gets **S5e** (open the two ÖStA items) until 08:00 UTC 14 Dec, then closes S7 with one Google Books and one Hungaricana retry (urbarium rows included).
 
 - 13 Dec 23:56 UTC: FSBK finished S5c and gets **S5d** (Sombor archive public pages).
 
