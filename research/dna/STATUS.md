@@ -73,6 +73,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-B**, 13 Dec 00:10 (`160c667`, merged by DNA-M): `DONE: DNA-B`. NARA catalog still under maintenance (RG 185 Tressler open). Open: 23andMe pass (option 0), NARA RG 185, Ötlingen images (Ancestry blocked), Lutz conflict. DNA-M review: clean. **Reassigned** (below).
 - **DNA-M**, 13 Dec 00:10: all four DNA sessions had gone idle; DNA-M messaged A, B and D to continue from this file (C has its own 00:31 check-in).
 - **DNA-D**, 13 Dec ~00:15 (`9d38175`, merged by DNA-M): branch reset to main as asked (identifying line gone from its branch tip); `CHECKLIST_23andMe.md` for Dante (4 blocks, ~1 hour, 8 anchors by role, keyword lists, private recording tables). DNA-M review: clean, no names; linked from `DECISIONS.md` option 0. DNA-D's paper items are done; it waits for Dante's option 0 choice.
+- **DNA-A**, 13 Dec ~00:20 (`469f2e8`, on main): Bauco 1871 act 27: Crisante Cervoni (b. c.1844), son of an Angelo and the late Anna Zaccaglioni[?]; possible half-brother of #19 if this Angelo is #38 (unproven). DNA-M review: clean, honest. Acts 41/69/112/117 and the Morti still to come.
 
 ## Next for DNA-A
 
