@@ -131,6 +131,7 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 | OSB Tennenbach, Mundingen, Emmendingen (town) | None found (DNB, web) | BK1 |
 | Tennenbach monastery histories: Treffeisen 2026; Rösener (ed.) 2014 *850 Jahre Tennenbach*; Rupf 2004 | Print only; monastery/estate history, not settler families | BK1 |
 | Google Books snippets for the above | 429 today; retry tomorrow (BK1) | BK1 |
+| **Ruppertsberg (Pfalz), rk. St. Martin** (for #387 Hehn, Andreas Hehn emigrated 1746) | **Paid only: Archion** (Bistumsarchiv Speyer). Holdings: baptisms 1638-1742 and 1743-1785, marriages 1639-1784, deaths 1640-1784, confirmations 1668-1783. Neighbouring Königsbach St. Johannes (1638-1750, 1751-1784) also holds 'einzelne Einträge aus Ruppertsberg'. Matricula lists Bistum Speyer with **zero parishes**. No Ruppertsberg OFB found | BK1 |
 | Lotz, *Aus der Vergangenheit der Gemeinde Odzaci (Hodschag)* (Batschkaer Heimatbücher 1, 1929; repr. Freilassing 1964 as *Hodschag*) | **Print only**: not on archive.org (catalogue and full text, 13 Dec); cited in *Festschrift Franz Loidl* 1970 | BK2 |
 | Harjung and Reimann, *Ortssippenbuch Hodschag in der Batschka 1756-1945*, 2 vols (Deutsche Ortssippenbücher Reihe B 9) | **Print only**: not on archive.org; reviewed in *Ostdeutsche Familienkunde* 39 (1991, free full text, review only, no Beck); Hacker cites it as "OSB Hodschag Nr" | BK2 |
 | "HB Hodschag" (Heimatbuch family numbers, cited by Hacker's Pfalz volume) | Print only; no copy online | BK2 |
@@ -155,6 +156,8 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 | **BK2** | **Hodschag and Apatin sources that might name the Beck family's origin**: Hodschag Heimatbücher and memorial books (e.g. post-1945 Hodschag Heimatbuch, *Hodschag 1756-1944*), Apatin Heimatbuch, Danube Swabian settler-origin compilations (Schünemann, Kallbrunner summaries), anything on archive.org, UB Freiburg or BLB naming a Beck with a home village. Record each title with its status |
 
 ## Needs Dante (so far)
+
+- **Archion (paid) for #387 Hehn**: Ruppertsberg St. Martin baptisms 1720-1742 (Anna Maria Hehn c.1734-38, father Andreas) and marriages for Andreas Hehn; the family should vanish from the registers about 1746. Archion is the only online copy (BK1, 13 Dec). If Archion is bought, Königsbach St. Johannes 1658-1750 also has single Ruppertsberg entries.
 
 **Who to ask about the print-only books: `CONTACTS_print_books.md`** (AKdFF, Haus der Donauschwaben, IdGL, BLB, DZM, and a narrow follow-up to the Gajdobra OFB editor; exact questions included; nobody contacted).
 

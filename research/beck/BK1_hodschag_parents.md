@@ -248,3 +248,13 @@ Replacement method, now running:
 - E 159 (cameral leased tithes): 89 Bács records from 1700–1791, including 1755, 1758, 1760, 1763 and 1765. All are county-level administration (lease contracts, income statements, council-minute extracts, Grassalkovich instructions). None is indexed under Hódság, Hodsag or Gajdobra, and none is a payer list by name.
 - E 158 (porta/dica conscriptions): 2 Bács records; nothing for Hódság or Gajdobra.
 - **No 1750s–60s Hodschag name list in any MNL online database** (E 156, E 158, E 159; the 1828 census has no Gajdobra sheet).
+
+## #387 Anna Maria Hehn: Ruppertsberg registers (BKM item, 13 Dec) — FS views: 0
+- Lead being tested: Stader's "Hehn Andreas, Ruppertsberg, U[ngarn], 1746"; #387 was born about 1736 and married at Hodschag in 1756.
+- **Matricula:** "Speyer, rk. Bistum" is listed, but with no parishes online.
+- **Archion (catalogue pages only; no login, nothing bought):**
+  - Ruppertsberg, St. Martin (rk.): baptisms 1638–1742 and 1743–1785, marriages 1639–1742 and 1743–1784, deaths 1640–1784.
+  - Königsbach, St. Johannes: 1638–1750 and 1751–1784, with "Einzelne Einträge aus: Ruppertsberg".
+  - **Archion is paid** → NEEDS DANTE (added to STATUS_BK.md).
+- **No free copy, transcription or OFB for Ruppertsberg** found (web search; GenWiki OFB lists are Anubis-gated).
+- #387's grade is unchanged: Andreas Hehn of Ruppertsberg remains a lead only.
