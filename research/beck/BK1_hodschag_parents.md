@@ -375,3 +375,33 @@ Ellis Island index via the JewishGen gold engine (plain HTML). "Marinyak" gives 
     - Elsewhere: Bácsalmás 1907–13; Hajdušica, Zenta, Bulkes, Bajmok and Stanišić 1921–22; Alois, "Huthavo, Yugoslavia", 32, 1924.
     - Peck: only Erzsebet, "Capalanka", 18, 1911.
 - For DNA-B (Apollonia Beck x Ewald Zippel, widowed 1929): NYC death index, Zipp* 1924-48 (99 rows) has **no Apollonia/Pauline/Polly/Paula Zippel**. Zippel rows: Anna 40 (Kings 1927), William 90 (Bronx 1927), Ewald 34 (Bronx 1929, known), Harry A 6 months (Bronx 1931), Carolina D 76 (Queens 1936), Otto 76 (Queens 1945), Sam 56 and Lena 60 (1948; Lena perhaps Ewald's mother Lena May). So she probably remarried or left NYC before dying. Unverified negative.
+
+## DONE (Dec 13, 2026 2:51 PM ET): BK1, all free non-FS routes exhausted for 13 Dec — FS views: 0
+
+**Done today (after the first DONE):**
+- **Futog RC death books Jan 1898 – Aug 1923, read page by page (about 420 images):**
+  - #25 Apollonia is not there.
+  - #24 Jakob is not there Nov 1921 – Aug 1923.
+  - Controls found: #24's sister Apollonia (1899), #51 (1911), #50 (1922).
+  - #51's 1911 entry re-read: house 137, "aggkór".
+  - Collateral: Kehlbach (1918), Móricz (1919), Brenner (1902), Orbán/Würtz.
+- **NYC death index:**
+  - #24 lead: Jacob Beck, Queens, 2 Dec 1931, age 66, cert. 7587 (possible, 15–20%).
+  - Possible second wife: Anna Beck, Bronx, 1932, cert. 3246 (notes only).
+  - #25: negative in NYC 1898–1918.
+  - No Apollonia Zippel death 1924–48.
+- **Ellis Island index (JewishGen engine, 1892–1924):**
+  - Full residence-filtered scan, Beck 4,930 + Peck 1,956 rows, plus all Langenecker spellings: no Futog arrival for #25 or #12's sisters.
+  - Palanka and Apatin Becks noted as collateral pointers.
+  - Marinyák arrivals passed on to BKM.
+- **#386/#387:** Finkbeiner's Ortenau list has no Thoma/Hehn.
+- **#387:** Ruppertsberg registers are Archion-only (paid).
+- **MNL E 156/E 158/E 159:** no 1750s–60s name lists. 1828 census: Gajdobra sheet absent.
+- **Blocked (not bypassed):** a860 viewer (Akamai), Find a Grave, NYS Historic Newspapers and Brooklyn Newsstand (Cloudflare/captcha), Fulton History (unreachable), Hungaricana (403), Archivportal-D/DDB/BLB regionalia (Anubis), Google Books API (429).
+
+**Still scheduled:** Google Books snippet retry, 14 Dec 08:20 UTC (scheduled task in this session).
+
+**NEEDS DANTE:**
+- **Free, in your own browser:** NYC death cert. 7587 (Queens 1931) and 3246 (Bronx 1932) at a860-historicalvitalrecords.nyc.gov.
+- **Paid:** Hodschag OSB (about EUR 30); Lotz 1929, pp. 29–87; Archion (Ruppertsberg).
+- **In person:** FamilySearch Center for the Niederschopfheim and Tennenbach films.
