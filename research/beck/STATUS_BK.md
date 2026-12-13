@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 15:06 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 15:09 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -79,11 +79,17 @@ FamilySearch stays stopped for every session until 14 Dec (UTC). Work these non-
 | **BK2** | **DVHH and Donauschwaben emigrant lists** (main.dvhh.org village pages, Donauschwaben Villages Helping Hands, Batschka settler lists) | Beck heads of household in Hodschag/Gajdobra 1750-1790 with a home village |
 | **BKM** | **Free copies of *Mein Heimatland* 16 (1929), Heft 5-6** (Schäfer parts I-II): archive.org, HathiTrust, Google Books, DigiZeitschriften, other German digital libraries (BK1 has done BLB and tried UB Freiburg) | The Hodschag settler origins behind Hacker's 'Beck ... in Hodschag' entries |
 
-## FamilySearch: stopped until further notice (Dante)
+## FamilySearch: FSBK only, cap 25 (Dante, 15:09 UTC)
 
-**No FamilySearch views by any session until Dante says otherwise** (this replaces the 14 Dec restart). When Dante lifts it: each session first commits `FS <date> <session>: planned N, used so far M` here; budgets BK1 10, BK2 10, BKM 5; everyone stops if the shared total reaches 35. FamilySearch-only steps go under Needs Dante meanwhile.
+**Only session FSBK** (prefix `FSBK:`, the former Halifax session) may use FamilySearch, **at most 25 views in total**, for: (1) **Anton Beck baptisms at Niederschopfheim** (his children before he left for Hungary in 1749/52; any Joseph); (2) **Thennenbach Beck records** (Tennenbach/Freiamt area Becks of the 1740s-1760s). **BK1, BK2 and BKM stay off FamilySearch.**
 
-**FamilySearch-only steps waiting:** BK1: Niederschopfheim Catholic baptisms 1735-1752 (Anton Beck's children), Thennenbach/Freiamt Becks 1740-1760. BK2: Hehn cards (DGS 8016405 images about 3060-3140), then the T-range film for Thoma.
+FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it below and folds results into the candidate table.
+
+| FSBK commit | Views used (running) | Result |
+|---|---|---|
+| (none yet) | 0/25 | |
+
+**FamilySearch-only steps waiting (not FSBK's):** BK2: Hehn cards (DGS 8016405 images about 3060-3140), then the T-range film for Thoma.
 
 ## Standing orders (Dante, 13 Dec)
 
