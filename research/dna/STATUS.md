@@ -42,7 +42,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 | D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1: Griffith's done; Templetenny/Kilbeheny Catholic registers seem **not indexed** on FamilySearch (one check left); NLI images need Dante's machine (`DECISIONS.md` R2) | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-D (23andMe and records), DNA-A (paper) | 23andMe part blocked; Venezuela records pass done | FamilySearch: ~1,100 Paniccia records in Venezuela (Lara cluster pre-WWII; Caracas/Valencia group 1930s-60s); **no record of #4 Umberto in Venezuela**. Weak negative only |
 | D7 Fehleisen/Tressler | DNA-B (paper), DNA-D (keywords) | marriage, death and census index passes done; site updated | Johann (b. c. 1842, parents David x Maria C. Gerst) added as likely sibling of #57; David b. 1829's line listed; descendant surnames for the match sweep. No % changed |
-| D8 Sutcliffe placement | DNA-C (paper), DNA-D (match tree) | NYC index pass done; needs match tree | No Selbig marriage in NYC 1887-1950; no Sutcliffe x Hilton; lead: Kings 1904 Christina Sutcliffe x Burton Philbrook |
+| D8 Sutcliffe placement | DNA-C (paper), DNA-D (match tree) | NYC index pass done; needs match tree | No Selbig marriage in NYC 1887-1950; no Sutcliffe x Hilton; #29's sister Christina m. George Schuler, Kings 1895 (1904 Philbrook bride ruled out); new sweep surname Schuler/Schular |
 | D9 decision sheet | DNA-M | draft: options, prices, templates done; match list waits for D2, D4, D5 | `DECISIONS.md`. Premium only for v5 samples: Pio yes, Diane and Dante (v3) no |
 
 ## Session log
@@ -74,6 +74,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-M**, 13 Dec 00:10: all four DNA sessions had gone idle; DNA-M messaged A, B and D to continue from this file (C has its own 00:31 check-in).
 - **DNA-D**, 13 Dec ~00:15 (`9d38175`, merged by DNA-M): branch reset to main as asked (identifying line gone from its branch tip); `CHECKLIST_23andMe.md` for Dante (4 blocks, ~1 hour, 8 anchors by role, keyword lists, private recording tables). DNA-M review: clean, no names; linked from `DECISIONS.md` option 0. DNA-D's paper items are done; it waits for Dante's option 0 choice.
 - **DNA-A**, 13 Dec ~00:20 (`469f2e8`, on main): Bauco 1871 act 27: Crisante Cervoni (b. c.1844), son of an Angelo and the late Anna Zaccaglioni[?]; possible half-brother of #19 if this Angelo is #38 (unproven). DNA-M review: clean, honest. Acts 41/69/112/117 and the Morti still to come.
+- **DNA-C**, 13 Dec ~00:20 (`e33662a`, merged by DNA-M): WP-D8: Christina Sutcliffe (b. 1873) m. George Schuler, Kings 1895 #1974, matching her 1925 Florida death; Philbrook lead closed; likely find on #58 (index only, no % change). FamilySearch: 0 views on 13 Dec. DNA-M review: clean, honest, JSON valid.
 
 ## Next for DNA-A
 
@@ -94,7 +95,7 @@ DONE on the Beck side (13 Dec 00:10). New assignment, taken over from DNA-D item
 ## Next for DNA-C
 
 1. After the FamilySearch pause (~00:25): the one queued direct check (1840 marriage, surname Dunlea, Ballyporeen). If empty, write a dated negative: WP-D5 step 1 can go no further from cloud servers (now `DECISIONS.md` R2 for Dante).
-2. WP-D8: Christina Sutcliffe x Burton Philbrook (Kings 1904): is she #29's sister? (1910/1920 census on FamilySearch.)
+2. (Done 00:20: she is not; #29's sister m. Schuler 1895.)
 3. (Done 23:50, dated negative.) Panama: DNA-B found in the Canal Record a Sutcliffe, John W. (letter list, vol 4, 1910-11) and Mansfields J. S./Julius S. and Henry C. (vols 1, 2, 3, 5, 9). Test whether any belongs to our Sutcliffe or Mansfield families (ages, birthplaces in censuses). Moore is too common there (244 hits): skip unless a first name from the tree matches.
 4. Then `DONE: DNA-C` with what stays open (23andMe pass; NLI images).
 
