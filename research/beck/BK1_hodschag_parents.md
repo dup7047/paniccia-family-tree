@@ -334,3 +334,5 @@ Replacement method, now running:
   - None in Queens.
   - Name and age only; not on the site. The Bronx one is worth a look alongside Queens 1931 cert. 7587, because daughter Maria Brandt lived on Arthur Ave, Bronx.
 - **NEEDS DANTE (free):** the same a860 viewer for Bronx 1932 death cert. 3246 (Anna Beck). Check for husband Jakob, maiden name Würtz/Wurtz, and birthplace Futog.
+- **Find a Grave** (BKM item: a Jacob Beck died Dec 1931, NYC-area Catholic cemetery): one search request returned **HTTP 403 with a Cloudflare challenge/captcha**. Stopped per the rules; no browser retry, not bypassed. Find a Grave is blocked from this environment.
+- Ellis Island index via the JewishGen gold engine (plain HTML, no bot check): coverage seen runs to about 1924; queries for 1925–31 return nothing.
