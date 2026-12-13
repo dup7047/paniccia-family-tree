@@ -53,3 +53,12 @@ Josef Bayer, "Wenn die Kirchenbücher reden (Niederschopfheim)", *Die Ortenau* 7
 ### 5c. Blocked or not found
 - *Mein Heimatland* 1929: no free digital copy found (UB Freiburg: no such volume; Deutsche Digitale Bibliothek: metadata only). digital.blb-karlsruhe.de and regionalia.blb-karlsruhe.de both serve a browser proof-of-work check: not bypassed.
 - Matricula: the Freiburg archdiocese (Niederschopfheim, Tennenbach area) is not on Matricula; not pursued further.
+
+### 5d. Other free routes tried (13 Dec 2026, afternoon)
+- **Forum thread "Hodschag, Finanzliste von 1763"** (forum.ahnenforschung.net, thread 182282, now readable at the new address): the poster found the "Finanzliste von 1763" mentioned in a **Mein Heimatland 1929** report on the settlement of Hodschag; replies say it is probably the 1763/64 conscription of cameral subjects (house heads and male heirs) for the Vienna Hofkammerarchiv, with a copy once in Hungary, and that the real settler lists would have been with the cameral administration at Sombor. No one in the thread had the list. Nothing on Beck or Thoma.
+- **swabiantrek.com** Hodschag page: HTTP 502 (site down).
+- **DVHH** (dvhh.org/batschka/hodschag): **HTTP 429**. Stopped; not retried today.
+- **Online OFBs** (Gajdobra, Hodschag, Filipovo) on ofb.genealogy.net and online-ofb.de: both hosts serve the Anubis proof-of-work check. Not bypassed.
+- **VFKBW (Freiburg working group) "Auswanderung der Hotzen"**: a printed publication on Hotzenwald emigrants (relevant because some Hodschag settlers came from Rickenbach); not available free. Not bought.
+
+**Status of the Beck origin question after this pass:** no free source names the immigrant Beck's home village. The Ortenau list is now fully read and has no Beck. Remaining routes are all paid, on-site, or behind bot checks: the Hodschag OFB (Harjung/Reimann; Tuffner/Schuy CD), the Apatin Familienbuch (Schuy 2006), Wilhelm-Kallbrunner (FamilySearch Center only), *Mein Heimatland* 1929 (no free scan found), and the online OFBs (bot check).
