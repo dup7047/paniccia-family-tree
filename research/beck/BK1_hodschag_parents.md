@@ -290,3 +290,11 @@ Replacement method, now running:
   - #24 Jakob was a widower at his remarriage on 25 Sep 1918, so #25 Apollonia died **after Jan 1898 and before Sep 1910**, unless she died outside Futog parish.
   - Next: z-1896-1900, z-1900-1906 and z-1906-1910.
   - For #24 Jakob: images for Nov 1921 to mid-1923 are still to read.
+- **D VII complete (images 004–204, Sep 1910 to Aug 1923; image 202 "Continuatio a 1. Septembris"; 203 blank).**
+  - **#24 Jakob:** not found Nov 1921 to Aug 1923. With the earlier 1923–37 negative, he probably died after 1937 or outside the parish.
+  - Control: #50 Nicolaus Langenecker's known death (27 Jun 1922, image 193, entry 46) was found.
+  - **#25 Apollonia:** not found Sep 1910 to Sep 1918, so she probably died between 1898 and 1910.
+  - Collateral:
+    - Kehlbach Flórián, husband of Langenecker Teréz, died 30 Nov 1918 (image 147).
+    - Móricz Bálint, husband of Langenecker Mária, died 24 Oct 1919 (image 160).
+  - Site finds added to #24 and #25.
