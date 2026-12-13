@@ -210,3 +210,14 @@ All rows were added to the audit table in `STATUS_BK.md`. In short:
   - digital.seavc.rs portal: no Odžaci or Gajdobra books. Its Palanka books are Lutheran from 1895, and Futog was already used.
   - Search-engine snippets of the OFB pages: nothing.
 - **FamilySearch:** 0 views (Dante's pause still in force).
+- **Marriages 1744-1760 also read** (images 101-103, fol. 136-138).
+  - Beck marriages:
+    - 26 Apr 1746: Anton Beck of Dietingen, widower, x Kunigunda Flaig of Fischbach.
+    - 26 May 1749: Eustachius Beck x Gertrud Banholzer.
+    - 26 Nov 1750: Christianus Beck, widower, laborer, x Margaretha Hober, widow.
+    - 25 Nov 1753: Eva Beck x Ignatius Hirth.
+    - 25 Nov 1754: Anna Maria Beck x Josephus Mesner.
+    - 14 Nov 1755: Joannes Beck, widower, x Theresia B[iguss?], probably the Joannes x Theresia Grimm of the 1758/61 baptisms.
+  - 1756-60: no Beck marriage.
+  - None of these carries a Hungary note; the only "in Hungariam" marriage note in 1740-60 is the Bertsch couple of 1744.
+  - **So no Dietingen Beck couple married 1745-60 and left for Hungary.** Together with no Joseph Beck baptism there in 1750-61, **Dietingen is ruled out as #192's family's home** on the register evidence (a probable negative; register gaps are possible).
