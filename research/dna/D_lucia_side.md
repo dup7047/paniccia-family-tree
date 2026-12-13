@@ -21,3 +21,15 @@ Known children of #44 x #45 before this pass: #22 Luigi (1871); the 1873 child o
 ## Veroli births 1871-1899: Recina/Recine entries
 
 (Filled in from the annual name indexes, then from the acts.)
+
+Method: each year's annual index (at the end of the volume) was read for R entries; each Recina/Recine hit was then read in the act itself. "Index only" means the act was not opened.
+
+| Year | Index | Act | Child | Parents (from the act) | Margin notes | Effect |
+|---|---|---|---|---|---|---|
+| 1871 | Reg. 272, p. 147 | 196 | **#22 Luigi** | (already on site) | | |
+| 1872 | Reg. 274, p. 161 | | none | | | |
+| 1873 | Reg. 276 suppl. 2, p. 112 | 250 | Maria Domenica Antonia (index) | act 250 is the one the site already cites for #44 x #45 | not read again | sister of #22 |
+| 1874 | Reg. 278 suppl. 2 cont., pp. 35-36 | | none | | | |
+| 1875 | Reg. 280 suppl. 2, p. 148 | 34 (Reg. 279, p. 24) | **Enrico**, b. 29 Jan 1875, Contrada Li Zoppi; baptised in the parish of **Sant'Angelo in Villa** | Giovanni Recina, contadino, born in **Ripi**, living in Veroli; Lucia Sirizzotti, about 24, daughter of Giovanni and Angela Marcocci | died 1876 (death act 250) | brother of #22, died in infancy |
+| 1876 | Reg. 282 suppl. 2, p. 160 | 355 (same reg., p. 83) | **Egeziaca Settimia**, b. Oct 1876, Villaggio Zoppi | Lucia Sirizzotti, wife of Giovanni Recina, "son of the late Stefano and of **Aurelia C?rsini** (Corsini?), born in Ripi", contadini. Declared by the midwife | died 14 Dec 1880 (death act 330) | sister of #22, died in childhood. **New: the name of #44's mother** |
+| 1878 | Reg. 287 suppl. 2 cont., p. 93 | 80 (Reg. 286, p. 54) | **Mattia Benedetto Antonio**, b. Feb 1878, Villaggio Li Zoppi | Giovanni Recina; Lucia Sirizzotti, 25, daughter of Giovanni and Angela Marcocci | **married 24 Dec 1905** (spouse's name hard to read, perhaps "Crescenza ...") | brother of #22 who survived and married: **his descendants are the closest Recine cousins Pio could match** (Pio's 2nd cousins once removed and 3rd cousins) |
