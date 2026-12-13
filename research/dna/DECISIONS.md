@@ -1,6 +1,6 @@
 # DNA decisions for Dante (WP-D9, DRAFT)
 
-Draft of 12 Dec 2026 by DNA-M. **Not final:** the "who to message" list waits for results from WP-D2 (Pio's matches), WP-D4 (James's) and WP-D5 (Diane's Irish). Prices and terms below were read on 12 Dec 2026; "confirmed" means seen on the company's own page that day, "unconfirmed" means a secondary source or a conflict. Re-check any price on the day you buy.
+Version of 13 Dec 2026 by DNA-M (WP-D9). **Every DNA package is now finished or waiting on the decisions below.** Earlier note: the "who to message" list waits for results from WP-D2 (Pio's matches), WP-D4 (James's) and WP-D5 (Diane's Irish). Prices and terms below were read on 12 Dec 2026; "confirmed" means seen on the company's own page that day, "unconfirmed" means a secondary source or a conflict. Re-check any price on the day you buy.
 
 Answer each line yes / no / later.
 
@@ -36,7 +36,7 @@ Not recommended: uploading Dante's own file anywhere (adds nothing beyond his pa
 
 | # | Request | What it settles | Cost | Draft |
 |---|---|---|---|---|
-| R1 | Comune di Veroli, Stato Civile: full copy (or extract with parents) of the marriage of #8 Pio Paniccia x #9 Egeziaca Zeppieri, about 1920 to 1924 | Whether #9 is the Egeziaca born 30 Jun 1897 to #18 Pietro Zeppieri x #19 Elisabetta Cervoni. Today 55%; the act naming her parents would make it probable or proved, and lift #18, #19, #36 to #39 with it | Usually free or a small fee/stamp (**unconfirmed**) | Italian draft in `A_paniccia_side.md` ("Strongest paper step for #9"); you add name, address and ID |
+| R1 | Comune di Veroli, Stato Civile: full copy (or extract with parents) of the marriage of #8 Pio Paniccia x #9 Egeziaca Zeppieri, about 1920 to 1924 | Whether #9 is the Egeziaca born 30 Jun 1897 to #18 Pietro Zeppieri x #19 Elisabetta Cervoni. Today 55%; the act naming her parents would make it probable or proved, and lift #18, #19, #36 to #39 with it | Usually free or a small fee/stamp (**unconfirmed**) | Italian draft in `A_paniccia_side.md` ("Strongest paper step for #9"); you add name, address and ID. The same letter can also ask for the marriages of Antonio De Persis (1920s, act 99) and Santa De Persis x Angelo C...ta (14 Jan 1911, act 6), siblings of #23 (`B_lucia_side.md`) |
 | R2 | Re-read, on your own computer, the saved NLI Templetenny (Ballyporeen) register images: the 1840 marriage of Michael Dinehor/Dinachur x Johanna Denlay/Dinlay and the 31 Dec 1842 baptism of Alicia. Note the townland (Griffith's suggests Kilnamona or Kiltankin), the sponsors, and whether the bride's name could be Dunlea | Whether #61 Alice Danaher is the 1842 Alicia; Dunlea vs Donnelly for #123 | Free (images already saved) | Nothing to send. The NLI site and FamilySearch are closed to the cloud sessions |
 
 **DNA-M view: yes to R1.** It is the single most valuable paper step on the Paniccia side, and it needs no DNA access.
@@ -63,7 +63,27 @@ Rules: send from your own account only after you say yes; never paste DNA figure
 
 ## 3. Who to message
 
-Pending WP-D2, D4, D5. Will list by code only (P-xx, D-xx, J-xx) with the reason for each; you match codes to names in the private notes.
+**Cannot be named yet:** the match lists were never read (option 0). Once they are, these are the matches worth a message, in order, described by role (the checklist's anchors); you match roles to names privately:
+
+1. **The top Zeppieri match** (A2), only if its tree does *not* run through Mizzoni (a Mizzoni line descends from Vincenzo Zeppieri's family, not #18/#19). Ask for their Zeppieri grandparents' parents. Template 1.
+2. **A Recine match with Veroli, Li Zoppi or Scaccia roots** (A3 if it fits): a close cousin through #44 x #45 (siblings Mattia, m. 1905, and Pasqua Settimia, m. Pietro Scaccia 1901). Template 1.
+3. **A De Persis match reaching Colle Martino** (A4 if it fits): through #23's married siblings Antonio (m. 1920s) or Santa (m. 1911). Template 1.
+4. **The Beck/Meder match** (A6) and **the top Hungary/Mór match** (A5). Templates 2 and 4.
+5. **The strongest Irish-leaning mother's-side match** shared with A7 but not with A8. Template 3.
+6. **The Sutcliffe match** (A8): to confirm the #58 family; look for Schuler in their tree first. No template needed if the tree answers it.
+
+## 3b. What the paper work found while 23andMe was blocked (12-13 Dec)
+
+| Line | Result | Site change |
+|---|---|---|
+| Zeppieri (#9's parents) | #18 Pietro x #19 Elisabetta **Cervoni** of Bauco married 1890; their only child to survive infancy in 1891-99 is Egeziaca (1897) | #19 renamed; #19/#36/#37 40->45%; #38/#39 added. #9 link still 55%: **R1 settles it** |
+| Recina (#22's family) | All children of #44 x #45 1871-99; two married (Mattia, Pasqua Settimia Scaccia); #89 = Aurelia Faustini | #89, #91 40->50% |
+| De Persis (#23's family) | #22 x #23 civil marriage Feb 1896; #23 born Jul 1872; her parents and grandparents | #46/#47 55->75%; #92-#95 added (50-70%) |
+| Fehleisen (#57's family) | #114 remarried 1846 (Vogel); Johann (b. 1841) a likely brother of #57; Rosina a likely half-sister | collateral branch, finds; no % change |
+| Danaher (#61's parents) | Templetenny registers not on FamilySearch; Dunlea likely the real surname of "Denlay" (hint) | none: **R2 settles it** |
+| Sutcliffe | #29's sister Christina m. George Schuler 1895 | find on #58 |
+| Venezuela (#4) | No Venezuelan record of #4 or of a child with father Umberto | dated negative on #4 |
+| Panama | Canal Record 1907-16: no Tressler, Mansfield, Sutcliffe of ours; Joseph Moore name-only | none |
 
 ## 4. Sources (read 12 Dec 2026)
 

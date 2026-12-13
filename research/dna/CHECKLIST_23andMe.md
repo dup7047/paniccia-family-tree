@@ -29,7 +29,8 @@ Switch to **Pio**. DNA Relatives.
    For A2, A3 and A4, also screenshot the top of their match page (their stated grandparents' birthplaces and surnames, if shown).
 4. **Keyword counts** (if the search box passed the control test). For each word, note how many matches come up. For any hit at 1% or more, open it and note the grandparents' birthplaces.
    - Lucia and Umberto places: Scifelli, Giglio, Sant'Angelo, Alatri, Ripi, Pofi, Arnara, Torrice, Bauco, Boville
-   - Surnames: Zeppieri, Cerroni, Cervoni, Campoli, Iacovissi, Recine, De Persis, Notarnicola, Testa, Sirizzotti, Palma, Tulli, Mizzoni, Mastronardi, Valeri
+   - Surnames: Zeppieri, Cerroni, Cervoni, Campoli, Iacovissi, Recine, De Persis, Notarnicola, Testa, Sirizzotti, Palma, Tulli, Mizzoni, Mastronardi, Valeri, Scaccia, Faustini, Frantellizzi, Perciballi (added by DNA-M 13 Dec from the Lucia-side paper work)
+   - Veroli places: Li Zoppi, Colle Martino. A Recine match with **Veroli/Li Zoppi/Scaccia** roots is a close cousin (through #44 x #45); one with only **Ripi** roots is a 4th-5th cousin. A De Persis match reaching **Colle Martino** or Salvatore De Persis x Maria Frantellizzi descends from #46/#47
    - Venezuela: Venezuela, Caracas, La Guaira, Valencia, Maracay, Duaca, Barquisimeto, Lara, Colagiacomo, Testani, Fiacco
 5. **Monthly check:** sort by "Newest" and note any new match above 3%.
 
