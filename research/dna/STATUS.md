@@ -80,6 +80,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **Other session** (not DNA), `3ca8ca4`: empty `DONE:` recheck commit. Nothing to review.
 - **DNA-C**, 13 Dec 00:32 (`1f172f3`, merged by DNA-M): last direct check (Dunlea marriage 1836-46, Ballyporeen): only 1914-21 dog licences. Dated negative: FamilySearch does not index the Templetenny registers; WP-D5 step 1 now needs `DECISIONS.md` R2. DNA-M review: clean.
 - **DNA-D**, 13 Dec ~00:40 (`f21a927`, merged by DNA-M): Veroli Nati 1871-78 Recina pass: #22's siblings Maria Domenica (1873), Enrico (1875, d. 1876), Egeziaca Settimia (1876, d. 1880), **Mattia (1878, m. 1905: his descendants are the closest Recine cousins Pio could match)**; #44's mother named as Aurelia C?rsini of Ripi (1876 act 355; #89 candidate, not yet on site). DNA-M review: clean; relationships correct.
+- **DNA-D**, 13 Dec ~00:55 (`ac1110e`, merged by DNA-M): Pasqua Settimia Recina (1880, m. Pietro Scaccia 1901: a second married sibling of #22); Stefano 1885 and Vincenzo 1887 from indexes; #44's mother Aurelia Corsini/Forsini named in two acts. DNA-M review: clean. (1887 is DNA-B's range; index-only overlap, harmless: DNA-B should still read act 414.)
 
 ## Next for DNA-A
 
