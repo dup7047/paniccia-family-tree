@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 14:37 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 14:42 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -90,7 +90,8 @@ FamilySearch stays stopped for every session until 14 Dec (UTC). Work these non-
 
 ## Needs Dante (so far)
 
-- *Mein Heimatland* 16 (1929), Heft 5-6, Josef Schäfer, 'Bei den badischen Alemannen in Hodschag' parts I-II (pp. 145-152, 198-203): probably the Hodschag settler origins behind Hacker's Beck entries. Only if no free digital copy is found (library or interlibrary copy).
+- **Friedrich Lotz, *Aus der Vergangenheit der Gemeinde Odzaci (Hodschag). Historisches Heimatbuch mit besonderer Berücksichtigung der Ansiedlungsgeschichte*** (Batschkaer Heimatbücher 1, Neuwerbaß/Novi Vrbas 1929; a 1964 reprint under another title is recorded). A 1934 review calls it a history of the Batschka settlement "auf Grund umfassender Aktenforschung" (from extensive archival research). **Most likely printed source for Hodschag's settler lists of 1756-1767 with names and origins.** Not on archive.org; library or interlibrary loan needed.
+- *Mein Heimatland* 16 (1929), Heft 5-6, Josef Schäfer, 'Bei den badischen Alemannen in Hodschag' parts I-II (pp. 145-152, 198-203). A 1934 review (*Volk und Rasse*) says it gives 'Namenlisten der Kolonisten aus der Ortenau, dem Breisgau'. **Lower value than Lotz 1929:** Hacker marks both Hodschag Beck entries 'o Vornamen!', so Schäfer's lists probably give the Beck families without first names. No free digital copy found (BKM, 13 Dec).
 
 Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (canonical visitations / status animarum of Gajdobra and Hódság, 1765-1800); Historical Archive Sombor (Gajdobra conscriptions 1765-1800); a lookup of the Hodschag OSB at the FamilySearch Library (943 B4do ser. B v. 9).
 
@@ -116,6 +117,7 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 ## Log
 
 - **BK2**, 13 Dec 14:25 (`7032574`, `feb2490`, on branch `claude/dna-b-beck-side-f81im5`, merged by BKM): `BK2_origin_and_thoma.md`. No pre-1826 Hodschag books on FamilySearch; Apatin family book (Schuy 2006, family 5729 for Hehn) print-only; Wilhelm-Kallbrunner (DGS 8005635) locked to FamilySearch Centers; Hofkammerarchiv Batschka card file online but **A-B cards missing** (no Beck card); Hehn cards narrowed to images 3050-3150 of DGS 8016405. No parents added for #386/#387. BKM review: accurate, honest, site data unchanged (re-serialised only). **Over the FamilySearch cap: about 36 views by BK2 today; total about 57.** All sessions stop FamilySearch until 14 Dec.
+- **BKM**, 13 Dec 14:42: *Mein Heimatland* 1929 parts I-II: archive.org full text (7 citing works) and catalog: only part III is online (confirmed, item 'reklame-und-denkmalschutz-1929'). Found via a 1934 review (*Volk und Rasse*, archive.org): Schäfer's parts I-II carry colonist name lists from the Ortenau and Breisgau; and **Lotz, *Aus der Vergangenheit der Gemeinde Odzaci* (1929)** is the archive-based Hodschag settlement history (not online; Needs Dante). Eimann, *Der deutsche Kolonist* (1822): Gajdobra described only (1,775 Catholic Germans, settled under Maria Theresa), no names. No FamilySearch.
 - **BK1**, 13 Dec (`1b1b7a9`, BLB part): BLB digital is reachable: Heid, *Badischer Bauern-Kalender* 1937 p. 95 (Hodschag-area settlers from Ortenau, Breisgau, Black Forest, Upper Rhine; Goldscheuer, Marlen); *Badische Kultur und Geschichte* 1929 review of *Mein Heimatland* Heft 6 (no names). *Mein Heimatland* 1929 not digitised at BLB. Clean. (Correction to BKM's earlier note: BLB **digital** works; BK2's Anubis block was on the separate regionalia.blb-karlsruhe.de.)
 - **BK1**, 13 Dec (`1b1b7a9`): UB Freiburg digital unreachable; Mein Heimatland 1929 parts I-II not found online (stays on the Needs Dante list). Clean.
 - **BK1**, 13 Dec (`e51206a`): Hacker's source 'Schäfer (LV 101)' = Josef Schäfer, 'Bei den badischen Alemannen in Hodschag', *Mein Heimatland* 16 (1929), 4 parts; only part III online (archive.org; no Beck). Parts I-II (history, probably the settler origins) needed. Clean. **Note for BK1:** BK2 found regionalia.blb-karlsruhe.de (Badische Landesbibliothek) behind Anubis on 13 Dec; try Freiburg UB or other libraries first, and do not bypass. If no free copy exists, it is a 'NEEDS DANTE' interlibrary item.
