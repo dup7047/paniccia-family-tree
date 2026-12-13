@@ -168,7 +168,7 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 
 ## Tools that work from these containers (13 Dec)
 
-- **Ellis Island index via JewishGen's 'gold' engine** (BK1): `https://www.jewishgen.org/databases/EIDB/engine/gold.php` with GET parameters `LNM`, `FNM`, `kind=exact|close`, `firstkind`, `SYR`/`EYR` (1892-1924; `arrivalPort=castlefree` may give Castle Garden 1855-90), `pagesize`, `FLD=name,town,age,marital,ship,mdyoa`. Plain HTML, no login, no bot check. Returns name, residence, age, marital status, arrival date and ship. Manifest **images** still need statueofliberty.org (JavaScript), so a hit is an index line (likely at best).
+- **Ellis Island index via JewishGen's 'gold' engine** (BK1): `https://www.jewishgen.org/databases/EIDB/engine/gold.php` with GET parameters `LNM`, `FNM`, `kind=exact|close`, `firstkind`, `SYR`/`EYR` (**Ellis Island 1892-1924 only**: the `arrivalPort` parameter does not switch to Castle Garden, so it cannot reach 1850s arrivals such as the Tressler/Fehleisen families; BK1's correction), `pagesize`, `FLD=name,town,age,marital,ship,mdyoa`. Plain HTML, no login, no bot check. Returns name, residence, age, marital status, arrival date and ship. Manifest **images** still need statueofliberty.org (JavaScript), so a hit is an index line (likely at best).
 - Matricula (free) for Dietingen and Ulm; digital.seavc.rs for Futog (slow pace); NYC Open Data death and marriage indexes; UB Freiburg digital for *Die Ortenau*.
 
 ## Needs Dante (so far)
