@@ -120,6 +120,32 @@ Johanna Danaher, died 1880 to 1895, New York: the 1887 Manhattan death already o
 
 FamilySearch views today (13 Dec): 4.
 
+## 5. Round 2, clue 5: D-05 (Ellen side, 1C1R of Diane), Powell / Cardinale (13 Dec, from 10:30 UTC)
+
+D-05 is a first cousin once removed of Diane on Ellen's side. That makes D-05 either a first cousin of #7 Ellen (a child of a sibling of #14 William J. Tressler or of #15 Rose Mansfield) or a grandchild of a sibling of Ellen. D-05's tree shows **Powell** and **Cardinale**. The aim here is to say which couple's line fits, not who D-05 is.
+
+**The candidate couples (from the site and today's indexes):**
+
+| Side | Sibling | Spouse (index) | Notes |
+|---|---|---|---|
+| #14 Tressler | Louis Jr. (b. 1896) | Louise R. Mieth (Kings 1923 #4638); Marie Herzog (Kings 1928 #10467) | GGG index; two marriages |
+| #14 Tressler | Grace (b. 1903) | Ferdinand J. Schieren (Kings, 3 May 1922 #4915; groom indexed "Schiesen, Ferd J") | GGG index |
+| #14 Tressler | Joseph (b. 1906) | not found in GGG to 1937 | |
+| #15 Mansfield | Mary (b. 1891) | possibly Thomas Ryan (Queens, 17 Jul 1917 #1655), the only Mary Mansfield bride in Queens of the right age; **not tied** to our Mary | |
+| #15 Mansfield | Grace V. (b. about 1896), Ellen (b. about 1900), Loretta, Raymond | no Kings/Queens marriage found to 1937 | |
+
+**Marriage-index searches (German Genealogy Group, free):**
+
+| Index | Years covered (seen) | Search | Result |
+|---|---|---|---|
+| NYC grooms and brides | 1866 to about 1937 | All 339 brides and 354 grooms with surname Tressler, Mansfield, Schieren/Schiesen, Sutcliffe or Schuler, matched by certificate against all Powell, Cardinale, Cardinali and Cardinal marriages (about 660 each way) | **No match** |
+| NYC marriage licences | 1908 to 1939 and 1950 to 1995 (**no 1940 to 1949**) | Every Powell groom (1,588, by year to get past the 500 cap), Powell bride (1,657), Cardinale/Cardinali groom (168) and Cardinale bride (153), checked for a Tressler, Mansfield, Schieren, Sutcliffe, Schuler, Beck, Mieth or Herzog spouse | **No match.** The pair search on this index returns nothing even for the known 1953 Beck x Tressler licence, so only single-surname searches were used (control passed that way) |
+| Nassau and Suffolk marriages | 1908 to 1935 | Powell and Cardinale grooms and brides; Tressler, Mansfield and Schieren grooms and brides | **No match**; no Tressler or Schieren marriage there at all |
+
+The only "hits" were Powell and Cardinale grooms with **Ryan** brides (Bronx 1982, Manhattan 1970). They matter only if our Mary Mansfield is the Mary who married Thomas Ryan in 1917, which is not shown, and Ryan is far too common to follow. Not recorded as leads.
+
+**What this says:** no Powell or Cardinale married into the Tressler, Mansfield or Schieren lines in New York City in 1866 to 1939 or 1950 to 1995, or on Long Island in 1908 to 1935. The gaps that remain are exactly where the generation in question married: **NYC 1940 to 1949**, **Long Island after 1935** (Ellen's own family lived in Suffolk), and anywhere outside New York. A daughter's line (for example a Schieren, Ryan or Mieth daughter marrying a Powell in the 1940s) would fall in those gaps. Grade: **dated negative for the searched years; no line chosen.**
+
 ## DONE: DNA-C (13 Dec 2026, about 00:45 UTC)
 
 Every free route in scope that works from cloud servers has been tried. What stays open, and why:
