@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 14:40 UTC (server clock).
+Last updated: 13 Dec 2026, 15:00 UTC (server clock).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -62,6 +62,21 @@ The #96 -> #192 link itself rests on the Gajdobra OFB only (hint/likely); the 17
 - Gajdobra OSB (Reimann, 2nd ed.): about EUR 30. Not bought.
 - Archive copy fees (Archives of Vojvodina; Kalocsa archdiocese) for any pre-1826 duplicate that survives: unknown.
 
+## Routes tried by BKM (13 Dec), with results
+
+| Route | Result | Grade / next |
+|---|---|---|
+| archive.org full-text search "Gajdobra Beck" (201 hits) | No pre-1800 Gajdobra Beck record. The colonist list in *Der Deutsche Kolonist* (1822) / Czoernig (1857) with "133 Johann Beck 3 Marheim" is for a new **Reformed** (Calvinist) village of the 1784-86 wave; the Gajdobra Becks were Catholic and #192 married in 1781, so not ours (= Stader's "Beck Johann Marnheim Neu-Sivac/B 1785/86") | dated negative |
+| archive.org catalog: Ortssippenbuch Gajdobra (Reimann 1976), Ortssippenbuch/Familienbuch Hodschag | Not on archive.org | dated negative; the books stay paid (Needs Dante) |
+| Hungaricana Gajdobra urbarium (c.1772, 87 images; household heads by name) | **Whole site returns 403 Forbidden** to a normal browser today (B5 had 403 on images only). Stopped | blocked, retry another day. This is the best surviving list of Gajdobra household heads near #192's childhood |
+| Gajdobra OFB online (ofb.genealogy.net) | Anubis "Making sure you're not a bot!" page. Not bypassed | blocked |
+| Futog death book 1840-49 (portal digital.seavc.rs; images 031-204 unread) | Portal serves images normally (1 test request). **Not read:** #48's 1850 Futog marriage names his father "Andreae" without "quondam", so #96 was probably alive in 1850 and his death is not in this book | skipped by reasoning; low value |
+| Internet Archive Gajdobra registers (Vojvodina copy) | Holds deaths 1834 and 1843 only (RA, 11 Dec), so the 1836/1840/1846 deaths of Jakob, Johann and Andreas Beck are not there. Adult death entries give age, not parents | no further value for #192's parents |
+| 1828 national conscription | Done earlier (`MNL_1828_and_register_coverage.md`): Andreas Bek (#96) at Teuto-Palánka; no Beck in Futog, Bukin, Parabutsch, Apatin; Hodschag only an uncertain "Andr: Breck/Beeck"; Gajdobra not listed under its own name | done |
+
+**What this means:** no surviving free record reached from here names #192's parents. The two records that could (the 1781 marriage and 1799 burial) are lost with the pre-1826 books. The best remaining routes are in BK1's scope (Hodschag registers and the Hodschag OFB families, where Becks were living by 1745) and the Magdalena Beck x Dominik Thoma lead.
+
 ## Log
 
+- **BKM**, 13 Dec 15:00: own routes tried (table above); all negative or blocked. FamilySearch views used by BKM: 0.
 - **BKM**, 13 Dec 14:40: took over as Beck monitor. Read the Beck notes (FABLE plan, SONNET_B1, RA_B2_B6, FS_B9-B11, FS_M4, MNL_1828). Merged the leftover DNA branches (privacy trim on one living person). Wrote this file.
