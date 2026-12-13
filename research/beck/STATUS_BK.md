@@ -166,6 +166,11 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 | BK2 | One retry each: Hungaricana (Gajdobra urbarium c.1772, household heads); Landesarchiv BW online finding aids ('Ungarn Beck', 'Tennenbach Abzug'); DVHH village pages | 403 / connection reset / 429 on 13 Dec; may clear. Stop at the first block again |
 | BKM | Review, then `DONE: BECK-ALL` with the summary and the Needs Dante list | |
 
+## Tools that work from these containers (13 Dec)
+
+- **Ellis Island index via JewishGen's 'gold' engine** (BK1): `https://www.jewishgen.org/databases/EIDB/engine/gold.php` with GET parameters `LNM`, `FNM`, `kind=exact|close`, `firstkind`, `SYR`/`EYR` (1892-1924; `arrivalPort=castlefree` may give Castle Garden 1855-90), `pagesize`, `FLD=name,town,age,marital,ship,mdyoa`. Plain HTML, no login, no bot check. Returns name, residence, age, marital status, arrival date and ship. Manifest **images** still need statueofliberty.org (JavaScript), so a hit is an index line (likely at best).
+- Matricula (free) for Dietingen and Ulm; digital.seavc.rs for Futog (slow pace); NYC Open Data death and marriage indexes; UB Freiburg digital for *Die Ortenau*.
+
 ## Needs Dante (so far)
 
 - **Free, Dante's own browser: NYC death certificate, Queens 1931 no. 7587 (Jacob Beck, died 2 Dec 1931, aged 66)** at a860-historicalvitalrecords.nyc.gov (the sessions get 'Access Denied'). Check parents (Andreas Beck x Marianna Fischer = #48 x #49?), birthplace (Futog / Hungary / Yugoslavia), informant (#12 Aloys?) and address. A match would give #24's death and confirm his parents.
@@ -249,6 +254,7 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 - **BK1**, 13 Dec 18:33: Find a Grave Cloudflare-blocked (stopped); Ellis 'gold' engine negative to 1924. BK1's only remaining item: Google Books retry on 14 Dec.
 - **BK1**, 13 Dec (`20df0f5`): other Futog books on the portal: no death book after 1923; *protokol-1768* (deanery circulars; a 1768 levy by parish) and *pokladna-1776-1795* (treasury sums): no Beck name lists. Clean.
 - **BK1**, 13 Dec (Marinyák note, BK1 notes only): Ellis index (JewishGen engine) confirms #26 Julius's arrival (6 Apr 1903, La Bretagne) and twin Antal's (7 Mar 1902, Dresden). Kysuce collateral leads for #52 György's home area (not linked): Georg Marinyak, 'Csenue', 32, married, 26 Nov 1907 (Grosser Kurfürst); Jakab Marinyak, 'Csacza' (Čadca), 31, 5 Oct 1909 (Kronprinzessin Cecilie); Gyuri Marinyak, 37, 8 Apr 1895 (Friesland). Manifest images on statueofliberty.org (JS), not opened.
+- **BKM**, 13 Dec 18:42: Ellis 'gold' engine recorded under Tools. **Next for BK1:** Ellis arrivals 1898-1924 for **#25 Apollonia Beck / Langenecker** (b. 1867, from Futog / Újfutak / Hungary), alone or with children; also Anna, Rozina and Apollonia Beck (#12's sisters) with Futog residence. A hit would explain why #25 is not in the Futog deaths. Grade any hit as a lead until a manifest image is seen. (BK1's Pio Paniccia 1912 *Stampalia* example, age 22, Veroli, fits the 1890-born Pio already kept separate from #8, not ours.)
 - **BKM**, 13 Dec 18:42: site: gaps 170 and 176 (#26's arrival 'not found') marked RESOLVED and removed from #26's open questions (kept in the list so indices stay stable); open-question count 240 -> 238.
 - **BKM**, 13 Dec 18:36: BK1's proposed re-read of Futog deaths 1860-82 for #96/#97 stopped as a duplicate (RA Round 3a read images 023-393 already; 1883-95 low value); the out-of-date 'to Oct 1863' note on #96/#97/#99 updated; three older negatives on #24/#25 relabelled 'unverified' (BK1's QA note).
 - **BKM**, 13 Dec 18:29: next for BK1: Find a Grave (free, no login) for a Jacob Beck buried in Queens or NYC-area Catholic cemeteries, died Dec 1931; then the Google Books retry on 14 Dec.
