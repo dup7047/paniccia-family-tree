@@ -176,3 +176,20 @@ No change to #192's parentage grades beyond the already-recorded weakening of th
 - **Google Books API**: 429 (daily quota). Stopped per the rule.
 - **Web search** for a Hodschag HOG settler list: none online.
 - **UB Freiburg *Die Ortenau* sweep** for "Hodschag" (1910–2015): running; results to follow.
+
+### UB Freiburg *Die Ortenau* full-text sweep, 1910–2015, term "Hodschag" (Dec 13, 2026 10:43 AM ET) — FS views: 0
+Method:
+- Each volume's own full-text search (`/diglit/ortenauYYYY/0001?ft_query=...&action=fulltextsearch`).
+- A nonsense-word test shows the search always returns 1–2 non-matching pages (pp. 1–2 and the last page), so only volumes with more than that count as hits.
+- Volumes that returned 0 or failed with 503 were re-run with retries. Every volume is now a clean 200.
+
+Real hits, all read:
+- **1967**, pp. 112–114: Nordrach emigrants to Hungary 1759–1792 (Büß, Herrmann, Spitzmüller, Bauer, Lehmann; Katharina Hermann "nach Hodschag" 1792). **No Beck.**
+- **1986**, pp. 255–272: Goldscheuer local history. 1755 emigration of hemp farmers to the Batschka; Josef Schäfer visited Hodschag in 1928 (his *Mein Heimatland* 1929 cited). **No Beck, no names list.**
+- **1988**, pp. 189–194: Schuttertal families to Hodschag and then Modosch; cites the Hodschag OSB. **No Beck.**
+- **2004**, pp. 85–122: Finkbeiner (already read: no Beck, no Niederschopfheim).
+- **2005**, pp. 625–627: a members' group report citing Finkbeiner.
+
+**Result: no *Die Ortenau* article from 1910–2015 names a Beck emigrant to Hodschag or the Batschka.**
+
+*Schau-ins-Land* (Breisgau; terms Hodschag, Tennenbach, Ungarn, Batschka) is being swept now with the same method.
