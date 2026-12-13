@@ -1,0 +1,92 @@
+# Beck line status (kept by BKM)
+
+Last updated: 13 Dec 2026, 14:21 UTC (server clock; earlier BKM times corrected to commit times).
+
+**Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
+Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
+
+## Rules (all Beck sessions: BK1, BK2, BKM)
+
+- Commit prefix `BK1:`, `BK2:`, `BKM:`. Push to `main` if allowed, else your own branch; BKM reviews and merges. Pull `main` before you edit `index.html` (the site is one JSON line, `const D=`, line 219) and push soon after.
+- No spending, trials or purchases (Archion, paid Matricula, OFB CDs, AKdFF books). If a paid item becomes the only route, commit `NEEDS DANTE: <what, cost>` and move on.
+- Never contact anyone (archives, OFB editors, researchers, relatives). Draft letters may go in the repo.
+- No captcha or bot-check workarounds; stop at the first 429.
+- **FamilySearch: 40 views a day across all sessions.** Log your count in every commit message.
+- Living people: first name and birth year only.
+- **Grading:** register image = proved; index line or family-book (OFB/OSB) line = **likely at best**; inference = possible/lead. Lead-level people go on the site with a low %. Do not grade a parent above the child link below it.
+
+## Where the line stands (site, 13 Dec)
+
+| # | Person | Grade on site | Basis |
+|---|---|---|---|
+| 96 | Andreas Beck, b. 31 Jan 1791 Gajdobra, m. 1812 Gajdobra; family in Palanka 1819-33, Futog by 1835 | confirmed (as #48's father) | 1828 Palanka baptism of #48 |
+| 192 | Joseph Beck, b. "1760" (no day/place), m. 13 Feb 1781 Gajdobra, d. 3 Oct 1799 Gajdobra | possible 45% | Gajdobra OFB I1113 (compiled); Hodschag OFB 07857 names him "Josef Beck in Gaj." as #193's husband |
+| 193 | Annamaria Thomas (Thoma), b. 8 Aug 1762 Hodschag, d. 13 Oct 1820 Gajdobra | likely 75% | Gajdobra OFB I20550 + Hodschag OFB 07857 |
+| 386 / 387 | Jakob Thoma x Anna Maria Hehn, m. 7 Jun 1756 Hodschag; she d. 12 May 1764 aged 28 | likely 75% | Hodschag OFB 07857 (Falzboden, 13 Dec); Apatin OFB family 5729 for Hehn |
+| 384 / 385 | Joseph's parents | **unknown** | Gajdobra and Palanka books before 1826 lost (war), per Falzboden |
+
+The #96 -> #192 link itself rests on the Gajdobra OFB only (hint/likely); the 1791 baptism and 1812 marriage images are not online.
+
+## Candidate parents for #192 (none proved)
+
+Home-village candidates for a Hodschag Beck line (Hacker, BK1): **Niederschopfheim** (Ortenau, near Offenburg) and **Thennenbach** (Breisgau, near Emmendingen).
+
+
+| Candidate | Evidence | Against | Grade |
+|---|---|---|---|
+| **Josef Beck of Hodschag, widower, b. c.1721, d. 1797** (Hodschag OFB, Falzboden 13 Dec) | Right age (about 39 in 1760); Hodschag is #193's village; a Josef Beck witnessed Andreas Beck's 1766 Hodschag wedding | No child list seen for him; "widower" implies a first wife not yet named | lead |
+| **Joseph Beck, Gajdobra OFB I20499, b. 1727, d. 17 Jan 1785 Gajdobra** | Right age; same first name; alive at #192's 1781 marriage | Only known marriage 1772 (Veronika Kling), no children found | weak hint |
+| **Anton Beck, Hodschag** (BK1, 13 Dec): Hacker's Baden index no. 496 'Beck Anton, Niederschopfheim, nach U.' 1749/52; Falzboden mentions an Anton Beck family in Hodschag | Right time; Niederschopfheim (Ortenau) also has a Beck family 'in Hodschag' before 1762 (no. 500) | Same-name match only; his Hodschag children not seen | lead (about 15-20%) |
+| **Johann Beck (c.1712-1774) x Katharina (c.1715-1785), Hodschag** | Hodschag Beck family of the right generation; children Michael 1745, Andreas 1746, Magdalena 1757, twins 11 Jun 1762 | **No Joseph** in their status-animarum child list | low (about 20%) |
+| Simon Beck (Gajdobra, father of Johann b. 1774) | #193 remarried Simon's son Johann 54 days after #192's death | Simon b. about 1750: too young to be the father | same-generation relative at most |
+
+**Sibling-exchange lead (new, BKM 13 Dec):** #193's brother **Dominik Thoma** (b. 1760 Hodschag) married **Magdalena Beck in Gajdobra on 24 Apr 1780**, ten months before #192 married Dominik's sister (13 Feb 1781). Two families exchanging spouses within a year often means **Magdalena was #192's sister**. She is not the Hodschag Magdalena (b. 1757, m. Mathias Jergler 1778). Finding Magdalena Beck's parents (Gajdobra OFB, Hodschag OFB, any 1780s Gajdobra source) may name #192's parents. Grade: lead.
+
+## Session assignments
+
+| Session | Scope |
+|---|---|
+| **BK1** | Hodschag parents of #192: the Hodschag Beck families (Johann x Katharina; Josef the widower b. c.1721; Anton; Michael), the 1766 witness, Hodschag duplicates/films, Magdalena Beck x Dominik Thoma 1780 |
+| **BK2** | Immigrant origin (Baden/Lorraine/Pfalz emigrant lists, Hacker, Stader, OFBs of source villages) and the Thoma/Hehn line upward (#386/#387; Apatin OFB 5729 for Hehn) |
+| **BKM** | Monitoring; and: 1828 land census and conscriptions (Beck households, ages); Gajdobra/Palanka/Futog records after 1826 that give Beck ages or birthplaces (Internet Archive Vojvodina PDFs: deaths of Jakob Beck 14 Aug 1836, Johann Beck 7 Dec 1840, Andreas Beck 13 Feb 1846); records of #24 Jakob and #48/#96 Andreas that might name Joseph's origin |
+
+## FamilySearch views, 13 Dec 2026 (cap 40, all sessions)
+
+| Session | Views |
+|---|---|
+| DNA sessions (A about 5, B about 8, C 8, D about 1) | about 22 |
+| BK1 | 7 (2 index searches, 5 catalog pages) |
+| BK2 | 0 |
+| BKM | 0 |
+| **Left** | **about 11** |
+
+## Needs Dante (so far)
+
+Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (canonical visitations / status animarum of Gajdobra and Hódság, 1765-1800); Historical Archive Sombor (Gajdobra conscriptions 1765-1800); a lookup of the Hodschag OSB at the FamilySearch Library (943 B4do ser. B v. 9).
+
+
+- Hodschag OFB CD (Tuffner/Schuy 1995, AKdFF): about EUR 30. Would give every Hodschag Beck family with dates. Not bought.
+- Gajdobra OSB (Reimann, 2nd ed.): about EUR 30. Not bought.
+- Archive copy fees (Archives of Vojvodina; Kalocsa archdiocese) for any pre-1826 duplicate that survives: unknown.
+
+## Routes tried by BKM (13 Dec, 14:13-14:17), with results
+
+| Route | Result | Grade / next |
+|---|---|---|
+| archive.org full-text search "Gajdobra Beck" (201 hits) | No pre-1800 Gajdobra Beck record. The colonist list in *Der Deutsche Kolonist* (1822) / Czoernig (1857) with "133 Johann Beck 3 Marheim" is for a new **Reformed** (Calvinist) village of the 1784-86 wave; the Gajdobra Becks were Catholic and #192 married in 1781, so not ours (= Stader's "Beck Johann Marnheim Neu-Sivac/B 1785/86") | dated negative |
+| archive.org catalog: Ortssippenbuch Gajdobra (Reimann 1976), Ortssippenbuch/Familienbuch Hodschag | Not on archive.org | dated negative; the books stay paid (Needs Dante) |
+| Hungaricana Gajdobra urbarium (c.1772, 87 images; household heads by name) | **Whole site returns 403 Forbidden** to a normal browser today (B5 had 403 on images only). Stopped | blocked, retry another day. This is the best surviving list of Gajdobra household heads near #192's childhood |
+| Gajdobra OFB online (ofb.genealogy.net) | Anubis "Making sure you're not a bot!" page. Not bypassed | blocked |
+| Futog death book 1840-49 (portal digital.seavc.rs; images 031-204 unread) | Portal serves images normally (1 test request). **Not read:** #48's 1850 Futog marriage names his father "Andreae" without "quondam", so #96 was probably alive in 1850 and his death is not in this book | skipped by reasoning; low value |
+| Internet Archive Gajdobra registers (Vojvodina copy) | Holds deaths 1834 and 1843 only (RA, 11 Dec), so the 1836/1840/1846 deaths of Jakob, Johann and Andreas Beck are not there. Adult death entries give age, not parents | no further value for #192's parents |
+| 1828 national conscription | Done earlier (`MNL_1828_and_register_coverage.md`): Andreas Bek (#96) at Teuto-Palánka; no Beck in Futog, Bukin, Parabutsch, Apatin; Hodschag only an uncertain "Andr: Breck/Beeck"; Gajdobra not listed under its own name | done |
+
+**What this means:** no surviving free record reached from here names #192's parents. The two records that could (the 1781 marriage and 1799 burial) are lost with the pre-1826 books. The best remaining routes are in BK1's scope (Hodschag registers and the Hodschag OFB families, where Becks were living by 1745) and the Magdalena Beck x Dominik Thoma lead.
+
+## Log
+
+- **BK1**, 13 Dec 14:21 (`ef03e33`, on main): Hacker's Baden volume borrowed free on archive.org and the Beck page (p. 243, nos. 491-516) read from the image: nos. 499/500 Beck families from Thennenbach (Breisgau) and Niederschopfheim (Ortenau) 'in Hodschag' before 1762; no. 496 Anton Beck, Niederschopfheim, to Hungary 1749/52 (candidate father, lead). Site: lead find on #192. BKM review: accurate, graded as lead, earlier #192 finds kept; JSON valid.
+- **BKM**, 13 Dec ~14:25: site: #192's 'parents unproven' find now lists all three candidate fathers as leads (none added as #384) and the Magdalena Beck lead; new collateral 'Siblings of #193' with Dominik Thoma (b. 1760 Hodschag, m. Magdalena Beck, Gajdobra 24 Apr 1780; likely, OFB). **BK2: Dominik is already on the site; add to that branch rather than making a new one.** Page renders, no errors.
+- **BK1**, 13 Dec 14:16 (`af0c8f0`, on main): `BK1_hodschag_parents.md`. Free routes for Hodschag baptisms 1750-65: OFB sites (Anubis), donauschwaben-ahnen.de (unreachable), DVHH (nothing), FamilySearch index (no early Bácska), FamilySearch catalog (Hódság only 1826-95 + the 1976 Harjung/Reimann OSB, **physical copy only** at the FamilySearch Library, 943 B4do ser. B v. 9), IA Odžaci scans (1820s+). Johann x Katharina stays a lead (~20%). `NEEDS DANTE`: Hodschag OSB (~EUR 30). BKM review: accurate, honest grades, no site edit. One overreach: it says Magdalena Beck (m. 1780) came from a Hodschag family; her origin is not shown.
+- **BKM**, 13 Dec 14:17: own routes tried (table above); all negative or blocked. FamilySearch views used by BKM: 0.
+- **BKM**, 13 Dec 14:13: took over as Beck monitor. Read the Beck notes (FABLE plan, SONNET_B1, RA_B2_B6, FS_B9-B11, FS_M4, MNL_1828). Merged the leftover DNA branches (privacy trim on one living person). Wrote this file.

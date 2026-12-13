@@ -1,0 +1,39 @@
+# BK2: immigrant Beck origin and the Thoma/Hehn side (13 Dec 2026)
+
+Session BK2 (formerly DNA-B). Scope: (1) free emigration and colonist sources for Beck heads of household arriving in Hodschag or Gajdobra, 1750-1790, with place of origin; (2) the parents of #386 Jakob Thoma and #387 Anna Maria Hehn. Nothing bought, no one contacted, no bot check bypassed.
+
+Starting point (already on the site and in `FABLE_beck_origin_plan.md`, `FS_M4`, `FS_B9`, `FS_B10`, `FS_B11`, `MNL_1828_and_register_coverage.md`, and Liane Falzboden's 13 Dec email): the Gajdobra and Palanka church books before 1826 are lost; MNL holds only the 1826+ duplicates; the 1828 conscription has no Beck in Hodschag (one uncertain "Breck") and only Andreas Bek at Palanka; Hacker snippets name Becks from Tennenbach and Niederschopfheim "in Hodschag" without first names; the Hodschag OFB has Jakob Thoma x Anna Maria Hehn (family 07857) and points to the Apatin OFB family 5729 for Hehn.
+
+## 1. What each source gave today
+
+| Source | Access | Result |
+|---|---|---|
+| FamilySearch catalogue, place "Hódság" | open | Only **Anyakönyvek 1826-1895** (the duplicate registers) and a catalogue record for the printed *Ortssippenbuch Hodschag* (Harjung and Reimann). **No pre-1826 Hodschag parish books on FamilySearch.** |
+| FamilySearch catalogue, place "Apatin" | open | Anyakönyvek 1826-1895; a military-hospital church book 1788-1791; and **Jakob Schuy, *Familienbuch Apatin in der Batschka 1750-1825*** (AKdFF, Deutsche Ortssippenbücher Bd. 357, 2006, 901 pp.; catalogue koha:1404431). **Print only** (FamilySearch Library shelf copy, no online view). This is the "Apatin OFB family 5729" source for #387 Hehn. Buying it is excluded by the rules: see section 3. |
+| Wilhelm and Kallbrunner, *Quellen zur deutschen Siedlungsgeschichte in Südosteuropa* (1936; 13,201 emigrants to Hungary, Banat and Batschka, with places of origin) | FamilySearch catalogue 48684, film 897413 item 4, **DGS 8005635** | Digitised (606 images) but **locked**: viewable only at a FamilySearch Center or affiliate library. Not on archive.org. |
+| Hofkammerarchiv Wien, *Ansiedlerakten 1686-1855* card file | FamilySearch catalogue 173251 | **Viewable online.** The Batschka card file "Nach Batschka (und Banat), 1686-1830" is on films 1326485 item 2 (DGS 8094592: "**A - B FEHLT!** Bobi - C"), 1326486 (D - Fettig), 1326487 (Fetz - Gratzl), 1326488 (**Grau - Heppel**, DGS 8016405, 4,001 cards), 1326489 (Hepperger - J), and later films. **The A-B cards are missing from the film, so there is no Beck card to find there.** |
+| Same, DGS 8016405, search for **Hehn** | 14 card images read | Cards are in rough alphabetical order. Located: 3050 Heger (Michael, Häuer, ... 1775/1777); 3100 a stray reference card ("Niederlande", Motley); 3150 Heil(?), Martin, 1773; 3230 Heimberger, Sylvester; 3300 Heinrich, Anton; 3420 Heinz, Michael (corporal, Württemberg regiment); 3500 Heitz, Peter; 3600 Helfer, Josef (Moritzfeld 1798); 3700 Hellermann; 3760 Hel...; 3800 H(e)ndl(?); 3840 Heng...; 3860 Henke, Georg (Saska 1801); 3880 Henkl(?), Heinrich (1802); 3920 Henni(?), Franz; 3950 Henriette. **Any Hehn card lies between images 3050 and 3150.** Stopped there because of the FamilySearch daily cap. |
+| Finkbeiner, *Auswanderung Ortenau* (Hodschag settlers from the Ortenau), full PDF at regionalia.blb-karlsruhe.de | **Anubis bot check** | Not bypassed. Earlier sessions read pp. 90-97 only (no Thoma, no Hehn, no Beck). |
+| ofb.genealogy.net (Gajdobra, Apatin, Hodschag online family books) | **Anubis bot check** (since 12 Dec) | Not bypassed. |
+| forum.ahnenforschung.net thread "Hodschag, Finanzliste von 1763" | HTTP 403 (WoltLab) | Not read. The thread title suggests a 1763 Hodschag head-of-household list exists; the forum says the settler lists would be in the cameral administration at Sombor. |
+| archive.org (Kallbrunner, Quellen, Ansiedler Batschka, Hodschag, Apatin Familienbuch, Schünemann) | open | Nothing relevant. |
+| Web searches (Hehn Apatin settlers; Thoma Hodschag 1756; Familia Austria colonist data; Hodschag settler lists) | open | No free source names a Hehn of Apatin or a Thoma of Hodschag with an origin. Familia Austria's settler data are member-only or not online. One GEDBAS hint shows Hodschag settlers from Rickenbach (Hotzenwald, Baden), e.g. a Jakob Strittmatter (1720 Rickenbach - 1767 Hodschag); context only. |
+
+## 2. Results for the tree
+
+- **Beck origin:** no new evidence. The one colonist card file that survives online (Hofkammerarchiv, Batschka) is missing A-B. Wilhelm-Kallbrunner (which would list Beck emigrants to Hungary with home villages) is locked to FamilySearch Centers. Best leads stay as before: Hacker's "Beck (no first name), Tennenbach, in Hodschag" and "Beck, Niederschopfheim, in Hodschag" (hint).
+- **#386 Jakob Thoma, #387 Anna Maria Hehn:** no parents found. **No Hehn or Thoma parents were added to the site**, because no source names them; adding invented placeholders would mislead.
+- The Hehn card search narrowed the place on the film (DGS 8016405 images 3050-3150) for whoever continues; the Thoma cards would be on a later film of the same series (T range; film not yet identified).
+
+## 3. Routes that cost money or need a visit (not done; for Dante)
+
+- *Familienbuch Apatin 1750-1825* (Schuy, AKdFF Bd. 357): family 5729 should give Anna Maria Hehn's parents and their origin, if the editor found one. **NEEDS DANTE: buy or borrow the book (AKdFF; price not checked).**
+- *Ortssippenbuch Hodschag* (Tuffner/Schuy CD, AKdFF, about EUR 30 per the earlier plan): Beck and Thoma families with origin notes. Already listed as the best single purchase.
+- Wilhelm-Kallbrunner (DGS 8005635): free to view **at a FamilySearch Center or affiliate library**. Check pp. 22 and 44 (Abel, Beck entries noted earlier) and the Beck, Hehn and Thoma entries.
+
+## 4. Next steps (free)
+
+1. Tomorrow (new FamilySearch day, at most 6 views): DGS 8016405 images about 3060-3140 for **Hehn**; then find the film holding the **T** cards (Thoma/Thomas) in catalogue 173251 and binary-search it the same way.
+2. Retry ofb.genealogy.net and regionalia.blb-karlsruhe.de once without a browser challenge (do not solve it).
+
+FamilySearch views used by BK2 on 13 Dec: about 36 (this round plus the DNA-B clue-4 work earlier today). **No more FamilySearch requests today.**

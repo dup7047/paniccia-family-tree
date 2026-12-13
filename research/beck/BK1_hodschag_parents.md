@@ -1,0 +1,43 @@
+# BK1: is #192 Joseph Beck (Gajdobra, b. c.1755-60, m. Annamaria Thomas 1781, d. 1799) a son of a Hodschag Beck family?
+
+Session BK1 (session_01BoesKWJ2y4qc327vN7yJxX), 13 Dec 2026. Free sources only; nothing paid; nobody contacted. FamilySearch views used today by BK1: 7 (2 index searches, 5 catalog pages).
+
+## Starting point (already known; not redone)
+- Hodschag OFB family 07857 (Falzboden, 13 Dec): Annamaria Thoma b. 8 Aug 1762, husband 'Josef Beck in Gaj.'; brother Dominik Thoma m. Magdalena Beck in Gajdobra 24 Apr 1780.
+- Hodschag Becks (status animarum per Falzboden): Johann Beck (c.1712-1774) x Katharina (d. 1785, 70): Michael 1745, Andreas 1746, Magdalena 1757 (m. Mathias Jergler 1778), twins 11 Jun 1762; NO Joseph listed. A Josef Beck witnessed Andreas's 1766 wedding. Separate Josef Beck, widower, c.1721-1797; Anton Beck and Michael Beck families too.
+- Gajdobra and Palanka books before 1826 are lost (Falzboden).
+- Earlier sessions: tree 148 (BSGR) has no Joseph; Baden/Hacker/Stader sources have no match (FS_B9, FS_B10, FS_B11, FS_M4).
+
+## Routes tried by BK1 (13 Dec)
+| Route | Result |
+|---|---|
+| ofb.genealogy.net (Gajdobra OFB, "ähnliche Personen in anderen OFBs") and online-ofb.de | Anubis bot check ("Access Denied"); not bypassed |
+| donauschwaben-ahnen.de | Tunnel connection failed (unreachable from this server) |
+| DVHH (main.dvhh.org) site search: Hodschag, Gajdobra, Odzaci, 'Beck Hodschag' | No Hodschag/Gajdobra settler or family pages; only general articles |
+| FamilySearch index: Joseph Beck, birth 1750-66, place Hodsag | 68 hits, none Bácska (civil 1895+, Reformed, unrelated Bek/Beck elsewhere) |
+| FamilySearch index: Beck, father Johann, mother Katharina, birth 1745-66, Hungary | Hits only in Krassó-Szörény (Karánsebes 1759, Anna Apollonia, parents Joannes Beck x Anna Catharina), Baranya, Tolna, Borsod: no Bácska entry |
+| FamilySearch catalog, place Hódság | Only (1) 'Anyakönyvek, 1826-1895' (MNL duplicates) and (2) the printed 'Ortssippenbuch Hodschag in der Batschka' (Harjung & Reimann, Frankfurt 1976, Deutsche Ortssippenbücher Bd. 9, 514 pp.), FamilySearch Library 943 B4do ser. B v. 9, PHYSICAL ONLY (no digital copy) |
+| Internet Archive 'Serbian_genealogical_records_Odzaci' (431 MB PDF; OCR text read) | Printed 'Matricula Baptisatorum Arch. Dioecesis Colocensis' forms; dated content clusters 1822-1887. Does not reach 1750-1765 (coverage check only; PDF not downloaded) |
+| MNL microfilm catalogue (earlier today, see MNL_1828_and_register_coverage.md) | Hódság and Szépliget (Gajdobra) registers there only from 1826 |
+| MNL 1828 conscription, Hodschag | No clear Beck (only r.90 'Andr: Breck/Beeck') |
+
+## Assessment
+- No free, reachable source holds Hodschag baptisms 1750-1765. The only Hodschag sources that do are the parish/diocesan originals in Serbia (not online) and the printed Hodschag family books (1976 Harjung/Reimann; 1995 Tuffner/Schuy CD). The FamilySearch Library copy of the 1976 book is physical-only.
+- The hypothesis that Joseph is a gap child of Johann x Katharina (between Magdalena 1757 and the 1762 twins) stays a LEAD (about 20%, unchanged): the status animarum lists no Joseph, but a son of about 20 who had married into Gajdobra by 1781 could be missing from a later Hodschag household list. The 1766 wedding witness 'Josef Beck' and the widower Josef Beck (c.1721-1797) are equally possible relatives or the father.
+- Supporting circumstance (not evidence): Joseph's wife (Annamaria Thoma) and her brother's wife (Magdalena Beck, m. 1780 in Gajdobra) both came from Hodschag families, and a Magdalena Beck b. 1757 is a Johann x Katharina daughter (but she married Mathias Jergler in 1778, so the 1780 Magdalena Beck x Dominik Thoma is a different Magdalena, unless the OFB conflates them).
+
+## NEEDS DANTE (paid or physical routes, not taken)
+- Ortssippenbuch Hodschag (Harjung/Reimann 1976 printed, or Tuffner/Schuy 1995 CD, about EUR 30): the Johann x Katharina family page and the 'Josef Beck' widower and witness entries; any note "nach Gajdobra".
+- A look-up in the FamilySearch Library copy (943 B4do ser. B v. 9) by someone on site.
+
+## Hacker, Baden volume, read in full (borrowed on archive.org with the free account, 13 Dec)
+Werner Hacker, *Auswanderungen aus Baden und dem Breisgau* (1980), archive.org item bwb_W8-BNQ-270 (borrowed 1 h; in-book search for "Beck", 13 hits; page image read). Printed page 243 (reader n246), entries 491-516. Right-hand columns = destination code and date:
+- **496** Beck Anton, Niederschopfheim, nach U. - Fkb. | **U 1749/52**
+- **497** Beck († Johann's), Bgrs Wwe, Bötzingen, mit Kdrn - 61/841 HR 2096. | **Si 1749 08 26** (Si = probably Siebenbürgen; not Hodschag)
+- **499** Beck (o Vornamen!), Thennenbach, in Hodschag. - Schäfer (LV 101). | **U vor 1762**
+- **500** Beck (o Vornamen!), Niederschopfheim, in Hodschag. - Schäfer. | **U vor 1762**
+- Others on the page (no Hungary link to Hodschag/Gajdobra): 494 Leonhard (Bahlingen) ?U? 1740; 495 Maria (Kippenheim) ?U? 1745; 501 Barbara (Friesenheim) 1763; 503 Johann (Winden/Bühl) ?U? 1769; 504 Bartol & Franziska (Griesheim) in Kubin, U 1770; 505 Jacob (Winden) ?U 1771.
+- Other hits: p.268 (reader) 'Brandel Jacob, Holzhausen ... hat ∞ in U: Mgdl Beck verw. † Jos Schäfer, Stetten, die 1762 nach U gezogen war' (a widow Magdalena Beck in Hungary 1762); p.380 'Math H (∞ 1759 AM Beck)'.
+
+**Reading:** two Beck families from Baden (Breisgau: Thennenbach near Emmendingen; Ortenau: Niederschopfheim near Offenburg) were in Hodschag before 1762 (Hacker citing Schäfer, LV 101). An Anton Beck left Niederschopfheim for Hungary 1749/52; Falzboden's Hodschag OFB pages mention an **Anton Beck family** in Hodschag. If that is the same Anton, Niederschopfheim is a candidate home village of a Hodschag Beck line, and Anton is a candidate father of #192 Joseph alongside Johann (c.1712) and the widower Josef (c.1721). All LEAD level (name + place only).
+**Next (needs a paid/physical source):** the Hodschag OSB family of Anton Beck (children, any Joseph c.1755-60); Niederschopfheim baptisms of Anton Beck's children before 1749/52 (Offenburg-area Catholic books; Archion/matricula status not checked here).
