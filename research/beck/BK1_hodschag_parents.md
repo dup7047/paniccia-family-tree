@@ -374,3 +374,4 @@ Ellis Island index via the JewishGen gold engine (plain HTML). "Marinyak" gives 
     - Apatin: Jozsef 1906; Ferencz, Janos and Maria 1908; Josef 1910; Martin 1909.
     - Elsewhere: Bácsalmás 1907–13; Hajdušica, Zenta, Bulkes, Bajmok and Stanišić 1921–22; Alois, "Huthavo, Yugoslavia", 32, 1924.
     - Peck: only Erzsebet, "Capalanka", 18, 1911.
+- For DNA-B (Apollonia Beck x Ewald Zippel, widowed 1929): NYC death index, Zipp* 1924-48 (99 rows) has **no Apollonia/Pauline/Polly/Paula Zippel**. Zippel rows: Anna 40 (Kings 1927), William 90 (Bronx 1927), Ewald 34 (Bronx 1929, known), Harry A 6 months (Bronx 1931), Carolina D 76 (Queens 1936), Otto 76 (Queens 1945), Sam 56 and Lena 60 (1948; Lena perhaps Ewald's mother Lena May). So she probably remarried or left NYC before dying. Unverified negative.
