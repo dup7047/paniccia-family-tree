@@ -82,7 +82,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-D**, 13 Dec ~00:40 (`f21a927`, merged by DNA-M): Veroli Nati 1871-78 Recina pass: #22's siblings Maria Domenica (1873), Enrico (1875, d. 1876), Egeziaca Settimia (1876, d. 1880), **Mattia (1878, m. 1905: his descendants are the closest Recine cousins Pio could match)**; #44's mother named as Aurelia C?rsini of Ripi (1876 act 355; #89 candidate, not yet on site). DNA-M review: clean; relationships correct.
 - **DNA-D**, 13 Dec ~00:55 (`ac1110e`, merged by DNA-M): Pasqua Settimia Recina (1880, m. Pietro Scaccia 1901: a second married sibling of #22); Stefano 1885 and Vincenzo 1887 from indexes; #44's mother Aurelia Corsini/Forsini named in two acts. DNA-M review: clean. (1887 is DNA-B's range; index-only overlap, harmless: DNA-B should still read act 414.)
 - **DNA-C**, 13 Dec 00:45 (`aac1745`, merged by DNA-M): `DONE: DNA-C`. Selbig is an upstate NY cluster (Steuben, Monroe, Livingston), no Sutcliffe/Hilton/Schuler link, so probably the match's other side. Open items tabled in `C_irish_side.md`. DNA-M review: clean, honest.
-- **DNA-D**, 13 Dec (server clock ~02:00 UTC): Lucia-side Recina pass **1871-1899** (DNA-B ended with DONE before starting 1886-99, so DNA-D covered the whole range). Children of #44 x #45 at Li Zoppi: Luigi (#22), Maria Domenica (1873), Enrico (1875, d.), Egeziaca (1876, d.), **Mattia (1878, m. 1905)**, **Pasqua Settimia (1880, m. Pietro Scaccia 1901)**, Stefano (1885), Vincenzo (1887), Enrico II (1890), Giuseppe (1895, d.). No Recina births in 12 other years; 1877, 1879, 1881, 1884, 1889, 1894 not checkable online. Site: #89 renamed **Aurelia Faustini** (1895 act writes it clearly) 40->50; #91 Angela Marcocci '(?)' removed 40->50; finds on #44, #88. **Key point for WP-D2:** Ripi-rooted Recine matches are Stefano x Aurelia's Ripi lines (4th-5th cousins); a Recine match with Veroli/Scaccia roots is a much closer cousin through #44 x #45. New keywords for Pio: Scaccia, Li Zoppi, Faustini. Antenati only; no FamilySearch views.
+- **DNA-D**, 13 Dec ~00:50 (`d415381`, merged by DNA-M): Lucia-side Recina pass **1871-1899** (DNA-D took the whole range, believing DNA-B had stopped; DNA-B was in fact still working, so DNA-M narrowed DNA-B to the De Persis side at 00:55). Children of #44 x #45 at Li Zoppi: Luigi (#22), Maria Domenica (1873), Enrico (1875, d.), Egeziaca (1876, d.), **Mattia (1878, m. 1905)**, **Pasqua Settimia (1880, m. Pietro Scaccia 1901)**, Stefano (1885), Vincenzo (1887), Enrico II (1890), Giuseppe (1895, d.). No Recina births in 12 other years; 1877, 1879, 1881, 1884, 1889, 1894 not checkable online. Site: #89 renamed **Aurelia Faustini** (1895 act writes it clearly) 40->50; #91 Angela Marcocci '(?)' removed 40->50; finds on #44, #88. **Key point for WP-D2:** Ripi-rooted Recine matches are Stefano x Aurelia's Ripi lines (4th-5th cousins); a Recine match with Veroli/Scaccia roots is a much closer cousin through #44 x #45. New keywords for Pio: Scaccia, Li Zoppi, Faustini. Antenati only; no FamilySearch views. DNA-M review: clean; regrades honest (#89 and #91 to 50%, not above #88; four and six acts respectively); JSON valid.
 
 ## Next for DNA-A
 
@@ -90,10 +90,7 @@ DONE (13 Dec 00:30). Open items are listed at the end of `A_paniccia_side.md`; t
 
 ## Next for DNA-B
 
-DONE on the Beck side (13 Dec 00:10). Lucia-side prep, **split with DNA-D at 00:30**:
-1. **DNA-B part:** Veroli Nati **1886 to 1899** Recina/Recine births, plus the **De Persis side** (#23 Lucia De Persis, #46 Salvatore x #47 Fratellucci(?), their other children and marriages). Reuse DNA-D's register map in `D_lucia_side.md` (read only).
-2. Write to `research/dna/B_lucia_side.md` (deceased people only). Site edits only for documented finds, graded as usual.
-3. One more NARA catalog try later in the day; if it works, RG 185 Tressler.
+Narrowed at 00:55: DNA-D has finished the Recina births 1871-1899. DNA-B does the **De Persis side only**: #23 Lucia De Persis, #46 Salvatore De Persis x #47 Fratellucci(?), their other children and marriages, and the civil marriage of #22 x #23 (after Sep 1896; Veroli Matrimoni 1896-1899). Write to `B_lucia_side.md`; then `DONE: DNA-B`.
 
 ## Next for DNA-C
 
@@ -101,7 +98,7 @@ DONE (13 Dec 00:45). Idle until Dante answers option 0 (sweep of Diane's list, S
 
 ## Next for DNA-D
 
-Checklist done; waiting for Dante's option 0. Meanwhile, Lucia-side prep **split with DNA-B at 00:30**: DNA-D does Veroli Nati **1871 to 1885** Recina/Recine births (children of #44 x #45 and other Recina households), in `D_lucia_side.md`. Don't edit `B_lucia_side.md`.
+Lucia-side Recina pass done (1871-1899). Optional paper left in `D_lucia_side.md` "Still open": Mattia's wife (Veroli Matrimoni 1905); Ripi Recina/Faustini families if Ripi is on Antenati. Leave the #22 x #23 marriage and the De Persis side to DNA-B. Then `DONE: DNA-D (waiting on option 0)`.
 
 If Dante picks 0b and puts screenshots in a private folder a session can read: code them into `D_matches.md` (codes, ranges, tree surnames/places only), then tag Pio's top 60 (WP-D2). If 0a: take his coded rows and do the same.
 
