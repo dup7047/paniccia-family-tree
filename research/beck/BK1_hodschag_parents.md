@@ -237,3 +237,9 @@ Replacement method, now running:
 - No emigration or Hungary article.
 
 **Net:** UB Freiburg journals are now exhausted for #192 (FS-free). No Beck emigrant to Hodschag is named in *Die Ortenau*, *Schau-ins-Land* or the archive.org/BLB journals checked.
+
+### Finkbeiner list checked for #193's parents (Thoma, Hehn)
+- All pages (85–122, now including p. 87) grepped for THOMA/THOMAS and HEHN/HEEN/HÖHN.
+- **None.** "Thomas" occurs only as a first name (GLANZ Thomas).
+- So the Hodschag OSB gives no Ortenau origin for Jakob Thoma (#386) or Anna Maria Hehn (#387), who married at Hodschag on 7 Jun 1756.
+- Added to the site as unverified context finds.
