@@ -27,3 +27,18 @@ The BLB repository also lists Gerhard Finkbeiner's **"Die Auswanderung aus der O
 
 ## Next
 - Needs Dante: the *Geroldsecker Land* volume containing Finkbeiner's "Schuttertäler Auswanderer vor 200 Jahren" (BLB Karlsruhe / UB Freiburg / Lahr), and its Beck and Niederschopfheim lines, Hungarian village, Kalocsa confirmation reference. Or open the BLB regionalia record in his own browser (Anubis passes in a normal browser).
+
+## S3c: volume and year (13-14 Dec 2026, FSBK)
+
+| Site | Request | Result |
+|---|---|---|
+| Landesbibliographie BW, old online address (`statistik-bw.de/LABI/`) | 1 | **404** (retired) |
+| K10plus union catalogue (holds Landesbibliographie article records; `opac.k10plus.de`, all-fields search "Schuttertäler Auswanderer 200 Jahren") | 1 | **"Es wurde nichts gefunden"**: the article is not catalogued there (the bibliography's article coverage probably starts later than this article) |
+| Web search for *Geroldsecker Land* tables of contents | 2 queries | BLB regionalia holds digitised **whole volumes** (e.g. Jg. 18 = 1976, 21 = 1979, 24 = 1982, 25 = 1983, 26 = 1984, 35 = 1993, 49 = 2007, 57 = 2015, 64 = 2022) at `regionalia.blb-karlsruhe.de/frontdoor/index/index/docId/...` (behind **Anubis**, not opened). No free table of contents found elsewhere |
+| UB Freiburg, *Die Ortenau* 2002 p. 760 (Seelbach-Schuttertal publications list) | 1 | lists Gerhard Finkbeiner's 2001-2002 articles only; not the emigration article |
+
+**Volume/year: still not found.** Dating by inference: Jg. 18 = 1976, so **Jg. 1 = 1959**; Gerhard Finkbeiner was born in 1940, and Hacker cites the article in 1980, so it is most likely in **Jg. 4-21 (about 1962-1979)**; "vor 200 Jahren" fits the 1750s-60s emigration (written about 1955-1975). A full list of his writings is in Erich Krämer, "Gerhard Finkbeiner - eine Würdigung" (*Geroldsecker Land*, BLB regionalia docId 25061, behind Anubis).
+
+**For Dante (own browser passes Anubis):** open `https://regionalia.blb-karlsruhe.de/frontdoor/index/index/docId/25061` (Krämer's tribute, with Finkbeiner's bibliography) to get the volume; then the matching *Geroldsecker Land* volume on BLB regionalia; read its Beck / Niederschopfheim lines, any Hungarian village and any Kalocsa confirmation reference.
+
+Not searched: ZDB (journal holdings only, no article level); Historischer Verein Geroldseck website (none found by the web searches); library catalogues needing login.
