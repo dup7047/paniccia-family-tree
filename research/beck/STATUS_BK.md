@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 18:18 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 18:29 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -166,6 +166,7 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 
 ## Needs Dante (so far)
 
+- **Free, Dante's own browser: NYC death certificate, Queens 1931 no. 7587 (Jacob Beck, died 2 Dec 1931, aged 66)** at a860-historicalvitalrecords.nyc.gov (the sessions get 'Access Denied'). Check parents (Andreas Beck x Marianna Fischer = #48 x #49?), birthplace (Futog / Hungary / Yugoslavia), informant (#12 Aloys?) and address. A match would give #24's death and confirm his parents.
 - **Archion (paid) for #387 Hehn**: Ruppertsberg St. Martin baptisms 1720-1742 (Anna Maria Hehn c.1734-38, father Andreas) and marriages for Andreas Hehn; the family should vanish from the registers about 1746. Archion is the only online copy (BK1, 13 Dec). If Archion is bought, Königsbach St. Johannes 1658-1750 also has single Ruppertsberg entries.
 
 **Who to ask about the print-only books: `CONTACTS_print_books.md`** (AKdFF, Haus der Donauschwaben, IdGL, BLB, DZM, and a narrow follow-up to the Gajdobra OFB editor; exact questions included; nobody contacted).
@@ -240,6 +241,8 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 - **BK1**, 13 Dec (`b0054f4`, `6e69487`): Hacker Baden: no Hehn, no Thoma to Hodschag; Beck spelling variants in both Hacker volumes: nothing new for Hodschag/Gajdobra/Palanka. Clean. Now on the Futog death books for #24/#25 (confirmed by BKM, 17:31).
 - **BK1**, 13 Dec (`ad7ad26`..`a286729`): Futog RC deaths book D VII (Sep 1910-Aug 1923) read in full: **no #24 Jakob** (with 1923-37 also negative, he probably died after 1937 or elsewhere); **no #25 Apollonia** (so she died Jan 1898-Sep 1910 unless outside the parish). Control: #50's 1922 death found. Incidental: #51's 1911 death re-read (house 137, old age); Orbán Károly d. 1912 corroborates #24's 1918 marriage; Langenecker collaterals (Teréz x Kehlbach; Mária x Móricz). BKM review: sound; **relabelled BK1's two negative-search finds on #24/#25 from 'likely' to 'unverified'** (site convention for negatives). Next for BK1: z-1896-1900, z-1900-1906, z-1906-1910 for #25.
 - **BK1**, 13 Dec (`03e78f4`..`e453057`): Futog RC death books **Jan 1898-Aug 1923 read in full** (about 420 images): **#25 Apollonia not there**, so she died outside Futog parish or emigrated (daughter Maria in NY by 1915; daughter Appolonia m. Zippel in NY 1924). #24 Jakob not in deaths to Aug 1923. Controls found: #24's sister Apollonia (d. 1899), #51 (1911), #50 (1922). Langenecker collaterals (Teréz x Kehlbach, Mária x Móricz, Éva x Brenner). BKM relabelled the new negative-search find to 'unverified' (site convention).
+- **BK1**, 13 Dec (`bfa163b`): NYC Open Data death index: #25 negative in NY (finding 'unverified'); **#24 lead: Jacob Beck, Queens, 2 Dec 1931, aged 66, cert. 7587** (fits b. 31 May 1865; #12 Aloys lived in Queens), possible 15-20%; weaker alternative Queens 1928 aged 60. Certificate viewer Akamai-blocked (Needs Dante, free). Clean, graded correctly.
+- **BKM**, 13 Dec 18:29: next for BK1: Find a Grave (free, no login) for a Jacob Beck buried in Queens or NYC-area Catholic cemeteries, died Dec 1931; then the Google Books retry on 14 Dec.
 - **BKM**, 13 Dec 18:18: **next for BK1:** the **NYC Open Data death index (1862-1948; free, reached by DNA-B today)** for #25 **Apollonia/Apollonia/Pauline/Polly Beck** (b. 9 Feb 1867), age about 40-55, 1905-1925, all boroughs; also **Jakob/Jacob Beck** (b. 1865) 1922-1948 in case #24 followed his daughters. Cross-check any hit's age, address (Bronx, Arthur Ave / Zippel or Brandt households) before grading. Ellis Island stays blocked (JS-only).
 - **BKM**, 13 Dec 17:20: no further free route for today; the 14 Dec list above is the last. `DONE: BECK-ALL` after it.
 - **BKM**, 13 Dec 17:12: **next for BK2 (related line, Dante's standing order):** **#97 Elisabetha Abel** (b. 1797 Gajdobra). Stader: 'Abel Nikolaus, Reich/? L, Gajdobra 1765 (WK 22/45)' and 'Abel (Abl) Heinr., L, Gajdobra 1766 (WK 22/43)'. Try once the **Archives départementales de la Moselle** online parish registers (free; earlier sessions found the site blocked; stop at the first block). Identify the Lorraine village ('Reich...' may be Reichersberg, Richeling, Rech etc.: check Stader's own key first) and look for the Abel family leaving about 1764-66. A match is a lead for #97's grandfather, not more.
