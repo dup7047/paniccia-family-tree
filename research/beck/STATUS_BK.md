@@ -6,12 +6,12 @@ Last updated: 13 Dec 2026, 23:37 UTC. **Current plan: `FABLE_beck_origin_plan_v2
 
 | Step | What (plan section 6) | Owner | Status | Settled by (commit) | Result (one line) |
 |---|---|---|---|---|---|
-| S1 | Desk table of every Gajdobra Beck born before 1770; check I20503 = #192; 1784 Gajdobra list, neighbours of the 'Peck' rows 94/151/154 and Dominicus Thomas's row | FSBK (after S6) | not started | | |
+| S1 | Desk table of every Gajdobra Beck born before 1770; check I20503 = #192; 1784 Gajdobra list, neighbours of the 'Peck' rows 94/151/154 and Dominicus Thomas's row | FSBK (after S6) | **done / partly blocked** | 1c439c8 | `FSBK_S1.md`: 17 pre-1770 Gajdobra Becks tabled; **I20503 likely = #192** (Anna d. 1793; ~70%); **2-3 Beck fathers needed** (two Annamarias; Hodschag cluster after 1763); 1784 neighbour/Thomas check **blocked** (urb 084/085 images not in repo; needs the m4b_raw holder or Hungaricana) |
 | S2 | Neighbour surnames (Mergler, Jergler, Kopp, Kuhn, Kling, Welsch, Siegrist, Pimpi, Medrich, Heuchler, Loffing, Helleisen, Weinmüller) against Finkbeiner, Stader, Hacker | BK1 | not started | | |
 | S3 | One more free loan of Hacker's Baden volume: key for 'Fkb' and '1749/52'; every Niederschopfheim, Tennenbach and Kiechlinsbergen entry and destinations; nos. 503 and 505 in full | BK1 (after S2) | not started | | |
 | S4 | Digital libraries not yet tried (one request each): DiFMOE, Martin-Opitz-Bibliothek, Matica srpska, Badische Heimat archive, ÖNB, for Lotz 1929/1964, Schäfer I-II, Wilhelm-Kallbrunner, Hacker SE Black Forest volume | BK2 | not started | | |
 | S5 | Finding aids only: Kalocsa (visitations, status animarum Hódság/Gajdobra 1762-1800, 1799 dispensations); MNL E 125 colonisation files; Austrian State Archives 1763 Hodschag conscription | BK2 (after S4) | not started | | |
-| S6 | FamilySearch catalog, **at most 4 catalog views, no films**: Odžaci/Hodschag/Gajdobra under Serbia/Yugoslavia; Deutsches Ausland-Institut copies | FSBK | in progress | eaf565b (start) | tally file created; 23 image + 4 catalog views left |
+| S6 | FamilySearch catalog, **at most 4 catalog views, no films**: Odžaci/Hodschag/Gajdobra under Serbia/Yugoslavia; Deutsches Ausland-Institut copies | FSBK | **done** | 1c439c8 (and S6 commit) | Catalog 4/4: Odžaci -> Montenegro (0); Hódság = 1826-95 registers + OSB only; Gajdobra no entries; **no pre-1826 film**: 1781 marriage not reopened. Log `FSBK_FS_TALLY.md`; image views 2/25 (23 left) |
 | S7 | 14 Dec carry-over, one try each: Google Books, Hungaricana, Landesarchiv BW, DVHH; add 'Mergler Hodschag' and 'Beck Niederschopfheim 1749' | BK2 (Google Books part was BK1's; now BK2 per Dante's assignment) | not started (14 Dec) | | |
 | S8 | When James's raw file arrives (about 9 Jan): Y branch below I-M438 offline; public FTDNA Beck project table | BK2 | blocked (file not yet delivered) | | |
 
