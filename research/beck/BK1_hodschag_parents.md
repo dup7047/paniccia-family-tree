@@ -271,3 +271,10 @@ Replacement method, now running:
   - Baden: only "Beck (Peck) Georg Friedrich, Pforzheim" (soldier, died at Madras), not relevant.
   - Pfalz: Böck appears only as an official's name (p. 64); "Bock" entries, including Theobald Bock of Bosenbach to Torschau; Bek Friedrich to Galicia.
   - **No Beck variant to Hodschag, Gajdobra or Palanka** beyond the Baden entries 496–500 already logged.
+
+## Futog RC death register 1910–1923 (digital.seavc.rs, D VII), for #24 Jakob and #25 Apollonia (BK1, 13 Dec) — FS views: 0
+- The book starts Sep 1910 (image 004) and ends about mid-1923 (image 204). It has no index (205 = back cover). Read by name-column montages (6 pages per sheet).
+- Images 004–024 (Sep 1910 to Oct 1911): **no Beck or Langenecker Apollónia**.
+- Incidental:
+  - Image 024, entry 116/1911: #51 Marianna Schmidt's death, already on the site. Re-read: house Újfutak **137**, cause "aggkór", priest Raile Károly. Added as a find to #51.
+  - Image 017, entry 54/1911 (31 Mar 1911): Halász Klára, 2 days old, daughter of János, railway porter, and **"Mernyák (Marnyák?) Viktória"**, Ófutak 481. Not clearly "Marinyák". This is only a name-similarity note for the Marinyák line (#13 Victoria Marinyák), not linked.
