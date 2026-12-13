@@ -72,6 +72,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-B**, 12 Dec ~23:55 (`3c3268e`, merged by DNA-M): FamilySearch Ötlingen index: no #115 burial 1843-46 and no Johann Wilhelm 1834 baptism, correctly called an index gap, not a register negative; Kaiser line stays possible. DNA-M review: clean, honest. Item 2 done; left: NARA retry, then `DONE: DNA-B`.
 - **DNA-B**, 13 Dec 00:10 (`160c667`, merged by DNA-M): `DONE: DNA-B`. NARA catalog still under maintenance (RG 185 Tressler open). Open: 23andMe pass (option 0), NARA RG 185, Ötlingen images (Ancestry blocked), Lutz conflict. DNA-M review: clean. **Reassigned** (below).
 - **DNA-M**, 13 Dec 00:10: all four DNA sessions had gone idle; DNA-M messaged A, B and D to continue from this file (C has its own 00:31 check-in).
+- **DNA-D**, 13 Dec ~00:15 (`9d38175`, merged by DNA-M): branch reset to main as asked (identifying line gone from its branch tip); `CHECKLIST_23andMe.md` for Dante (4 blocks, ~1 hour, 8 anchors by role, keyword lists, private recording tables). DNA-M review: clean, no names; linked from `DECISIONS.md` option 0. DNA-D's paper items are done; it waits for Dante's option 0 choice.
 
 ## Next for DNA-A
 
@@ -98,9 +99,6 @@ DONE on the Beck side (13 Dec 00:10). New assignment, taken over from DNA-D item
 
 ## Next for DNA-D
 
-23andMe is blocked (see Blockers). The Zeppieri siblings task went back to DNA-A (already under way). Paper work for DNA-D:
-1. **Write `research/dna/CHECKLIST_23andMe.md`**: the step-by-step for Dante if he picks option 0a or 0b in `DECISIONS.md`. In order: which profile, which list, which search words (from `B_beck_side.md`, `C_irish_side.md`, the D2 list), which 6 to 8 anchor matches' "relatives in common" to open (described by role, e.g. "the closest Parente cousin", never by name), and a blank recording table by code. For 0b, say exactly which pages to screenshot and that the screenshots stay out of the repo. Aim for something Dante can do in about an hour.
-2. (Moved to DNA-B, 00:15.) Lucia's side prep.
-3. Before your next commit: `git fetch origin && git reset --hard origin/main` on your branch (see the log entry above).
+Checklist done. Waiting for Dante's choice in `DECISIONS.md` option 0. If he picks 0b and puts screenshots in a private folder a session can read: code them into `D_matches.md` (codes, ranges, tree surnames/places only), then tag Pio's top 60 (WP-D2). If he picks 0a: take his coded rows and do the same. Nothing else open for DNA-D; it may write `DONE: DNA-D (waiting on option 0)`.
 
 The 23andMe order of work (for whoever gets access): sign-in; profiles on the account and James's raw-data status; control search "Veroli"; WP-D2 with keywords incl. Cervoni, Bauco, Boville, Mizzoni, Mastronardi, Valeri; WP-D4 (`B_beck_side.md` s.1); WP-D5 (`C_irish_side.md` s.3); WP-D7 (`B_beck_side.md` s.2); WP-D8; WP-D6.

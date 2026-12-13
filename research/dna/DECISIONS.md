@@ -14,7 +14,7 @@ Answer each line yes / no / later.
 | 0b | You **export or screenshot** the lists (DNA Relatives list, relatives-in-common pages for 6 to 8 anchor matches) into a private folder a session can read | About 1 hour | Screenshots contain names: keep them out of the repo; the session writes codes only |
 | 0c | Pause the DNA match work and keep to paper | None | Packages D2, D4, D5 (steps 2-4), D6, D7, D8 stay open |
 
-DNA-M view: **0b** is the best balance; 0a if you prefer nothing to leave your computer.
+DNA-M view: **0b** is the best balance; 0a if you prefer nothing to leave your computer. **Either way, follow `CHECKLIST_23andMe.md`** (four blocks, about an hour, can be split).
 
 ## 1. Options
 
