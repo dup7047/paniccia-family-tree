@@ -72,3 +72,17 @@ Every free online source in scope is used: Antenati Veroli births 1871-1899 and 
 - The marriages of Antonio (192?, act 99) and Santa (1911, act 6), and their children, are in Veroli registers after 1899, which are not on Antenati. They need the Comune di Veroli (a request for Dante, like R1 in `DECISIONS.md`).
 - #46's and #47's own births (about 1846, Veroli; about 1849, Bauco) are before the online civil registers. They need the parish books.
 - The 23andMe pass (WP-D4, WP-D7 keywords, WP-D2 De Persis check) waits on Dante's choice in `DECISIONS.md` option 0.
+
+## 7. Second pass (13 Dec 2026): Veroli marriage indexes 1872-1899, De Persis
+
+D sections read for every marriage year 1872-1899 except 1880 (no register online) and 1889 (index not found). De Persis marriages found:
+
+| Year, act | Couple | Family | Bearing on #23 |
+|---|---|---|---|
+| 1881, act 84 (Reg. 655, image 86), 17 Nov 1881 | **Luigi Paniccia**, 23, son of Carmine and Salome Stirpe, x **Liberata De Persis**, 28, born Veroli, daughter of Luigi De Persis (living in Torrice) and the late ... Marcoccia | De Persis of Torrice | Not #23's family. But it is a **Paniccia x De Persis couple**: their descendants would carry both surnames |
+| 1890, part II act 9 (Reg. 665, images 103-104) | **Lucia De Persis** of Torrice, daughter of the late Sebastiano and Gilberta(?) Salvatori, x Agostino Damiani(?), widower, of Arezzo (transcription) | De Persis of Torrice | A different Lucia, not #23 |
+| 1896, act 15 | Luigi Recine x **Lucia De Persis** (#23) | Salvatore's family, Colle Martino | Ours (section 1) |
+
+Context, not ours: 1890 act 19, Pietro Lombardi x Santa Frantellizzi (34, daughter of the late Giuseppe and Salome ...rrotti of Bauco; not Sebastiano's daughter); 1890 act 22, Angelo Maria Notarnicola (54, widower, son of the late Vincenzo) x Maddalena Verrelli of Torrice. 1879 index has an Antonio Frantellizzi (act 18, not read).
+
+**For WP-D2:** the "De Persis-linked cluster" (4 matches) on Pio's list cannot be assigned to #23 on the surname alone. There were at least two De Persis families around Veroli (Colle Martino; Torrice), and one 1881 Paniccia x De Persis marriage outside our known line. A match tree naming Salvatore De Persis, Maria Frantellizzi, Colle Martino, Recine/Recina, or Antonio/Santa De Persis's spouses would place it on #23; Torrice or Luigi De Persis x Marcoccia would place it elsewhere.
