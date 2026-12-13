@@ -175,3 +175,20 @@ All 194 pages read by the margin names ([an_ua36009722](https://antenati.cultura
 - **Torrice births for the Orduini family** (#18's sister-in-law): not searched.
 - **Bauco 1879 deaths** (no index): not paged.
 - Everything listed in the DONE section above still applies (the Pio x Egeziaca marriage request needs Dante's OK; WP-D2 and WP-D6 need 23andMe access).
+
+## Round 2 (13 Dec 2026, about 10:30-11:30 UTC)
+
+### Clue 1: Angela Paniccia x Alfedeo (Alfredo/Alfeo?) Parente (#4's sister)
+
+- **Coverage check, dated negative:** Antenati has **no Veroli civil register after 1899** (year-filter searches for Nati 1900, 1905, 1910, 1920, 1925, 1930 and Matrimoni 1900, 1920, 1940, 1950 return nothing; the Veroli series lists only 60 Nati volumes, 1871-1899). Angela's birth (about 1920-1935) and her Parente marriage (about 1938-1962) are therefore not online in Italy.
+- **FamilySearch** (1 search: Angela Paniccia with spouse surname Parente): 6 hits, all 1950 US census children with other first names. No Angela, no Parente. Negative.
+- **Not tried:** US arrivals of the 1950s-60s and naturalization indexes. Ancestry is blocked by Cloudflare here, and the FamilySearch budget is shared (DNA-A has used 5 views in total). Angela stays as family knowledge.
+- **Comune request:** Angela's birth extract and the Paniccia x Parente marriage can be added to the R1 request (DECISIONS.md) with this wording, to be sent only with Dante's OK: *"...e inoltre l'estratto dell'atto di nascita di PANICCIA Angela, figlia di Pio e di Zeppieri Egeziaca (nata a Veroli circa 1920-1935), con le annotazioni marginali di matrimonio (con PARENTE Alfredo/Alfeo)."*
+
+### Clue 2: Torrice
+
+Antenati holds only 11 Torrice registers: Nati 1873, 1879, 1880, 1891; Matrimoni 1877, 1879, 1890 (one act); banns 1875; Morti 1887, 1895. All indexes read.
+
+- **Zeppieri in Torrice:** one entry only, **Nati 1891 act 6** (Reg. 258, an_ua36011483 p. 4): Pietro Zeppieri, born 8 Jan 1891, contrada Sant'Antonio, son of **Antonio Zeppieri, 40, agricoltore of Torrice**, by an unmarried woman not named. No link to #36 Ambrogio or #37 Maria Paniccia. No Zeppieri in the other Torrice indexes read (the 1880 index is water-damaged and only partly legible).
+- **Paniccia in Torrice:** common. Deaths 1887 (Carmela, Liberatore, Angelo), 1895 (Enrico, Maria, Sebastiano, Giovanni, Loreto, Giacomo); marriages 1877 (Luigi, Angelo Maria, Maria Giovanna). **Torrice Matrimoni 1890 act 1 (Part II, 24 Sep 1890):** Tommaso **De Carolis**, 57, widower, son of the late Giovanni Battista and Maria Teodora Cervoni[?], married Teodora **Paniccia**, 36, daughter of Arcangelo Paniccia and Mariangela **De Persis**, all of Torrice.
+- **Why it matters for the match lists (hint only):** Pio's Zeppieri cluster has Torrice grandparents and a Decarolis surname, and his De Persis cluster is listed as "likely Lucia side". This act shows **Paniccia, De Persis and De Carolis families intermarrying in Torrice**, and #18's brother Domenico married an Orduini of Torrice. So a Torrice-rooted match could share DNA with Pio through Paniccia (#37's family, or #8's line) rather than through Zeppieri or Lucia's side. Side-tagging with the cousin anchors (WP-D2) must come before any conclusion. Nothing changed on the site.
