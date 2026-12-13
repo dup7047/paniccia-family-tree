@@ -258,3 +258,8 @@ Replacement method, now running:
   - **Archion is paid** → NEEDS DANTE (added to STATUS_BK.md).
 - **No free copy, transcription or OFB for Ruppertsberg** found (web search; GenWiki OFB lists are Anubis-gated).
 - #387's grade is unchanged: Andreas Hehn of Ruppertsberg remains a lead only.
+- **Hacker, *Auswanderungen aus Rheinpfalz und Saarland* (1987)**: archive.org search-inside, no loan needed.
+  - "Hehn": 5 entries (pp. 405–406): Claude of Blickweiler (1703–07, to Hungary), Jakob of Simmern, JPeter/Nic of Horbruch, Jakob of Wolfstein, JAdam of Stetten. **None goes to Hodschag, and none is from Ruppertsberg.**
+  - "Ruppertsberg": **0 entries**, so Stader is the only source for Andreas Hehn (1746).
+  - "Thoma": 1 entry (JHenrich, Belchweiler/Simmern, p. 720), not relevant.
+  - Hacker's "Hodschag" entries (19) are all for other surnames (Arnold, Boulanger, Burger, Hirz, Koren, Lilie, Lorenz, Marschall, Groh and others).
