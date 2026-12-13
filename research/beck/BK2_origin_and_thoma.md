@@ -129,3 +129,15 @@ Dietingen, Dekanat Rottweil (Diözese Rottenburg-Stuttgart) is on Matricula: htt
   - #192 was not baptised in Dietingen 1758-61.
   - The Dietingen Beck cluster is a lead for kin only. It stays at about 3% as a parental line.
 - **Not yet read:** Dietingen 1751-57 (images 23-27, only partly seen in strips) and the B 003 marriages 1740-1808.
+
+### 5i. Other routes this afternoon
+
+- **Simonswald:** its Catholic registers before 1810 are not online free. The Freiburg archdiocese is not on Matricula, and GenWiki lists only the 1810+ Standesbücher.
+  - **NEEDS DANTE (free, but needs an in-person or written request):** Pfarrarchiv Simonswald / Erzbischöfliches Archiv Freiburg, for Maria Bammert's baptism. Only useful for the side line.
+- **Landesarchiv BW** (www and www2.landesarchiv-bw.de): connection reset or timeout from this environment, on every attempt. Not reached. The Niederschopfheim Kirchenbuchduplikate (1810+), the Abzug/Manumission files and the Tennenbach records are therefore still not checked. Blocked, not negative.
+- **BSGR blackseagr.org tree 148:** behind a Cloudflare bot check. Not bypassed; the pages not yet saved stay unread.
+- **Stader, Auswanderer aus der Pfalz und dem Saarland nach Südosteuropa (SWP 36)** is a free PDF (sammlung.pfalzgeschichte.de). I searched the text and read page images for each hit.
+  - **Beck:** no Beck settled in Hodschag or Gajdobra. Beck entries: Niclas, Kuhmen/L, Apatin 1765 (WK 44/9); Frank, Apatin (year unclear); and others to Torschau, Bajmok, Orzydorf, Neu-Sivac, Bulkes.
+  - **Hehn:** only "Hehn Andreas, Ruppertsberg, U, 1746". It fits a daughter born about 1736, but there is no Apatin link. Lead on #387, about 5-10%; not added as a person.
+  - **Thoma:** only "Thoma Christof, Rot, U, 1772", too late. Negative for #386 in this list.
+  - **Abel (for #97):** "Abel Nikolaus, Reich/? L, Gajdobra 1765, WK 22/45" and "Abel (Abl) Heinr., L, Gajdobra 1766, WK 22/43". Possible lead for Elisabetha Abel's grandfather; recorded on #97.
