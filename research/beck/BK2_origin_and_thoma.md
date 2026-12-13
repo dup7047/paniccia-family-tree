@@ -123,9 +123,21 @@ Dietingen, Dekanat Rottweil (Diözese Rottenburg-Stuttgart) is on Matricula: htt
   - Joannes Beck x Theresia Grimm, 1758 (Christianus), 1761 (Mathias).
   - Women: Agatha, Maria, Beatrix Beck.
   - Several Dietingen baptisms of 1758-60 carry the note "in Hungaria" (for example 1759 Aloysius Schmid, 1759 Franz Xaver Hagen, 1760 Gertrud Rimi, 1760 Franz Xaver Schmid). So the village sent people to Hungary in that wave.
-- **Negative:** no Joseph Beck was baptised in Dietingen 1758-61 (images 28-30 read). The compiled birth year of #192 is 1760.
+- **Negative:** Dietingen baptisms 1742-61 were checked (images 17-30, every Beck entry). The only Josephus Beck children are the Ulm groom of 4 Apr 1743 and Thomas Beck's twin of 1748, who died. No boy Josephus at all was baptised there in 1755-57, and no Joseph Beck in 1750-61. So #192 (compiled birth year 1760) was not baptised in Dietingen within ten years either side of 1760.
 - **Net for #192:**
   - The Ulm Josef (born 1743, first married 1769) cannot be #192's father.
   - #192 was not baptised in Dietingen 1758-61.
   - The Dietingen Beck cluster is a lead for kin only. It stays at about 3% as a parental line.
-- **Not yet read:** Dietingen 1751-57 (images 23-27, only partly seen in strips) and the B 003 marriages 1740-1808.
+- **Not yet read:** the B 003 marriages 1740-1808 (side line only).
+
+### 5i. Other routes this afternoon
+
+- **Simonswald:** its Catholic registers before 1810 are not online free. The Freiburg archdiocese is not on Matricula, and GenWiki lists only the 1810+ Standesbücher.
+  - **NEEDS DANTE (free, but needs an in-person or written request):** Pfarrarchiv Simonswald / Erzbischöfliches Archiv Freiburg, for Maria Bammert's baptism. Only useful for the side line.
+- **Landesarchiv BW** (www and www2.landesarchiv-bw.de): connection reset or timeout from this environment, on every attempt. Not reached. The Niederschopfheim Kirchenbuchduplikate (1810+), the Abzug/Manumission files and the Tennenbach records are therefore still not checked. Blocked, not negative.
+- **BSGR blackseagr.org tree 148:** behind a Cloudflare bot check. Not bypassed; the pages not yet saved stay unread.
+- **Stader, Auswanderer aus der Pfalz und dem Saarland nach Südosteuropa (SWP 36)** is a free PDF (sammlung.pfalzgeschichte.de). I searched the text and read page images for each hit.
+  - **Beck:** no Beck settled in Hodschag or Gajdobra. Beck entries: Niclas, Kuhmen/L, Apatin 1765 (WK 44/9); Frank, Apatin (year unclear); and others to Torschau, Bajmok, Orzydorf, Neu-Sivac, Bulkes.
+  - **Hehn:** only "Hehn Andreas, Ruppertsberg, U, 1746". It fits a daughter born about 1736, but there is no Apatin link. Lead on #387, about 5-10%; not added as a person.
+  - **Thoma:** only "Thoma Christof, Rot, U, 1772", too late. Negative for #386 in this list.
+  - **Abel (for #97):** "Abel Nikolaus, Reich/? L, Gajdobra 1765, WK 22/45" and "Abel (Abl) Heinr., L, Gajdobra 1766, WK 22/43". Possible lead for Elisabetha Abel's grandfather; recorded on #97.
