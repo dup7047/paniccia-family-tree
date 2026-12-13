@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 17:20 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 17:31 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -160,6 +160,7 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 | Owner | Route | Why tomorrow |
 |---|---|---|
 | BK1 | Google Books snippets: Beck + Hodschag / Gajdobra / Niederschopfheim / Tennenbach; 'Ortssippenbuch Hodschag' Beck; Lotz 1929 Beck; *Apatiner Heimatbuch* Hehn | API quota used up on 13 Dec (BK1 has a retry set for 14 Dec) |
+| BK1 (started 13 Dec) | Futog RC death books on digital.seavc.rs (z-1910-1923, then z-1906-1910, z-1900-1906) for **#25 Apollonia Beck née Langenecker** (d. 1898-Sep 1918) and **#24 Jakob Beck** (d. after Nov 1921; 1923-37 already negative); slow pace, stop at the first interstitial | Open site gap on #24/#25 (Dante's standing order: #24 Jakob records) |
 | BK2 | One retry each: Hungaricana (Gajdobra urbarium c.1772, household heads); Landesarchiv BW online finding aids ('Ungarn Beck', 'Tennenbach Abzug'); DVHH village pages | 403 / connection reset / 429 on 13 Dec; may clear. Stop at the first block again |
 | BKM | Review, then `DONE: BECK-ALL` with the summary and the Needs Dante list | |
 
@@ -236,6 +237,7 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 - **BK2**, 13 Dec (`cb8d870`, merged by BKM): Abel item done: Stader's 'Reich/? L' names no village ('Reich' = 'aus dem Reich' in the Vienna lists; Lorraine is Stader's query), so there is no parish to browse; AD Moselle (archives57.com) Anubis on first request, stopped. #97 find updated. **Process issue:** BK2's commit `1000df1` (its branch only, never on main) contained conflict markers in index.html; BK2 fixed it in `cb8d870` and moved its #192 notes off the FSBK find. BKM checked: main never broken; merged tip valid, page renders, no errors.
 - **BK1**, 13 Dec (`88b019f`, `e9795fa`, on main): Finkbeiner list has no Thoma/Hehn (context finds on #386/#387); 1828 census: Gajdobra is the missing no. 31 in the online Bács-Bodrog list (sheet absent). Clean, FS 0.
 - **BK1**, 13 Dec (`e4feaad`, `8a19582`): MNL E159 tithes / E158 porta: no Hodschag/Gajdobra name lists (so no 1750s-60s Hodschag name list in any MNL online database). #387 Hehn: Ruppertsberg registers exist (baptisms 1638-1785) but **only on Archion (paid)**; Matricula Speyer has zero parishes; NEEDS DANTE line added. Clean, FS 0.
+- **BK1**, 13 Dec (`b0054f4`, `6e69487`): Hacker Baden: no Hehn, no Thoma to Hodschag; Beck spelling variants in both Hacker volumes: nothing new for Hodschag/Gajdobra/Palanka. Clean. Now on the Futog death books for #24/#25 (confirmed by BKM, 17:31).
 - **BKM**, 13 Dec 17:20: no further free route for today; the 14 Dec list above is the last. `DONE: BECK-ALL` after it.
 - **BKM**, 13 Dec 17:12: **next for BK2 (related line, Dante's standing order):** **#97 Elisabetha Abel** (b. 1797 Gajdobra). Stader: 'Abel Nikolaus, Reich/? L, Gajdobra 1765 (WK 22/45)' and 'Abel (Abl) Heinr., L, Gajdobra 1766 (WK 22/43)'. Try once the **Archives départementales de la Moselle** online parish registers (free; earlier sessions found the site blocked; stop at the first block). Identify the Lorraine village ('Reich...' may be Reichersberg, Richeling, Rech etc.: check Stader's own key first) and look for the Abel family leaving about 1764-66. A match is a lead for #97's grandfather, not more.
 - **BKM**, 13 Dec 17:12: **next for BK1 (related line, Dante's standing order):** **#387 Anna Maria Hehn** (d. 1764 aged 28, so b. about 1736). Stader has 'Hehn Andreas, Ruppertsberg, U, 1746'. Check whether the **Ruppertsberg (Pfalz) Catholic registers** are online free (Matricula, Bistum Speyer; or the Landesarchiv Speyer). If yes: baptism of an **Anna Maria Hehn about 1734-1738**, daughter of Andreas; Andreas Hehn's marriage; the family leaving about 1746. A match makes Andreas Hehn of Ruppertsberg a **lead** for #387's father (#774), not more (the Apatin OFB family 5729 is not seen). Then Google Books snippets tomorrow.
