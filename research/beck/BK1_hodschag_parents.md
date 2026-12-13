@@ -217,3 +217,29 @@ So:
 Replacement method, now running:
 - Article titles (METS LABELs) for every *Schau-ins-Land* volume 1873–2015 and *Die Ortenau* 1910–1949, grepped for Ungarn, Auswander-, Hodschag, Batschka, Banat, Kolonist, Tennenbach and Schopfheim.
 - Any matching article will be read page by page from the images or OCR.
+
+### METS article-title scans (Dec 13, 2026 12:12 PM ET) — FS views: 0
+
+***Schau-ins-Land*, 1873–2015** (117 volumes online; 26 ids 404):
+- Title hits for Ungarn / Auswander- / Hodschag / Batschka / Tennenbach:
+  - Tennenbach monastery history: 1926, 1971, 1972 ×2, 1982, 1990. These cover the Güterbuch, the founding, and the Grundherrschaft, not settlers.
+  - 2004: Algeria emigration, 19th century.
+  - **1987: Aaron Fogleman, "Die Auswanderung aus Südbaden im 18. Jahrhundert", pp. 95–162.** Read all 68 pages of OCR.
+- Fogleman 1987 is a statistical study built mainly on Hacker's data. It has no name lists and **no Beck**.
+- Useful context from Fogleman:
+  - Hungary began recruiting Catholic settlers in Vorderösterreich in 1755.
+  - Vienna recruited again in 1759 and 1766.
+  - Note 91: Hacker's "Tennenbach"/"Hochberg" cases are counted with Emmendingen.
+  - Hofweier/Niederschopfheim falls in his emigration-intensity class 2.
+
+***Die Ortenau*, 1910–1949** (25 volumes online; no OCR before about 1950):
+- Title hits: Kähni on Oberschopfheim's church, Niederschopfheim's castle and Niederschopfheim's guild. "Beck" appears only as an author's name.
+- No emigration or Hungary article.
+
+**Net:** UB Freiburg journals are now exhausted for #192 (FS-free). No Beck emigrant to Hodschag is named in *Die Ortenau*, *Schau-ins-Land* or the archive.org/BLB journals checked.
+
+### Finkbeiner list checked for #193's parents (Thoma, Hehn)
+- All pages (85–122, now including p. 87) grepped for THOMA/THOMAS and HEHN/HEEN/HÖHN.
+- **None.** "Thomas" occurs only as a first name (GLANZ Thomas).
+- So the Hodschag OSB gives no Ortenau origin for Jakob Thoma (#386) or Anna Maria Hehn (#387), who married at Hodschag on 7 Jun 1756.
+- Added to the site as unverified context finds.
