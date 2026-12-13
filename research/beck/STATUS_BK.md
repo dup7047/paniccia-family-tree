@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 14:42 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 14:43 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -110,6 +110,8 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 | Gajdobra OFB online (ofb.genealogy.net) | Anubis "Making sure you're not a bot!" page. Not bypassed | blocked |
 | Futog death book 1840-49 (portal digital.seavc.rs; images 031-204 unread) | Portal serves images normally (1 test request). **Not read:** #48's 1850 Futog marriage names his father "Andreae" without "quondam", so #96 was probably alive in 1850 and his death is not in this book | skipped by reasoning; low value |
 | Internet Archive Gajdobra registers (Vojvodina copy) | Holds deaths 1834 and 1843 only (RA, 11 Dec), so the 1836/1840/1846 deaths of Jakob, Johann and Andreas Beck are not there. Adult death entries give age, not parents | no further value for #192's parents |
+| HathiTrust catalog / full-text search (to find pages with 'Beck' in Lotz 1929 and the Hodschag/Gajdobra OSBs, search-only) | Cloudflare 'Just a moment' challenge (403). Stopped | blocked; retry another day |
+| Google Books API (snippet search for Beck + Hodschag/Gajdobra) | 429: the shared daily API quota was already used up. BKM sent 4 more queries before stopping (should have stopped at the first); no further requests today | blocked today; retry tomorrow, stop at first 429 |
 | 1828 national conscription | Done earlier (`MNL_1828_and_register_coverage.md`): Andreas Bek (#96) at Teuto-Palánka; no Beck in Futog, Bukin, Parabutsch, Apatin; Hodschag only an uncertain "Andr: Breck/Beeck"; Gajdobra not listed under its own name | done |
 
 **What this means:** no surviving free record reached from here names #192's parents. The two records that could (the 1781 marriage and 1799 burial) are lost with the pre-1826 books. The best remaining routes are in BK1's scope (Hodschag registers and the Hodschag OFB families, where Becks were living by 1745) and the Magdalena Beck x Dominik Thoma lead.
@@ -117,6 +119,7 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 ## Log
 
 - **BK2**, 13 Dec 14:25 (`7032574`, `feb2490`, on branch `claude/dna-b-beck-side-f81im5`, merged by BKM): `BK2_origin_and_thoma.md`. No pre-1826 Hodschag books on FamilySearch; Apatin family book (Schuy 2006, family 5729 for Hehn) print-only; Wilhelm-Kallbrunner (DGS 8005635) locked to FamilySearch Centers; Hofkammerarchiv Batschka card file online but **A-B cards missing** (no Beck card); Hehn cards narrowed to images 3050-3150 of DGS 8016405. No parents added for #386/#387. BKM review: accurate, honest, site data unchanged (re-serialised only). **Over the FamilySearch cap: about 36 views by BK2 today; total about 57.** All sessions stop FamilySearch until 14 Dec.
+- **BKM**, 13 Dec 14:43: HathiTrust (Cloudflare challenge) and Google Books API (429, shared quota) blocked; logged in the routes table. No FamilySearch.
 - **BKM**, 13 Dec 14:42: *Mein Heimatland* 1929 parts I-II: archive.org full text (7 citing works) and catalog: only part III is online (confirmed, item 'reklame-und-denkmalschutz-1929'). Found via a 1934 review (*Volk und Rasse*, archive.org): Schäfer's parts I-II carry colonist name lists from the Ortenau and Breisgau; and **Lotz, *Aus der Vergangenheit der Gemeinde Odzaci* (1929)** is the archive-based Hodschag settlement history (not online; Needs Dante). Eimann, *Der deutsche Kolonist* (1822): Gajdobra described only (1,775 Catholic Germans, settled under Maria Theresa), no names. No FamilySearch.
 - **BK1**, 13 Dec (`1b1b7a9`, BLB part): BLB digital is reachable: Heid, *Badischer Bauern-Kalender* 1937 p. 95 (Hodschag-area settlers from Ortenau, Breisgau, Black Forest, Upper Rhine; Goldscheuer, Marlen); *Badische Kultur und Geschichte* 1929 review of *Mein Heimatland* Heft 6 (no names). *Mein Heimatland* 1929 not digitised at BLB. Clean. (Correction to BKM's earlier note: BLB **digital** works; BK2's Anubis block was on the separate regionalia.blb-karlsruhe.de.)
 - **BK1**, 13 Dec (`1b1b7a9`): UB Freiburg digital unreachable; Mein Heimatland 1929 parts I-II not found online (stays on the Needs Dante list). Clean.
