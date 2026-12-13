@@ -77,15 +77,16 @@ FamilySearch stays stopped for every session until 14 Dec (UTC). Work these non-
 | **BK2** | **DVHH and Donauschwaben emigrant lists** (main.dvhh.org village pages, Donauschwaben Villages Helping Hands, Batschka settler lists) | Beck heads of household in Hodschag/Gajdobra 1750-1790 with a home village |
 | **BKM** | **Free copies of *Mein Heimatland* 16 (1929), Heft 5-6** (Schäfer parts I-II): archive.org, HathiTrust, Google Books, DigiZeitschriften, other German digital libraries (BK1 has done BLB and tried UB Freiburg) | The Hodschag settler origins behind Hacker's 'Beck ... in Hodschag' entries |
 
-## FamilySearch rule from 14 Dec
+## FamilySearch: stopped until further notice (Dante)
 
-Before opening **any** FamilySearch page on 14 Dec, each session commits a line to this file: `FS 14 Dec <session>: planned N, used so far M`. Update the used count in every commit message. Budgets: **BK1 10, BK2 10, BKM 5** (25 of 40; 15 held back). One image at a time; stop when the target is found or ruled out. If the shared total in this file reaches 35, everyone stops.
+**No FamilySearch views by any session until Dante says otherwise** (this replaces the 14 Dec restart). When Dante lifts it: each session first commits `FS <date> <session>: planned N, used so far M` here; budgets BK1 10, BK2 10, BKM 5; everyone stops if the shared total reaches 35. FamilySearch-only steps go under Needs Dante meanwhile.
 
-| Session | 14 Dec planned | 14 Dec used |
-|---|---|---|
-| BK1 | | 0 |
-| BK2 | | 0 |
-| BKM | | 0 |
+**FamilySearch-only steps waiting:** BK1: Niederschopfheim Catholic baptisms 1735-1752 (Anton Beck's children), Thennenbach/Freiamt Becks 1740-1760. BK2: Hehn cards (DGS 8016405 images about 3060-3140), then the T-range film for Thoma.
+
+## Standing orders (Dante, 13 Dec)
+
+- Do not stop. When a session finishes its scope, BKM gives it the next free non-FamilySearch route or a related line: Hodschag Beck collaterals; Thoma/Hehn; records of #24 Jakob and #48/#96 Andreas that might name an origin.
+- BKM does not commit `DONE: BECK-ALL` while any free non-FamilySearch route is untried. FamilySearch-only and paid items are listed under Needs Dante.
 
 ## Needs Dante (so far)
 
