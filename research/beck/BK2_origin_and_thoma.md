@@ -34,6 +34,6 @@ Starting point (already on the site and in `FABLE_beck_origin_plan.md`, `FS_M4`,
 ## 4. Next steps (free)
 
 1. Tomorrow (new FamilySearch day, at most 6 views): DGS 8016405 images about 3060-3140 for **Hehn**; then find the film holding the **T** cards (Thoma/Thomas) in catalogue 173251 and binary-search it the same way.
-2. Retry ofb.genealogy.net and regionalia.blb-karlsruhe.de once without a browser challenge (do not solve it).
+2. ofb.genealogy.net and regionalia.blb-karlsruhe.de retried once on 13 Dec (about 14:50 UTC): both still serve the Anubis challenge. Not bypassed; try again another day.
 
 FamilySearch views used by BK2 on 13 Dec: about 36 (this round plus the DNA-B clue-4 work earlier today). **No more FamilySearch requests today.**
