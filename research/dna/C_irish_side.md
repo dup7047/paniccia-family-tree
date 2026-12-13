@@ -70,6 +70,8 @@ Free NYC index checks today (GGG grooms and brides, all boroughs):
 - No Sutcliffe bride in NYC 1887 to 1937 married a Hilton groom.
 - Kings 1904 no. 9622: Christina Sutcliffe married Burton Philbrook (17 Dec 1904). Index only; not tied to our Christina (b. 1873). Worth checking because she is the only Christina.
 
+**Philbrook lead closed (13 Dec, 00:15 UTC):** our Christina (b. 1873) married **George Schuler, Kings, 11 May 1895, cert. 1974** (GGG index; bride indexed "Christine Sutchiffe"), two months after she witnessed #29's wedding. This matches her 1925 Florida death as "Christina Schular", wife of George (already on the site). So the 1904 Philbrook bride is another Christina Sutcliffe. Added as a likely find on #58 (index only, no % change). New descendant surname for the Sutcliffe match sweep: **Schuler/Schular** (son Howard b. 1898, Far Rockaway).
+
 Placing the match needs the match's own family tree or shared-match list (23andMe), so WP-D8 stays open.
 
 ## 2b. Panama Canal Zone: Moore, Mansfield and Sutcliffe men (STATUS item 3)
