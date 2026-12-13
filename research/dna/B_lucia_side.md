@@ -41,9 +41,10 @@ D sections of the yearly indexes read for 1871-1878, 1880, 1882, 1886, 1888, 189
 | Nati 1882 act 133 (Reg. 292 [an_ua36009132], image 91), reg. 26 Mar 1882 | **Antonio De Persis**, brother of #23 | Born March 1882 at Colle Martino no. 346; Salvatore 36; Maria Frantellizzi 33, born in Bauco, daughter of Sebastiano and ...a Perciballi(?). Printed margin: **married Adele/Adelia L(u)zzi(?) at Veroli, 8 Oct 192?** (marriage act 99); **died Veroli 22 Mar 1964** (death act 37). |
 | Nati 1873 act 430 (Reg. 276 suppl. 2, images 105-106), Dec 1873 | Achille De Persis, brother of #23 | Born Tue 23 Dec 1873 at contrada Collemartino (parish Sant'Angelo in Villa). Father Salvatore De Persis, about 27, **son of Sante and Domenica Fratarcangeli**; mother Maria Frantellizzi, about 25, **daughter of Sebastiano and Linda Perciballi**, born in Bauco. Margin: **died in the military hospital of Palermo, 8 Jul 1894**. |
 | Nati 1876 act 59 (Reg. 281, image 40), Feb 1876 | Anna De Persis, sister of #23 | Born 9 Feb 1876 at Colle Martino; Salvatore; Maria Frantellizzi, born in Bauco, daughter of Sebastiano and Linda Perciballi. Margin: **died Feb 1876** (death act 68). |
+| Nati 1885 act 460 (Reg. 296 cont. [an_ua36009656], image 3), Dec 1885 | **Luigi De Persis**, brother of #23 | Born 28 Dec 1885 at Colle Martino no. 346; Salvatore 39; Maria Frantellizzi 36, born in Bauco, daughter of Sebastiano and Linda. Salvatore is 'figlio di Sante De Persis e di Domenica **Perciballi**' (1873 said Fratarcangeli: conflict). **No death note** in the margin, so he may have lived. |
 | Nati 1891 act 89 (Reg. 306, image 61), reg. 1 Mar 1891 | Domenico De Persis, brother of #23 | Born 27 Feb 1891 at Colle Martino; Salvatore 44; Maria [Frant]ellizzi 43, daughter of Sebastiano. Margin: **died 22 Jul 1892**. |
 
-Children of #46 x #47 found: Lucia (#23, 1872), Achille (1873-1894, d. Palermo, military), Anna (1876, d. infant), Antonio (1882-1964, married), Domenico (1891-1892). Only Lucia and Antonio are known to have lived to marry. The 1877 index entry "De P..is Pietro 260" is a misread: act 260 of 1877 is Giuseppe Cesi. The indexes for 1875, 1879, 1881, 1883-1885, 1887, 1890, 1892 and 1894 (no index) were not checked.
+Children of #46 x #47 found: Lucia (#23, 1872), Achille (1873-1894, d. Palermo, military), Anna (1876, d. infant), Antonio (1882-1964, married), Luigi (1885, fate unknown), Domenico (1891-1892). Lucia and Antonio are known to have lived to marry; Luigi may have. The 1877 index entry "De P..is Pietro 260" is a misread: act 260 of 1877 is Giuseppe Cesi. The indexes for 1875, 1879, 1881, 1883-1885, 1887, 1890, 1892 and 1894 (no index) were not checked.
 
 **For DNA (WP-D2):** a De Persis match whose tree reaches Colle Martino, Veroli, or a Salvatore De Persis x Maria Frantellizzi, would be a descendant of #46/#47. The one married brother found so far is **Antonio De Persis (1882-1964), who married Adele/Adelia L(u)zzi(?) at Veroli in the 1920s**. The plan's "De Persis/Notarnicola" match group should be checked for a Veroli De Persis of this line. Bauco (Boville Ernica) and the surnames Frantellizzi and Perciballi are the mother's side.
 
@@ -53,11 +54,12 @@ Children of #46 x #47 found: Lucia (#23, 1872), Achille (1873-1894, d. Palermo, 
 - #46 Salvatore: proved as #23's father by her birth act; born c. 1846, son of Sante, of Colle Martino. 55% to 75% (held at #23's own 75%).
 - #47: renamed "Maria Frantellizzi (Fratellucci?)", born c. 1848-49 in Bauco, daughter of Sebastiano. 55% to 75%.
 - New collateral branch "Children of #46 x #47": Antonio (1882-1964) and Domenico (1891-1892).
-- Added: #92 Sante De Persis (65%, two acts), #93 Domenica Fratarcangeli (55%, one act), #94 Sebastiano Frantellizzi (70%, five acts), #95 Linda Perciballi (70%, three acts). Siblings Achille (1873-1894) and Anna (1876) added to the branch.
+- Added: #92 Sante De Persis (65%, now three acts), #93 Domenica Fratarcangeli (or Perciballi?) (55% then 50% after the 1885 conflict), #94 Sebastiano Frantellizzi (70%, five acts), #95 Linda Perciballi (70%, three acts). Siblings Achille (1873-1894), Anna (1876) and Luigi (1885) added to the branch.
 
 ## 5. Still open
 
 - The 1877 "De P..is Pietro" index entry: real act number unknown (not 260).
-- D sections not checked: 1875, 1879, 1881, 1883-1885, 1887, 1890, 1892; 1894 has no index; 1889 not online.
+- D sections now also read for 1875, 1883, 1885 and 1892 (only 1885 had a De Persis: Luigi, act 460). Still not checked: 1879, 1881, 1884, 1887, 1890 (their index pages were not found at the end of the registers); 1894 has no index; 1889 not online.
+- #93's surname: Fratarcangeli (1873) or Perciballi (1885)?
 - Antonio's 1920s marriage (Veroli Matrimoni, act 99) and his children: Veroli registers after 1899 are not on Antenati.
 - #46's own birth (c.1846) and parents (Sante x ?), #47's birth in Bauco (c.1848-49): before the online Veroli civil registers (1871); Bauco's online births start 1871 (`A_paniccia_side.md`).
