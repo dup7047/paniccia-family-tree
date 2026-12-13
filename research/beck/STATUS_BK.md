@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 14:17 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 14:21 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -29,10 +29,14 @@ The #96 -> #192 link itself rests on the Gajdobra OFB only (hint/likely); the 17
 
 ## Candidate parents for #192 (none proved)
 
+Home-village candidates for a Hodschag Beck line (Hacker, BK1): **Niederschopfheim** (Ortenau, near Offenburg) and **Thennenbach** (Breisgau, near Emmendingen).
+
+
 | Candidate | Evidence | Against | Grade |
 |---|---|---|---|
 | **Josef Beck of Hodschag, widower, b. c.1721, d. 1797** (Hodschag OFB, Falzboden 13 Dec) | Right age (about 39 in 1760); Hodschag is #193's village; a Josef Beck witnessed Andreas Beck's 1766 Hodschag wedding | No child list seen for him; "widower" implies a first wife not yet named | lead |
 | **Joseph Beck, Gajdobra OFB I20499, b. 1727, d. 17 Jan 1785 Gajdobra** | Right age; same first name; alive at #192's 1781 marriage | Only known marriage 1772 (Veronika Kling), no children found | weak hint |
+| **Anton Beck, Hodschag** (BK1, 13 Dec): Hacker's Baden index no. 496 'Beck Anton, Niederschopfheim, nach U.' 1749/52; Falzboden mentions an Anton Beck family in Hodschag | Right time; Niederschopfheim (Ortenau) also has a Beck family 'in Hodschag' before 1762 (no. 500) | Same-name match only; his Hodschag children not seen | lead (about 15-20%) |
 | **Johann Beck (c.1712-1774) x Katharina (c.1715-1785), Hodschag** | Hodschag Beck family of the right generation; children Michael 1745, Andreas 1746, Magdalena 1757, twins 11 Jun 1762 | **No Joseph** in their status-animarum child list | low (about 20%) |
 | Simon Beck (Gajdobra, father of Johann b. 1774) | #193 remarried Simon's son Johann 54 days after #192's death | Simon b. about 1750: too young to be the father | same-generation relative at most |
 
@@ -81,6 +85,7 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 
 ## Log
 
+- **BK1**, 13 Dec 14:21 (`ef03e33`, on main): Hacker's Baden volume borrowed free on archive.org and the Beck page (p. 243, nos. 491-516) read from the image: nos. 499/500 Beck families from Thennenbach (Breisgau) and Niederschopfheim (Ortenau) 'in Hodschag' before 1762; no. 496 Anton Beck, Niederschopfheim, to Hungary 1749/52 (candidate father, lead). Site: lead find on #192. BKM review: accurate, graded as lead, earlier #192 finds kept; JSON valid.
 - **BKM**, 13 Dec ~14:25: site: #192's 'parents unproven' find now lists all three candidate fathers as leads (none added as #384) and the Magdalena Beck lead; new collateral 'Siblings of #193' with Dominik Thoma (b. 1760 Hodschag, m. Magdalena Beck, Gajdobra 24 Apr 1780; likely, OFB). **BK2: Dominik is already on the site; add to that branch rather than making a new one.** Page renders, no errors.
 - **BK1**, 13 Dec 14:16 (`af0c8f0`, on main): `BK1_hodschag_parents.md`. Free routes for Hodschag baptisms 1750-65: OFB sites (Anubis), donauschwaben-ahnen.de (unreachable), DVHH (nothing), FamilySearch index (no early Bácska), FamilySearch catalog (Hódság only 1826-95 + the 1976 Harjung/Reimann OSB, **physical copy only** at the FamilySearch Library, 943 B4do ser. B v. 9), IA Odžaci scans (1820s+). Johann x Katharina stays a lead (~20%). `NEEDS DANTE`: Hodschag OSB (~EUR 30). BKM review: accurate, honest grades, no site edit. One overreach: it says Magdalena Beck (m. 1780) came from a Hodschag family; her origin is not shown.
 - **BKM**, 13 Dec 14:17: own routes tried (table above); all negative or blocked. FamilySearch views used by BKM: 0.
