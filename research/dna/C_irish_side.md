@@ -93,6 +93,29 @@ Searched the full OCR text of **The Canal Record, vols 1 to 9 (Sep 1907 to Aug 1
 
 **Result: dated negative (12 Dec 2026) for the printed Canal Record**, with Joseph Moore as the only name worth a look if a personnel file route (NARA RG 185) ever opens. The Canal Record does not list every employee, so this is not a full negative for Panama.
 
+## 4. Round 4 (13 Dec, from 06:10 UTC): new free sources
+
+### 4a. Emigrant Savings Bank depositor database (Anbinder, Ó Gráda and Wegge, v5.1, Harvard Dataverse)
+
+The full database (15,730 depositors, accounts opened 1850 to 1858, with native townland, parish, parents and siblings) was downloaded and searched locally.
+
+| Search | Result |
+|---|---|
+| Depositor or alternate surname Danaher, Dannaher, Danagher, Dahner, Danaker, Danahin, Dinahor/Dinehor, Dunlea, Dunlay, Denlay | **None** |
+| Danaher/Dunlea anywhere in a depositor's family fields | Only unrelated people (a Hugh Danaher as a spouse, b. Westmeath side; a mother née Dunlea of Cork city) |
+| Born in Templetenny, Kilbeheny, Shanrahan/Clogheen, Ballybacon or Mitchelstown (Brigown) | About 40 depositors (e.g. Denis Quinn b. 1821 Templetenny; Barry, Kiely and McGrath of Kilbeheny). **None names a Danaher, Dunlea or Donnelly parent, sibling or spouse** |
+| Mansfield | Only the known Michael Mansfield of Mount Uniacke (brother Patrick "in US"), already on #60 as a lead |
+| Moore with a Burke wife or mother; Thomas Moore | One Thomas Moore, of Tedavnet (Monaghan), arrived single in 1848: too early for #62 (b. about 1839). Not ours |
+| Burke/Redmond; Daniel Doherty | Nothing that fits #63 or Alice's second husband |
+
+**Dated negative (13 Dec 2026).** The family was not among the bank's 1850s depositors, which fits a later arrival.
+
+### 4b. Alice before her marriage (FamilySearch, 1 search)
+
+Alice Danaher, born 1840 to 1848, resident in New York 1850 to 1865 (1850 and 1860 US census, 1855 NY State census): **no fitting entry.** The near hits are Donahue/Donoho girls with other parents. Together with 4a this points to Alice (and probably Johanna) arriving **after 1860**, shortly before her marriage to Patrick Mansfield (Charles b. about 1866). So no list of Alice's siblings can come from 1850s New York records. Next best route for her siblings: passenger lists 1860 to 1866, which can't be reached free from here (Ancestry blocked), and the Templetenny baptisms (NLI, R2).
+
+FamilySearch views today (13 Dec): 3.
+
 ## DONE: DNA-C (13 Dec 2026, about 00:45 UTC)
 
 Every free route in scope that works from cloud servers has been tried. What stays open, and why:
