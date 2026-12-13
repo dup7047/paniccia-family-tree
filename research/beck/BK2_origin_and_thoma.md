@@ -141,3 +141,36 @@ Dietingen, Dekanat Rottweil (Diözese Rottenburg-Stuttgart) is on Matricula: htt
   - **Hehn:** only "Hehn Andreas, Ruppertsberg, U, 1746". It fits a daughter born about 1736, but there is no Apatin link. Lead on #387, about 5-10%; not added as a person.
   - **Thoma:** only "Thoma Christof, Rot, U, 1772", too late. Negative for #386 in this list.
   - **Abel (for #97):** "Abel Nikolaus, Reich/? L, Gajdobra 1765, WK 22/45" and "Abel (Abl) Heinr., L, Gajdobra 1766, WK 22/43". Possible lead for Elisabetha Abel's grandfather; recorded on #97.
+
+## 6. BK2 closing summary (13 Dec 2026, evening)
+
+**What changed in the tree:**
+- #192: the Ulm marriage lead is now resolved, and it does not give #192's father.
+  - The Ulm couple are Josephus Beck (bapt. Dietingen 4 Apr 1743, son of Joannes Beck x Rosa Banholzer) and Maria Bammert of Simonswald, married at Ulm (Wengen) on 27 May 1769, on their way to Hungary.
+  - He was born too late, and married too late, to be the father of #192 (born about 1760, married 1781).
+  - He is too young to be the Hodschag widower born about 1721.
+  - About 3% as a parental line; possible kin only.
+- #387 Hehn: lead Andreas Hehn of Ruppertsberg, to Hungary 1746 (Stader). Possible, 5-10%; no person added.
+- #386 Thoma: negative in Stader; the earlier Hacker context stands.
+- #97 Abel: lead on Lorraine Abels settling at Gajdobra 1765-66 (Stader).
+
+**Free routes done:**
+- Hacker, Baden volume and Pfalz volume (archive.org loans).
+- Finkbeiner 2004; Bayer 1999.
+- Matricula: Dietingen baptisms 1728-39 and 1742-66; Ulm Wengen marriages 1768-70 and 1778-80.
+- Stader SWP 36.
+- DVHH, new site: no village lists.
+
+**Blocked (not negative; not bypassed):**
+- Landesarchiv BW (connection reset): Niederschopfheim Kirchenbuchduplikate 1810+, Abzug/Manumission files, Tennenbach records.
+- blackseagr.org tree 148 (Cloudflare bot check).
+- ofb.genealogy.net and online-ofb.de, i.e. the Hodschag, Gajdobra and Filipovo OFBs (Anubis bot check).
+- BLB Karlsruhe digital (Anubis bot check).
+- FamilySearch (no views, per Dante).
+
+**NEEDS DANTE (cost or access):**
+- (1) Hodschag OFB / Gajdobra OFB entries for any Beck family before 1781. A human browser can pass the Anubis check; free.
+- (2) Landesarchiv BW online finding aid, from a normal browser: search "Ungarn Beck", "Niederschopfheim", "Tennenbach Abzug". Free.
+- (3) Hacker 1969, "Durchwanderer in Ulm und Günzburg" (Südostdeutsches Archiv 12): a library or interlibrary loan. It is no longer needed for the Beck x Bammert entry, which has now been read in the register itself.
+- (4) Schuy, Familienbuch Apatin (AKdFF Bd 357), for the Hehn and Thoma families: purchase or library.
+- (5) blackseagr tree 148, family F32500 (Johann Beck x Katharina, children 1746-1762), viewed in a normal browser. Check whether a Joseph about 1760 appears, and whether Johann's origin is given. Free.
