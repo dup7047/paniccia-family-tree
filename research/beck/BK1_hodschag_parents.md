@@ -336,3 +336,9 @@ Replacement method, now running:
 - **NEEDS DANTE (free):** the same a860 viewer for Bronx 1932 death cert. 3246 (Anna Beck). Check for husband Jakob, maiden name Würtz/Wurtz, and birthplace Futog.
 - **Find a Grave** (BKM item: a Jacob Beck died Dec 1931, NYC-area Catholic cemetery): one search request returned **HTTP 403 with a Cloudflare challenge/captcha**. Stopped per the rules; no browser retry, not bypassed. Find a Grave is blocked from this environment.
 - Ellis Island index via the JewishGen gold engine (plain HTML, no bot check): coverage seen runs to about 1924; queries for 1925–31 return nothing.
+- **Other Futog books on digital.seavc.rs**, checked for any Beck list:
+  - No death book after z-1910-1923 exists on the portal.
+  - *protokol-1768* (169 images): a deanery book of royal and archiepiscopal circulars, 1760s–80s. Sampled images 010, 060, 110 and 150. Image 010 is a 1768 levy by parish (Hodsakiensis, Paydobriensis, Palankiensis …). **No lists of parishioners.**
+  - *pokladna-1776-1795* (72 images): church treasury sums by month. **No names.**
+  - *protokol-1852* (136 images) is the same kind of book; one page sampled.
+  - Not useful for Beck households.
