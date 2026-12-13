@@ -146,6 +146,16 @@ The only "hits" were Powell and Cardinale grooms with **Ryan** brides (Bronx 198
 
 **What this says:** no Powell or Cardinale married into the Tressler, Mansfield or Schieren lines in New York City in 1866 to 1939 or 1950 to 1995, or on Long Island in 1908 to 1935. The gaps that remain are exactly where the generation in question married: **NYC 1940 to 1949**, **Long Island after 1935** (Ellen's own family lived in Suffolk), and anywhere outside New York. A daughter's line (for example a Schieren, Ryan or Mieth daughter marrying a Powell in the 1940s) would fall in those gaps. Grade: **dated negative for the searched years; no line chosen.**
 
+**The Schieren line, the best documented of Ellen's first-cousin families (FamilySearch, 2 views):**
+- 1922 Kings marriage index (FamilySearch): Ferdinand Joseph Schieren (b. about 1896; parents Arnold Schieren x Sophie Baues) and Grace Tressler (parents Louis and Elizabeth Sutcliffe). This independently names #28 and #29 as Grace's parents.
+- 1930 census, Queens: Ferdinand (b. about 1895, Missouri), Grace and son Arnold L. in the household of #28 Louis J. Tressler, with #29 Elizabeth A., #14 William J., Louis Jr. and Joseph I.
+- Children (deceased only): **Arnold Louis Schieren** (Social Security record naming Ferdinand and Grace Tressler) and **Ferdinand Joseph Schieren Jr.**, b. 6 Mar 1931 Brooklyn, d. 22 Aug 2023 Leeds, Greene Co., NY (obituary index, 2024, Cairo, Greene Co.). Both are first cousins of #7 Ellen, D-05's generation. Greene County fits the family's earlier ties to Cairo/South Cairo (1955 church booklet on #29).
+- No spouse is named in the obituary index, so this does not show a Powell or Cardinale link. The next generation is living and is not traced here.
+
+**For whoever reads D-05's tree (option 0):** check whether Powell or Cardinale sits as a spouse on the Schieren, Tressler (Louis Jr. x Mieth/Herzog; Joseph) or Mansfield (Mary, Grace V., Ellen, Loretta, Raymond) branches, and whether Greene County or Schieren appears. That settles the line without anyone tracing a living person.
+
+FamilySearch views today (13 Dec): 6.
+
 ## DONE: DNA-C (13 Dec 2026, about 00:45 UTC)
 
 Every free route in scope that works from cloud servers has been tried. What stays open, and why:
