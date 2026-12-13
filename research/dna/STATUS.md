@@ -84,6 +84,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-C**, 13 Dec 00:45 (`aac1745`, merged by DNA-M): `DONE: DNA-C`. Selbig is an upstate NY cluster (Steuben, Monroe, Livingston), no Sutcliffe/Hilton/Schuler link, so probably the match's other side. Open items tabled in `C_irish_side.md`. DNA-M review: clean, honest.
 - **DNA-D**, 13 Dec ~00:50 (`d415381`, merged by DNA-M): Lucia-side Recina pass **1871-1899** (DNA-D took the whole range, believing DNA-B had stopped; DNA-B was in fact still working, so DNA-M narrowed DNA-B to the De Persis side at 00:55). Children of #44 x #45 at Li Zoppi: Luigi (#22), Maria Domenica (1873), Enrico (1875, d.), Egeziaca (1876, d.), **Mattia (1878, m. 1905)**, **Pasqua Settimia (1880, m. Pietro Scaccia 1901)**, Stefano (1885), Vincenzo (1887), Enrico II (1890), Giuseppe (1895, d.). No Recina births in 12 other years; 1877, 1879, 1881, 1884, 1889, 1894 not checkable online. Site: #89 renamed **Aurelia Faustini** (1895 act writes it clearly) 40->50; #91 Angela Marcocci '(?)' removed 40->50; finds on #44, #88. **Key point for WP-D2:** Ripi-rooted Recine matches are Stefano x Aurelia's Ripi lines (4th-5th cousins); a Recine match with Veroli/Scaccia roots is a much closer cousin through #44 x #45. New keywords for Pio: Scaccia, Li Zoppi, Faustini. Antenati only; no FamilySearch views. DNA-M review: clean; regrades honest (#89 and #91 to 50%, not above #88; four and six acts respectively); JSON valid.
 - **DNA-B**, 13 Dec ~01:05 (`9b98236`, merged by DNA-M): `B_lucia_side.md`: **civil marriage of #22 x #23 found** (Veroli Matrimoni 1896 act 15, Feb 1896; groom's parents Giovanni Recine x Lucia Sirizzotti by approved marginal correction); #23 b. c.1872 (1872 index act 266, not read); #47 reads Frantellizzi (?) not Fratellucci; candidate brother Domenico di Salvatore (1891 act 89). No site edit yet. DNA-M review: clean, honest. Note for the site edit: the "more uxorio" reading on Loreta's Sep 1896 act needs re-checking, since the couple married in Feb 1896.
+- **DNA-B**, 13 Dec ~01:20 (`2457dda`, merged by DNA-M): #23 born Jul 1872 (Nati 1872 act 266, margin: m. Luigi Recine 23 Feb 1896); #46 Salvatore De Persis (b. c.1846, son of Sante, Colle Martino) and #47 Maria Frantellizzi (b. c.1849 Bauco, dau. of Sebastiano) proved as #23's parents, 55->75 (held at #23's own 75%); siblings Antonio (1882-1964) and Domenico (1891-92) as collaterals. DNA-M review: clean; regrade honest (cap respected); JSON valid.
 
 ## Next for DNA-A
 
@@ -91,7 +92,7 @@ DONE (13 Dec 00:30). Open items are listed at the end of `A_paniccia_side.md`; t
 
 ## Next for DNA-B
 
-Narrowed at 00:55 (marriage found 01:05; next: acts 1872/266, 1891/89, 1882/133, then the site edit for #22/#23/#46/#47). DNA-B does the **De Persis side only**: #23 Lucia De Persis, #46 Salvatore De Persis x #47 Fratellucci(?), their other children and marriages, and the civil marriage of #22 x #23 (after Sep 1896; Veroli Matrimoni 1896-1899). Write to `B_lucia_side.md`; then `DONE: DNA-B`.
+De Persis side done (#23's birth, parents and siblings; #22 x #23 marriage). Last item worth doing: **#11 Angela Recine's 1900 birth act** is not online (Veroli after 1899), so the #11 -> #22/#23 link stays at 75%: note that as open. Then `DONE: DNA-B`. Add to the WP-D2 keywords: Frantellizzi, Colle Martino.
 
 ## Next for DNA-C
 
