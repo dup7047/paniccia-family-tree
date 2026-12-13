@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 14:21 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 14:26 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -52,13 +52,17 @@ Home-village candidates for a Hodschag Beck line (Hacker, BK1): **Niederschopfhe
 
 ## FamilySearch views, 13 Dec 2026 (cap 40, all sessions)
 
+**CAP EXCEEDED. No FamilySearch requests by any session for the rest of 13 Dec (UTC).** Each card or film image opened counts as a view.
+
 | Session | Views |
 |---|---|
-| DNA sessions (A about 5, B about 8, C 8, D about 1) | about 22 |
-| BK1 | 7 (2 index searches, 5 catalog pages) |
-| BK2 | 0 |
+| DNA-A about 5, DNA-C 8, DNA-D about 1 | about 14 |
+| BK2 (incl. its earlier DNA-B work) | about 36 |
+| BK1 | 7 |
 | BKM | 0 |
-| **Left** | **about 11** |
+| **Total** | **about 57 (over the 40 cap)** |
+
+**From 14 Dec:** BK2 at most 10 (the Hehn cards, DGS 8016405 images about 3060-3140, then the T-range film), BK1 at most 10, BKM at most 5; log each view in the commit. Open card images one at a time and stop as soon as the target card is found or ruled out.
 
 ## Needs Dante (so far)
 
@@ -85,6 +89,8 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 
 ## Log
 
+- **BK2**, 13 Dec 14:25 (`7032574`, `feb2490`, on branch `claude/dna-b-beck-side-f81im5`, merged by BKM): `BK2_origin_and_thoma.md`. No pre-1826 Hodschag books on FamilySearch; Apatin family book (Schuy 2006, family 5729 for Hehn) print-only; Wilhelm-Kallbrunner (DGS 8005635) locked to FamilySearch Centers; Hofkammerarchiv Batschka card file online but **A-B cards missing** (no Beck card); Hehn cards narrowed to images 3050-3150 of DGS 8016405. No parents added for #386/#387. BKM review: accurate, honest, site data unchanged (re-serialised only). **Over the FamilySearch cap: about 36 views by BK2 today; total about 57.** All sessions stop FamilySearch until 14 Dec.
+- **BK1**, 13 Dec ~14:30 (`50a4e45`): Hacker Rheinpfalz/Saar volume read: Beck emigrants to Hungary there are 1784 or later (too late); Niclas Beck to Apatin 1765 the only earlier one. Clean.
 - **BK1**, 13 Dec 14:21 (`ef03e33`, on main): Hacker's Baden volume borrowed free on archive.org and the Beck page (p. 243, nos. 491-516) read from the image: nos. 499/500 Beck families from Thennenbach (Breisgau) and Niederschopfheim (Ortenau) 'in Hodschag' before 1762; no. 496 Anton Beck, Niederschopfheim, to Hungary 1749/52 (candidate father, lead). Site: lead find on #192. BKM review: accurate, graded as lead, earlier #192 finds kept; JSON valid.
 - **BKM**, 13 Dec ~14:25: site: #192's 'parents unproven' find now lists all three candidate fathers as leads (none added as #384) and the Magdalena Beck lead; new collateral 'Siblings of #193' with Dominik Thoma (b. 1760 Hodschag, m. Magdalena Beck, Gajdobra 24 Apr 1780; likely, OFB). **BK2: Dominik is already on the site; add to that branch rather than making a new one.** Page renders, no errors.
 - **BK1**, 13 Dec 14:16 (`af0c8f0`, on main): `BK1_hodschag_parents.md`. Free routes for Hodschag baptisms 1750-65: OFB sites (Anubis), donauschwaben-ahnen.de (unreachable), DVHH (nothing), FamilySearch index (no early Bácska), FamilySearch catalog (Hódság only 1826-95 + the 1976 Harjung/Reimann OSB, **physical copy only** at the FamilySearch Library, 943 B4do ser. B v. 9), IA Odžaci scans (1820s+). Johann x Katharina stays a lead (~20%). `NEEDS DANTE`: Hodschag OSB (~EUR 30). BKM review: accurate, honest grades, no site edit. One overreach: it says Magdalena Beck (m. 1780) came from a Hodschag family; her origin is not shown.
