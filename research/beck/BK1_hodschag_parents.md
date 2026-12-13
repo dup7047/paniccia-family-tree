@@ -267,3 +267,7 @@ Replacement method, now running:
   - "Hehn": **0 entries**.
   - "Thoma": 8 lines. The Thoma emigrants (p. 643) are: Josef Thoma, nail smith, Breisgau, 2 persons via Vienna to the Banat; Simon Thoma of Ebringen (Apatin, 1770; already noted by BK2); and Josef Thoma, turner, of Kirchzarten (exit permit).
   - **No Jakob Thoma, and no Thoma or Hehn to Hodschag.**
+- **Hacker, both volumes: Beck spelling variants** (Böck, Peck, Bek, Pöck; search-inside):
+  - Baden: only "Beck (Peck) Georg Friedrich, Pforzheim" (soldier, died at Madras), not relevant.
+  - Pfalz: Böck appears only as an official's name (p. 64); "Bock" entries, including Theobald Bock of Bosenbach to Torschau; Bek Friedrich to Galicia.
+  - **No Beck variant to Hodschag, Gajdobra or Palanka** beyond the Baden entries 496–500 already logged.
