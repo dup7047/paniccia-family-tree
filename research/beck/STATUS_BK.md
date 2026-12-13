@@ -22,7 +22,7 @@ Last updated: 13 Dec 2026, 23:37 UTC. **Current plan: `FABLE_beck_origin_plan_v2
 
 ## Reassignment log
 
-- 13 Dec 23:58 UTC: FSBK finished S5c and gets **S5d** (Sombor archive public pages).
+- 13 Dec 23:56 UTC: FSBK finished S5c and gets **S5d** (Sombor archive public pages).
 
 - 13 Dec 23:54 UTC: FSBK finished S3c (blocked) and gets **S5c** (Kalocsa free pages: what is digitised).
 
