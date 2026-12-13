@@ -298,3 +298,4 @@ Replacement method, now running:
     - Kehlbach Flórián, husband of Langenecker Teréz, died 30 Nov 1918 (image 147).
     - Móricz Bálint, husband of Langenecker Mária, died 24 Oct 1919 (image 160).
   - Site finds added to #24 and #25.
+- **Futog deaths z-1906-1910 (D VI)**: images 004–060 (May 1906 to mid-1908) read. **No Apollónia Langenecker / Beck Jakabné.** The rest of the book is downloading.
