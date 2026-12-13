@@ -123,6 +123,18 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 | Simonswald (Maria Bammert's baptism; side line) | Pre-1810 registers not online free (Freiburg archdiocese not on Matricula) | BK2 |
 | Dietingen (Matricula, free) | Baptisms 1742-61 fully read: no Joseph Beck fits #192; Ulm groom = Josephus Beck b. 1743 | BK2 |
 | FamilySearch films Niederschopfheim, Tennenbach | Center-only (FSBK, 2/25 views) | FSBK |
+| Lotz, *Aus der Vergangenheit der Gemeinde Odzaci (Hodschag)* (Batschkaer Heimatbücher 1, 1929; repr. Freilassing 1964 as *Hodschag*) | **Print only**: not on archive.org (catalogue and full text, 13 Dec); cited in *Festschrift Franz Loidl* 1970 | BK2 |
+| Harjung and Reimann, *Ortssippenbuch Hodschag in der Batschka 1756-1945*, 2 vols (Deutsche Ortssippenbücher Reihe B 9) | **Print only**: not on archive.org; reviewed in *Ostdeutsche Familienkunde* 39 (1991, free full text, review only, no Beck); Hacker cites it as "OSB Hodschag Nr" | BK2 |
+| "HB Hodschag" (Heimatbuch family numbers, cited by Hacker's Pfalz volume) | Print only; no copy online | BK2 |
+| Apatin Heimatbuch | **None found** under that name. The Apatin family books (Schwend 1986-93; Schuy, *Familienbuch Apatin*, AKdFF 357) are print only | BK2 |
+| Schünemann, *Österreichs Bevölkerungspolitik unter Maria Theresia* I (Berlin, c.1935) | Not on archive.org (catalogue and full text); print only | BK2 |
+| Wilhelm and Kallbrunner, *Quellen zur deutschen Siedlungsgeschichte in Südosteuropa* (Schriften der Deutschen Akademie 11); Kallbrunner, *Deutsche Erschließung des Südostens* (1938) | Not on archive.org; print only (the FS film of the Wilhelm-Kallbrunner card file is Center-only, see BK2 sec. 1) | BK2 |
+| Lotz, "Die Herkunftsforschung im donaudeutschen Raum", *Deutsches Archiv für Landes- und Volksforschung* 8 (1944) Heft 1 | **Online free** (archive.org `dalv-81`, full text read): a methods essay only, with no Hodschag settler list and no Beck. Bibliography: Schäfer's *Mein Heimatland* article has **three** parts (pp. 141-151, 198-203, 248-254) | BK2 |
+| archive.org `Serbian_genealogical_records_Odzaci` (Archives of Vojvodina scan, 1873 pp.) | **Online free**, but it is the duplicate register series from 1833 (page 1 = baptisms 1833); nothing before 1826, so no Beck origin | BK2 |
+| archive.org `Serbian_genealogical_records_Apatin` (2.2 GB scan) | Online free; not opened (size). Very likely the same post-1826 duplicate series | BK2 |
+| archive.org full text: "Hodschag Beck", "Niederschopfheim Hodschag", "Thennenbach Hodschag", "Gajdobra Beck", "Hodschag Ansiedler Herkunft" | **No source naming a Beck with a home village beyond Hacker** (Baden vol. 499/500 from Schäfer); other hits are 20th-century expulsion books | BK2 |
+| Rick Heli's Bačka genealogy pages (village book lists) | Cloudflare check on rick-heli.site; mod_security 406 on the mirror. Not bypassed | BK2 |
+| UB Freiburg digital (search) | 503 on 13 Dec, 15:50 UTC; search form not reached | BK2 |
 
 **Still to check (assigned):**
 
