@@ -86,6 +86,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-B**, 13 Dec ~01:05 (`9b98236`, merged by DNA-M): `B_lucia_side.md`: **civil marriage of #22 x #23 found** (Veroli Matrimoni 1896 act 15, Feb 1896; groom's parents Giovanni Recine x Lucia Sirizzotti by approved marginal correction); #23 b. c.1872 (1872 index act 266, not read); #47 reads Frantellizzi (?) not Fratellucci; candidate brother Domenico di Salvatore (1891 act 89). No site edit yet. DNA-M review: clean, honest. Note for the site edit: the "more uxorio" reading on Loreta's Sep 1896 act needs re-checking, since the couple married in Feb 1896.
 - **DNA-B**, 13 Dec ~01:20 (`2457dda`, merged by DNA-M): #23 born Jul 1872 (Nati 1872 act 266, margin: m. Luigi Recine 23 Feb 1896); #46 Salvatore De Persis (b. c.1846, son of Sante, Colle Martino) and #47 Maria Frantellizzi (b. c.1849 Bauco, dau. of Sebastiano) proved as #23's parents, 55->75 (held at #23's own 75%); siblings Antonio (1882-1964) and Domenico (1891-92) as collaterals. DNA-M review: clean; regrade honest (cap respected); JSON valid.
 - **DNA-B**, 13 Dec ~01:40 (`518a2e9`, `fcdec55`, merged by DNA-M): #23's grandparents added: #92 Sante De Persis 65%, #93 Domenica Fratarcangeli 50% (1885 act says Perciballi: conflict, lowered from 55), #94 Sebastiano Frantellizzi 70%, #95 Linda Perciballi 70% (Bauco); siblings of #23: Achille (1873-1894, d. military hospital Palermo), Anna (1876, d.), Luigi (1885). DNA-M review: clean, grades below the 75% cap; minor: #92 has three acts but 65% vs #95 three acts 70% (DNA-B may align). JSON valid.
+- **DNA-B**, 13 Dec ~01:15 (`30ffd52`, merged by DNA-M): `DONE: DNA-B` (Lucia side). 1887 act: Santa De Persis (1887-1968, m. 1911 Angelo C...ta); #92 dead by 1887; #93 now leads with Perciballi (2 of 3 acts), still 50%; #95 'Linda' probably Florinda. Married siblings of #23: Antonio (m. 1920s) and Santa (m. 1911); their marriages and children need post-1899 Veroli records (Comune). DNA-M review: clean; **one fix**: notes called these siblings' descendants Pio's 'second cousins, about 3%'; #23 is Pio's great-grandmother, so 2C1R (~1.5%) or 3C (~0.8%) at closest; corrected in `B_lucia_side.md` (site text was not affected). Also noted: DNA-B duplicated part of DNA-D's Recina reading before the 00:55 narrowing; nothing duplicated reached the repo.
 
 ## Next for DNA-A
 
@@ -93,7 +94,7 @@ DONE (13 Dec 00:30). Open items are listed at the end of `A_paniccia_side.md`; t
 
 ## Next for DNA-B
 
-De Persis side done (#23's birth, parents and siblings; #22 x #23 marriage). Last item worth doing: **#11 Angela Recine's 1900 birth act** is not online (Veroli after 1899), so the #11 -> #22/#23 link stays at 75%: note that as open. Then `DONE: DNA-B`. Add to the WP-D2 keywords: Frantellizzi, Colle Martino.
+DONE (13 Dec 01:15). Idle until Dante answers option 0. Open: Veroli birth indexes 1879/1881/1884/1890 not located; post-1899 Veroli records (Antonio's and Santa's marriages and children) need the Comune.
 
 ## Next for DNA-C
 
