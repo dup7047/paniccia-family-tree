@@ -83,6 +83,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-D**, 13 Dec ~00:55 (`ac1110e`, merged by DNA-M): Pasqua Settimia Recina (1880, m. Pietro Scaccia 1901: a second married sibling of #22); Stefano 1885 and Vincenzo 1887 from indexes; #44's mother Aurelia Corsini/Forsini named in two acts. DNA-M review: clean. (1887 is DNA-B's range; index-only overlap, harmless: DNA-B should still read act 414.)
 - **DNA-C**, 13 Dec 00:45 (`aac1745`, merged by DNA-M): `DONE: DNA-C`. Selbig is an upstate NY cluster (Steuben, Monroe, Livingston), no Sutcliffe/Hilton/Schuler link, so probably the match's other side. Open items tabled in `C_irish_side.md`. DNA-M review: clean, honest.
 - **DNA-D**, 13 Dec ~00:50 (`d415381`, merged by DNA-M): Lucia-side Recina pass **1871-1899** (DNA-D took the whole range, believing DNA-B had stopped; DNA-B was in fact still working, so DNA-M narrowed DNA-B to the De Persis side at 00:55). Children of #44 x #45 at Li Zoppi: Luigi (#22), Maria Domenica (1873), Enrico (1875, d.), Egeziaca (1876, d.), **Mattia (1878, m. 1905)**, **Pasqua Settimia (1880, m. Pietro Scaccia 1901)**, Stefano (1885), Vincenzo (1887), Enrico II (1890), Giuseppe (1895, d.). No Recina births in 12 other years; 1877, 1879, 1881, 1884, 1889, 1894 not checkable online. Site: #89 renamed **Aurelia Faustini** (1895 act writes it clearly) 40->50; #91 Angela Marcocci '(?)' removed 40->50; finds on #44, #88. **Key point for WP-D2:** Ripi-rooted Recine matches are Stefano x Aurelia's Ripi lines (4th-5th cousins); a Recine match with Veroli/Scaccia roots is a much closer cousin through #44 x #45. New keywords for Pio: Scaccia, Li Zoppi, Faustini. Antenati only; no FamilySearch views. DNA-M review: clean; regrades honest (#89 and #91 to 50%, not above #88; four and six acts respectively); JSON valid.
+- **DNA-B**, 13 Dec ~01:05 (`9b98236`, merged by DNA-M): `B_lucia_side.md`: **civil marriage of #22 x #23 found** (Veroli Matrimoni 1896 act 15, Feb 1896; groom's parents Giovanni Recine x Lucia Sirizzotti by approved marginal correction); #23 b. c.1872 (1872 index act 266, not read); #47 reads Frantellizzi (?) not Fratellucci; candidate brother Domenico di Salvatore (1891 act 89). No site edit yet. DNA-M review: clean, honest. Note for the site edit: the "more uxorio" reading on Loreta's Sep 1896 act needs re-checking, since the couple married in Feb 1896.
 
 ## Next for DNA-A
 
@@ -90,7 +91,7 @@ DONE (13 Dec 00:30). Open items are listed at the end of `A_paniccia_side.md`; t
 
 ## Next for DNA-B
 
-Narrowed at 00:55: DNA-D has finished the Recina births 1871-1899. DNA-B does the **De Persis side only**: #23 Lucia De Persis, #46 Salvatore De Persis x #47 Fratellucci(?), their other children and marriages, and the civil marriage of #22 x #23 (after Sep 1896; Veroli Matrimoni 1896-1899). Write to `B_lucia_side.md`; then `DONE: DNA-B`.
+Narrowed at 00:55 (marriage found 01:05; next: acts 1872/266, 1891/89, 1882/133, then the site edit for #22/#23/#46/#47). DNA-B does the **De Persis side only**: #23 Lucia De Persis, #46 Salvatore De Persis x #47 Fratellucci(?), their other children and marriages, and the civil marriage of #22 x #23 (after Sep 1896; Veroli Matrimoni 1896-1899). Write to `B_lucia_side.md`; then `DONE: DNA-B`.
 
 ## Next for DNA-C
 
