@@ -87,3 +87,20 @@ Dietingen, Dekanat Rottweil (Diözese Rottenburg-Stuttgart) is on Matricula: htt
 - **Dietingen people did go to Hungary:** later marginal notes on baptisms of 1728 ("... 1770 in Hungaria"), 1735 ("nunc in Hungaria") and 1765 ("in Hungaria").
 - **Reading:** the Ulm entry "Josef Beck, Dietingen b. Rottweil" (Hacker, HaUU 2b Nr 304) does not match any Beck baptised in Dietingen 1728-1739. Either he was born outside these years, or the name in the Ulm book (or in Hacker's transcription) stands for a Dietingen **Bertsch**, which would rule it out for our Beck line. Not resolved. **The lead stays possible at about 5-10%, and may be a different surname altogether.**
 - Not yet read: B 003 marriages 1740-1808 (Bl. 134-150) and burials; B 002 baptisms 1639-1725 (patchy, 7 leaves).
+
+### 5g. The Ulm marriage found: 27 May 1769 (Matricula, free; register image read)
+
+- Hacker's own numbers (HaUU 2b) are in date order. Nr 259 = 16 Mar 1768 and Nr 330 = 1 May 1770, so Nr 304 had to fall in 1768-70. His "Mtin Silber x MA Haarer" (Nr 29x) is register entry 192 of 22 Apr 1769.
+- Source: Ulm, St. Michael zu den Wengen (Catholic), M 0347, B 004 (1761-1790), "Liber Conjugatorum", Matricula image 79, entry 206.
+- Text: "Den 27 May 1769 seynd copuliert worden von P. Amando Can. Wengg. Josephus Beck von Ditingen nächst Rottweil, und Maria Bämertin von Simonswald: beyde hatten ihr Taufschein, wie auch ein Attestatum de contractis sponsalibus: sie nemlich Sponsa hatte ihr Manumission und Pass, in welchem auch die Erlaubnus zu heyrathen, als die Reis in exteras terras enthalten. Testes waren Josephus Schmidtberger, und Antonius Schwarz."
+- The surname is clearly Beck, so the Bertsch worry in 5f does not apply to this entry. It names no parents and gives no ages, and he is not called a widower; the same page marks widowers ("viduus", "Wittiber").
+- **What it means for #192:**
+  - A first marriage in 1769 puts the groom's birth at about 1740-48.
+  - So he is not the Hodschag widower born about 1721.
+  - He cannot be the father of #192 (born 1760 per the Gajdobra OFB) by this wife.
+  - He may be a relative who went to Hungary in the same wave, or the father only if the compiled 1760 birth is wrong.
+  - Lead as a parent of #192 lowered to about 3% (site updated, #192 finds).
+- **Follow-ups:**
+  - (a) Dietingen baptisms about 1740-48 (Matricula B 003; not yet read) for a Josef Beck. This would place a Beck family in Dietingen, which 1728-39 did not show.
+  - (b) The couple's destination in Hungary (Hacker gives only "U.").
+  - (c) Ulm Wengen B 020 Familienregister is not needed, since the transit couple did not settle in Ulm.
