@@ -154,7 +154,21 @@ The only "hits" were Powell and Cardinale grooms with **Ryan** brides (Bronx 198
 
 **For whoever reads D-05's tree (option 0):** check whether Powell or Cardinale sits as a spouse on the Schieren, Tressler (Louis Jr. x Mieth/Herzog; Joseph) or Mansfield (Mary, Grace V., Ellen, Loretta, Raymond) branches, and whether Greene County or Schieren appears. That settles the line without anyone tracing a living person.
 
-FamilySearch views today (13 Dec): 6.
+**Mansfield sisters of #15 Rose, Manhattan and Bronx added (13 Dec, 12:20 UTC).** The earlier bride list was read for Kings and Queens only. All boroughs, 1908 to 1940:
+- **Helen E. Mansfield x Martin L. Tressel, Manhattan, 19 Aug 1927, cert. 22443.** Checked on FamilySearch (marriage index): the bride is Helen Elizabeth Mansfield, parents **Frank** Mansfield x **Lee Remley**; the groom Martin Luther Tressel, b. 1900 Fremont, Ohio. **Not #15's sister Ellen** (wrong parents). A name coincidence, ruled out.
+- Grace G./T. Mansfield x Arthur H. Mershon, Manhattan, 1 Apr 1916, cert. 8425. Our Grace is "Grace V." in 1910, so the initial does not fit. Not followed.
+- No other Grace, Ellen/Helen or Loretta Mansfield bride of the right age in any borough to 1940. Their marriages are probably after 1940 or outside the city, like the Powell/Cardinale gap above.
+
+**1940 census, Tressler households in New York State (FamilySearch, 1 search, 13 Dec 12:32 UTC):**
+- Queens: #28 Louis (b. 1870) and #29 Elizabeth (b. 1875, England), with Louis Jr. and a lodger.
+- Queens: #14 William J. (b. 1896), #15 Rosina and **Ellen** only. **Ellen was an only child in 1940**, so D-05 is more likely a **first cousin of Ellen** than a grandchild of an Ellen sibling (unless a sibling was born after 1940).
+- Queens: Louis Jr.'s wife **Marie (Herzog) Tressler** and a daughter **Joan, b. 1932**, in the household of William Herzog (Marie's family). Joan may be living: first name and year only.
+- Joseph Tressler (b. 1906) not on the first page of results; not searched further.
+- Other Tressler households (Chautauqua, Chemung, Niagara, Geneva, Troy, Brooklyn) are Pennsylvania-origin or unrelated families on present evidence.
+
+**Candidate couples for D-05, ranked by what records show:** (1) Grace Tressler x Ferdinand J. Schieren (sons Arnold L. and Ferdinand Jr., both deceased); (2) Louis Tressler Jr. x Marie Herzog (daughter b. 1932); (3) Joseph Tressler (no family found yet); (4) the Mansfield sisters Mary, Grace V., Ellen, Loretta, brother Raymond (no marriages found to 1940). None is chosen: Powell and Cardinale do not appear on any of them in free records.
+
+FamilySearch views today (13 Dec): 8.
 
 ## DONE: DNA-C (13 Dec 2026, about 00:45 UTC)
 
