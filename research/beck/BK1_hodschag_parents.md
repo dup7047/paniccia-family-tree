@@ -366,3 +366,11 @@ Ellis Island index via the JewishGen gold engine (plain HTML). "Marinyak" gives 
   - Peck: first 200 of 1,942 rows, no hit.
   - So no Futog-residence arrival found for any Beck sister. They may have been indexed under a misread surname or a married name.
   - Peck completed by first name (Anna 27, Rosa 5, Maria 10, Mari 18, Jakob 1 rows; no Rosina/Rozina/Apol(l)onia/Aloys/Alajos/Jakab): **no Hungarian/Futog residence**. The Beck/Bek/Pek/Peck arrival search for the family is now complete for 1900–24.
+- **COMPLETE residence-filtered Ellis scan, 1898–1924** (JewishGen gold engine, pages of 500): **Beck 4,930 rows, Peck 1,956 rows, all parsed.** Filter: Futog/Futak/Újfutak/Újvidék/Neusatz/Novi Sad/Bács/Batschka/Yugoslavia/Palanka/Gajdobra/Hodschag/Apatin/Zombor and similar.
+  - **No arrival with a Futog, Újfutak or Újvidék residence.** That rules out, under Beck/Peck in this index, #25 Apollonia and #12's sisters Anna, Rozina and Apollonia (Maria too).
+  - With the Langenecker variants (also negative for her), #25's absence from the Futog deaths 1898–1923 is **not** explained by an Ellis Island arrival 1898–1924 under these names.
+  - Bács-area Becks seen (collateral pointers only, not linked):
+    - **Palanka** (#48's birthplace 1828): Helen Beck, "Nj. Palanka", 60, married, 27 May 1902; Janos, Palanka, 40, married, 30 May 1907; Peter, "Nj Palanka", 35, married, 12 Sep 1907; Adam (16), Franz (24) and Josef (24), Palanka, 1906.
+    - Apatin: Jozsef 1906; Ferencz, Janos and Maria 1908; Josef 1910; Martin 1909.
+    - Elsewhere: Bácsalmás 1907–13; Hajdušica, Zenta, Bulkes, Bajmok and Stanišić 1921–22; Alois, "Huthavo, Yugoslavia", 32, 1924.
+    - Peck: only Erzsebet, "Capalanka", 18, 1911.
