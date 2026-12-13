@@ -100,6 +100,8 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 
 ## Needs Dante (so far)
 
+- **FamilySearch Center visit (free, in person)**: Niederschopfheim index 1745-1767 'B' pages (DGS 8099761) and baptisms 1735-45 / marriages 1717-59 (DGS 8099760) for Anton Beck's family; Tennenbach baptisms c.1710-13 (DGS 8104133) for a Johann Beck b. c.1712. These films are padlocked for home logins (FSBK, 13 Dec). Tennenbach has no baptisms 1714-1809 or marriages 1712-58 at all.
+
 - Werner Hacker, 'Südwestdeutsche Auswanderer nach Ungarn als Durchwanderer in den Kirchenbüchern von Ulm und Günzburg', *Südostdeutsches Archiv* 12 (1969) 118-199, entry 2b no. 304 (Josef Beck x Maria Bammert): the year of the marriage and any further detail. Not on archive.org (BKM, 13 Dec); library copy.
 - **Friedrich Lotz, *Aus der Vergangenheit der Gemeinde Odzaci (Hodschag). Historisches Heimatbuch mit besonderer Berücksichtigung der Ansiedlungsgeschichte*** (Batschkaer Heimatbücher 1, Neuwerbaß/Novi Vrbas 1929; a 1964 reprint under another title is recorded). A 1934 review calls it a history of the Batschka settlement "auf Grund umfassender Aktenforschung" (from extensive archival research). **Most likely printed source for Hodschag's settler lists of 1756-1767 with names and origins.** **Pages 29-87 give the colonists' names, home places and a complete list of colonist families** (review in *Der Auslandsdeutsche* 13, 1930, found by BK1). Not on archive.org; library or interlibrary loan needed.
 - *Mein Heimatland* 16 (1929), Heft 5-6, Josef Schäfer, 'Bei den badischen Alemannen in Hodschag' parts I-II (pp. 145-152, 198-203). A 1934 review (*Volk und Rasse*) says it gives 'Namenlisten der Kolonisten aus der Ortenau, dem Breisgau'. **Lower value than Lotz 1929:** Hacker marks both Hodschag Beck entries 'o Vornamen!', so Schäfer's lists probably give the Beck families without first names. No free digital copy found (BKM, 13 Dec).
@@ -128,6 +130,8 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 **What this means:** no surviving free record reached from here names #192's parents. The two records that could (the 1781 marriage and 1799 burial) are lost with the pre-1826 books. The best remaining routes are in BK1's scope (Hodschag registers and the Hodschag OFB families, where Becks were living by 1745) and the Magdalena Beck x Dominik Thoma lead.
 
 ## Log
+
+- **FSBK**, 13 Dec (`DONE: FSBK`): catalog located Niederschopfheim (DGS 8099760 bapt. 1717-45; DGS 8099761 index 1745-67) and Tennenbach (DGS 8104133: no baptisms 1714-1809, no marriages 1712-58 filmed). **Both films are restricted to FamilySearch Centers** (padlocked images). No entry read; #192 unchanged. FS views: 2/25. Details `FSBK_images.md`.
 
 - **FSBK**, 13 Dec (start): FS 13 Dec FSBK: planned up to 25 (cap over 13-14 Dec, Dante's FSBK assignment; FSBK is the only FamilySearch user), used so far 0. Scope: Niederschopfheim baptisms 1735-52 (Anton Beck, no. 496/500), Thennenbach/Freiamt Becks 1730-60 (no. 499). Log: `FSBK_images.md`.
 
