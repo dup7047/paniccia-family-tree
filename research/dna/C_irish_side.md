@@ -74,6 +74,8 @@ Free NYC index checks today (GGG grooms and brides, all boroughs):
 
 **Philbrook lead closed (13 Dec, 00:15 UTC):** our Christina (b. 1873) married **George Schuler, Kings, 11 May 1895, cert. 1974** (GGG index; bride indexed "Christine Sutchiffe"), two months after she witnessed #29's wedding. This matches her 1925 Florida death as "Christina Schular", wife of George (already on the site). So the 1904 Philbrook bride is another Christina Sutcliffe. Added as a likely find on #58 (index only, no % change). New descendant surname for the Sutcliffe match sweep: **Schuler/Schular** (son Howard b. 1898, Far Rockaway).
 
+**Selbig (13 Dec, 00:42 UTC, FamilySearch, surname Selbig, New York):** all hits are an **upstate cluster**: Wayland (Steuben Co.), Rochester (Monroe Co.), and Dansville/Groveland/Sparta (Livingston Co.), censuses 1900 to 1950. None on Long Island or in New York City, and no Sutcliffe, Hilton or Schuler in those households. So the match's Selbig ancestry is probably on the match's **other** side, not a spouse of one of #58's children. Not a negative for the Sutcliffe link itself, which rests on the Sutcliffe surname in the match's tree.
+
 Placing the match needs the match's own family tree or shared-match list (23andMe), so WP-D8 stays open.
 
 ## 2b. Panama Canal Zone: Moore, Mansfield and Sutcliffe men (STATUS item 3)
@@ -90,6 +92,21 @@ Searched the full OCR text of **The Canal Record, vols 1 to 9 (Sep 1907 to Aug 1
 | Gerke, Danaher (any spelling) | | **No hit** |
 
 **Result: dated negative (12 Dec 2026) for the printed Canal Record**, with Joseph Moore as the only name worth a look if a personnel file route (NARA RG 185) ever opens. The Canal Record does not list every employee, so this is not a full negative for Panama.
+
+## DONE: DNA-C (13 Dec 2026, about 00:45 UTC)
+
+Every free route in scope that works from cloud servers has been tried. What stays open, and why:
+
+| Item | Blocked by | Route |
+|---|---|---|
+| WP-D5 steps 2 to 4 (sweep of Diane's list) | 23andMe sign-in behind Cloudflare Turnstile | `DECISIONS.md` option 0 (Dante in his own browser, or exported lists) |
+| WP-D5 step 1 (the 1840 marriage, 1842 Alicia baptism, townland, sponsors) | NLI registers behind Cloudflare; not indexed on FamilySearch (dated negative 13 Dec) | `DECISIONS.md` R2: re-read the Templetenny images on Dante's machine |
+| Kilbeheny (Co. Limerick) Catholic register for Dannaher | Not found in FamilySearch's index; NLI blocked | Same as R2 |
+| Tithe Applotment, 1901/1911 census site | National Archives of Ireland not answering | Retry from another network |
+| WP-D8 placement of the Sutcliffe match | Needs the match's tree (23andMe) | Option 0. Surnames to look for: Schuler/Schular, Smith (Minnie), Bruce and Ormerod (Christopher), Tressler |
+| Panama personnel files | NARA catalog down; RG 185 not indexed free | Retry later; Joseph Moore is the only name-level lead |
+
+FamilySearch views by DNA-C: 12 Dec 7 (two 429s); 13 Dec 2. 23andMe page loads by DNA-C: 2 (both the sign-in page, Turnstile, nothing entered).
 
 ## 3. Open items for the next session with 23andMe access
 
