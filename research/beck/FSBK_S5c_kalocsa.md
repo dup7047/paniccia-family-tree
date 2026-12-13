@@ -63,3 +63,13 @@ The **1781 Szépliget visitation** (24 images) is from #192's marriage year; vis
 **Not searched:** any other page of arhivsombor.org.rs (blocked); the Archives of Vojvodina's church-register list (a different archive); Internet Archive Vojvodina register uploads (BKM: Odžaci scans are 1833+ only).
 
 **For Dante (own browser may pass the filter):** arhivsombor.org.rs: look for 'Matične knjige' / 'Zbirka matičnih knjiga', the Odžaci Roman Catholic parish fonds and the fee list ('Cenovnik usluga'); or ask the archive by email (draft only; no contact from sessions).
+
+## S5f: Zorn Antal, *A katolikus népoktatás helyzete a kalocsai érsekség területén a Canonica Visitátiok tükrében 1711-1848* (dissertation, Szeged 1974)
+
+Source: https://doktori.bibl.u-szeged.hu/3454/1/1974_zorn_antal.pdf (123 pages, typescript with a text layer; downloaded and searched in full, 13-14 Dec 2026).
+
+- **Subject:** Catholic elementary schools (népoktatás) in the Kalocsa archdiocese 1711-1848, from the canonical visitations. Not a settlement or population study.
+- **Coverage statement (introduction, p. 2-3 of the typescript):** the visitation records of the villages and towns that once belonged to the archdiocese and are now in Yugoslavia were **missing from the archdiocesan archive** ("hiányzik az érseki levéltárból a valamikor az egyházmegyéhez /jelenleg Jugoszláviához/ tartozó falvak, városok egyházlátogatási jegyzőkönyvei is"), and the study is limited to the area within present-day Hungary. In 1974 the visitations were also still unsorted ("teljesen ömlesztett állapotából rendezésre váró").
+- **Full-text search, whole PDF:** no hit for Hódság / Hodschag / Odžaci, Szépliget / Gajdobra (accent-tolerant patterns), Beck, Thoma/Thomas, Mergler, Apatin, Palánka, Bukin, Kolut, Filipova or Karavukova. Two general mentions of the large organised German settlement in the Bačka (lines 289, 386 of the text), with no village names or family numbers.
+- **Result: negative.** Zorn gives no Hódság/Gajdobra names, origins, family counts or visitation references. (The KFL table of 2018 now lists Hódság and Szépliget visitations from 1760/1767 as digitised, so these volumes reached or were filmed for the KFL after 1974.)
+- Not read: Zorn's footnotes as a bibliography source for printed visitation editions (they cover the Hungarian part only).
