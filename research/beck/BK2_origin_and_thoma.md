@@ -210,3 +210,22 @@ All rows were added to the audit table in `STATUS_BK.md`. In short:
   - digital.seavc.rs portal: no Odžaci or Gajdobra books. Its Palanka books are Lutheran from 1895, and Futog was already used.
   - Search-engine snippets of the OFB pages: nothing.
 - **FamilySearch:** 0 views (Dante's pause still in force).
+- **Marriages 1744-1760 also read** (images 101-103, fol. 136-138).
+  - Beck marriages:
+    - 26 Apr 1746: Anton Beck of Dietingen, widower, x Kunigunda Flaig of Fischbach.
+    - 26 May 1749: Eustachius Beck x Gertrud Banholzer.
+    - 26 Nov 1750: Christianus Beck, widower, laborer, x Margaretha Hober, widow.
+    - 25 Nov 1753: Eva Beck x Ignatius Hirth.
+    - 25 Nov 1754: Anna Maria Beck x Josephus Mesner.
+    - 14 Nov 1755: Joannes Beck, widower, x Theresia B[iguss?], probably the Joannes x Theresia Grimm of the 1758/61 baptisms.
+  - 1756-60: no Beck marriage.
+  - None of these carries a Hungary note; the only "in Hungariam" marriage note in 1740-60 is the Bertsch couple of 1744.
+  - **So no Dietingen Beck couple married 1745-60 and left for Hungary.** Together with no Joseph Beck baptism there in 1750-61, **Dietingen is ruled out as #192's family's home** on the register evidence (a probable negative; register gaps are possible).
+
+## 9. #97 Abel: the Lorraine "Reich..." village (BKM item, 13 Dec, evening)
+
+- **Stader's key** (p. 10, page image read): Bt. Banat, B Batschka, DL Deutsch-Lothringen, E Elsaß, **L Lothringen**, Lux Luxemburg, Sl Slawonien, Sy Syrmien, U Ungarn, **WK = Wilhelm and Kallbrunner, *Quellen zur deutschen Siedlungsgeschichte in Südosteuropa***. There is no key entry for "Reich".
+- "Reich" appears as a bare origin many times in Stader, mostly for Apatin settlers of 1752-66 (Balinger, Benzinger, Berg, Cser, Czirek, Draier, Elt and others) and once for Cakovo. This matches the Vienna settler lists' generic "aus dem Reich" (from the Empire).
+- **Reading:** "Abel Nikolaus, Reich/? L" = WK gives only "Reich", and Stader queries Lorraine. **It is not a village name.** Heinrich Abel (WK 22/43) has only "L". So neither entry gives a home village.
+- **Archives départementales de la Moselle** (archives57.com): one request, answered by the Anubis "Making sure you're not a bot!" page. Stopped, not bypassed. In any case, with no village there is no parish to browse (the registers are by parish, with no name index).
+- **Result:** the #97 Abel lead stays at "two Abel settlers of Gajdobra 1765-66, probably from Lorraine (one entry uncertain), village unknown". Possible only. The next step would be Wilhelm and Kallbrunner WK 22/43 and 22/45 themselves (print; the FS film is Center-only).
