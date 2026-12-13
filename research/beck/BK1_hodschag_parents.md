@@ -358,3 +358,4 @@ Ellis Island index via the JewishGen gold engine (plain HTML). "Marinyak" gives 
   - **NYS Historic Newspapers** search: Cloudflare "Just a moment" challenge (403). Stopped.
   - **Fulton History** (fultonhistory.com / fultonsearch.org): no response from this network.
   - The JewishGen gold engine covers Ellis Island 1892–1924 only. `arrivalPort=castlefree` does not switch to Castle Garden (tested on Fehleisen/Tressler).
+  - **Brooklyn Newsstand** (bklyn.newspapers.com, Brooklyn Daily Eagle): 403 + captcha challenge. Stopped.
