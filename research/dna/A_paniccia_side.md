@@ -132,3 +132,46 @@ Still open, in order of value:
 6. **Bauco:** 1879 deaths (no index); Crisante Cervoni as a possible half-brother of #19.
 
 FamilySearch views used by DNA-A: 4. Ancestry: blocked (Cloudflare), not worked around.
+
+### Bauco marriages, follow-up after DONE (13 Dec 2026)
+
+Looking for children of #38 Angelo Cervoni x #39 Salomè who married in Bauco (they would be Cervoni cousins for the 2 Cervoni/Cervini matches on Pio's list). Indexes of Bauco Matrimoni 1892 (Reg. 520, an_ua36009911) and 1897 (Reg. 521, an_ua36009912) read; every Cervoni act opened:
+
+| Act | Spouse named Cervoni | Parents | Angelo's child? |
+|---|---|---|---|
+| 1892, 21 (p. 15), 17 Oct 1892 | Teresa, 23, x Francesco Baldassarra | Arcangelo and Rosa Sordilli | No |
+| 1892, Part II, 2 | Giovanni Battista, x Rosa Viselli | transcription of a marriage elsewhere; not opened | ? |
+| 1897, 7 (p. 6), 14 Mar 1897 | Maria Luisa, 17, x Arcangelo Cocco | Domenico and Antonia Mollica | No |
+| 1897, 22 (p. 13), 20 Dec 1897 | Pietro, 54, x Filomena Bottoni | the late Arcangelo and Rosa Sordilli | No |
+
+So none of the Bauco Cervoni marriages online is a child of #38. Bauco had several Cervoni families (fathers Angelo, Arcangelo, Crisante, Desiderio, Domenico, Giovanni, Lorenzo). A Cervoni match on Pio's list therefore does not point to #19 by surname alone.
+
+### Veroli Nati 1894 (Reg. 311, water-damaged, no index), paged through 13 Dec 2026
+
+All 194 pages read by the margin names ([an_ua36009722](https://antenati.cultura.gov.it/ark:/12657/an_ua36009722)). Zeppieri acts and fathers:
+
+| Act (page) | Child | Father |
+|---|---|---|
+| 39 (15) | Matilde | Angelo, 26, son of the late Francesco and Carolina **Paniccia** |
+| 43 (17) | Gioconda | Flaminio, 44, son of the late Mattia |
+| 73 (27) | Margherita (stillborn) | Vincenzo, son of Giacomo and Gerardina Leoni[?] |
+| **167 (63)** | **Enrico (not alive)**, b. 26 Apr 1894, contrada Le Rovole | **Domenico Zeppieri, son of the late Ambrogio and Maria Paniccia**; mother Francesca[?] Orduini of the late Giovanni. **Declarant: Elisabetta Cervoni, 26 (#19)** |
+| 182 (69) | Angelo | Luigi, 25 |
+| 192 (73) | Giovanni | Angelo, 34, son of the late Giovanni and Antonia Verrelli |
+| 390 (143) | Aquilina Maria Giovanna | Enrico, 34, son of the late Giuseppe and Maria Fiorini |
+| 432 (157) | Beniamino Crisante Alfonso | Francesco, 44, son of the late Crisante and Anna Pettorini[?] |
+
+(Acts 12, 237, 309, 367 and 468 were checked and are other surnames.)
+
+**Result:** no child of #18 x #19 in 1894. **New: Domenico Zeppieri is a brother of #18** (same parents, the late Ambrogio x Maria Paniccia; same contrada; #19 attended his wife's birth). Added to the site as a sibling of #18. His descendants would be first cousins of #9 and the best documentable Zeppieri-and-Paniccia line for a DNA match. **Next:** Domenico's other children (Veroli Nati 1880s-1899; look for "di Domenico" in the 1891, 1893, 1895 and 1896-99 indexes and his marriage to Orduini in Matrimoni 1880-1893). Note also that two other Zeppieri fathers had Paniccia mothers (Angelo of Francesco x Carolina Paniccia; Vincenzo's wife's mother), so Paniccia-and-Zeppieri DNA can come from several families.
+
+**1891 act 158 (30 Mar 1891, Reg. 306 pp. 110-111):** Annunziata Zeppieri, b. 25 Mar 1891, contrada Le Rovole, daughter of Domenico Zeppieri fu Ambrogio (ill at the time) and Rosaria[?] Or[duini?], about 30, of the late Giacomo[?]. **Declarant: "Maria, figlia del fu Domenico Paniccia, vedova Zeppieri"** (#37), who attended the birth. So **#37's father was Domenico Paniccia** (dead by 1891), added as **#74 (lead, 35%)**. Annunziata is a first cousin of #9 who may have survived. Her marriage or emigration (after 1899) is not online.
+
+**Marriage of Domenico Zeppieri (Veroli Matrimoni 1888, Reg. 663, act 44, 2 Nov 1888, [an_ua36010117](https://antenati.cultura.gov.it/ark:/12657/an_ua36010117) p. 26):** Domenico, 25, son of the late Ambrogio and Maria Paniccia, married **Rosaria Orduini, 28, born in Torrice**, daughter of the late Giacomo and the late Domenica Vicano[?]. The Veroli marriage indexes for 1884-1887 and 1889-1890 have no other Domenico Zeppieri. **For WP-D3:** Torrice recurs as a grandparent place in Pio's Zeppieri match cluster. A match descending from Domenico x Orduini would be a second cousin of Pio and would test #36/#37 (and #74), but **not** #18/#19 directly. Domenico's children born after 1899 are not online. The 1895 and 1899 indexes show no "di Domenico" Zeppieri; the 1896-1898 indexes give fathers for only some entries, so a Domenico child there is not ruled out (1896 acts checked so far: none). A further step would be Torrice birth registers for the Orduini family, if online.
+
+### Still open after the 13 Dec follow-up (DNA-A)
+
+- **Other children of Domenico Zeppieri x Rosaria Orduini born 1895-1899.** Zeppieri entries whose index gives no father: 1897 (Reg. 317 s2 index, p. 46): Annunziata 133, Assunta 510, Cristina 62, Daniele 65, Gaetano 274, Giovanni 136, Michelina 398. 1898 (Reg. 318/319): Amato 226, Assunta 476, Candida 438, Ernesto 456, Emilia 76, Fortunato 337, Giulia 94, Giuseppe 457, Liberata 141, Loreto Maria 217, Pasquale 30/90 (reading unclear). Checked so far: 1898 act 26 Natalina, father Alfonso[?] son of Marciano (not Domenico). Both 1897 and 1898 volumes are downloaded locally for paging. Low priority until a match's tree points to this family.
+- **Torrice births for the Orduini family** (#18's sister-in-law): not searched.
+- **Bauco 1879 deaths** (no index): not paged.
+- Everything listed in the DONE section above still applies (the Pio x Egeziaca marriage request needs Dante's OK; WP-D2 and WP-D6 need 23andMe access).
