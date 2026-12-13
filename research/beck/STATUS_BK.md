@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 18:33 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 18:36 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -247,6 +247,8 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 - **BK1**, 13 Dec (`bfa163b`): NYC Open Data death index: #25 negative in NY (finding 'unverified'); **#24 lead: Jacob Beck, Queens, 2 Dec 1931, aged 66, cert. 7587** (fits b. 31 May 1865; #12 Aloys lived in Queens), possible 15-20%; weaker alternative Queens 1928 aged 60. Certificate viewer Akamai-blocked (Needs Dante, free). Clean, graded correctly.
 - **BK1**, 13 Dec (`57b24d2`, notes only): NYC death index for #24's second wife Anna Beck née Würtz (b. 1878): Anna Beck, Bronx, 1 Apr 1932, aged 54, cert. 3246 (best fit; Annie Beck, Manhattan 1932, aged 53, weaker). Not on the site. Added to Needs Dante as a free certificate check.
 - **BK1**, 13 Dec 18:33: Find a Grave Cloudflare-blocked (stopped); Ellis 'gold' engine negative to 1924. BK1's only remaining item: Google Books retry on 14 Dec.
+- **BK1**, 13 Dec (`20df0f5`): other Futog books on the portal: no death book after 1923; *protokol-1768* (deanery circulars; a 1768 levy by parish) and *pokladna-1776-1795* (treasury sums): no Beck name lists. Clean.
+- **BKM**, 13 Dec 18:36: BK1's proposed re-read of Futog deaths 1860-82 for #96/#97 stopped as a duplicate (RA Round 3a read images 023-393 already; 1883-95 low value); the out-of-date 'to Oct 1863' note on #96/#97/#99 updated; three older negatives on #24/#25 relabelled 'unverified' (BK1's QA note).
 - **BKM**, 13 Dec 18:29: next for BK1: Find a Grave (free, no login) for a Jacob Beck buried in Queens or NYC-area Catholic cemeteries, died Dec 1931; then the Google Books retry on 14 Dec.
 - **BKM**, 13 Dec 18:18: **next for BK1:** the **NYC Open Data death index (1862-1948; free, reached by DNA-B today)** for #25 **Apollonia/Apollonia/Pauline/Polly Beck** (b. 9 Feb 1867), age about 40-55, 1905-1925, all boroughs; also **Jakob/Jacob Beck** (b. 1865) 1922-1948 in case #24 followed his daughters. Cross-check any hit's age, address (Bronx, Arthur Ave / Zippel or Brandt households) before grading. Ellis Island stays blocked (JS-only).
 - **BKM**, 13 Dec 17:20: no further free route for today; the 14 Dec list above is the last. `DONE: BECK-ALL` after it.
