@@ -39,6 +39,8 @@ For:
 Against / open:
 - **Magdalena d. 30.05.1787** is not in #192's child list. She fits the gap after the 1781 marriage (a child born 1781-83, before Maria Anna in Aug 1784) or 1787. **Alternative:** she could be the adult Magdalena Beck b. 1760 (I22197, wife of Dominik Thomas), whose children stop after 1784. If so, the 1787 entry was attached to the wrong family. The saved pages do not give I22197's death date, so this cannot be decided here. Note: if I22197 did die on 30.05.1787, the reason for attaching her to a "Joseph Beck" would be her death entry naming her father as Joseph Beck, which would make a Joseph her father and support her as #192's sister. **Hypothesis only.**
 
+**Withdrawn (BKM, 13 Dec):** the hypothesis above that Magdalena b. 1760 (I22197) might be #192's sister conflicts with the Gajdobra OFB editor's statement of 13 Dec (STATUS_BK.md: Magdalena Beck, wife of Dominik Thoma, was **not** #192's sister), and is withdrawn. Magdalena d. 1787 in I20503 is then either a daughter of #192 (b. c.1781-83) or an unrelated entry; the I20503 = #192 conclusion (via Anna d. 1793) is unaffected.
+
 Consequence: if I20503 = #192, then Gajdobra has **only one Joseph of the 1750s-60s generation** (ours), not two. The trap "three early Josephs" (Fable v1) reduces to two: I20499 (b. 1727) and #192.
 
 ## 3. 1784 Gajdobra list: neighbours of the three "Peck" rows and Dominicus Thomas's row
