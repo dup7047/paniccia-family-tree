@@ -48,3 +48,8 @@ In-book search "Beck": 29 hits. Entries read on the page images (printed pp. 218
 - Niclas Beck, Kuhmen/Boulay/Lorraine, 'dch Wn nach Apatin' (WK 44/9; already noted as 1765 in RA_B2_B6 3.2) is the only Lorraine Beck to the Batschka in the 1760s found in this volume.
 - Result: the Rheinpfalz/Saar/Lorraine volume gives no Beck candidate for Hodschag/Gajdobra before 1781 other than Niclas (Apatin, 1765). The Baden volume's Thennenbach and Niederschopfheim Becks 'in Hodschag vor 1762' remain the best origin leads.
 Loans returned immediately after reading.
+
+## FamilySearch checks of the Baden leads (13 Dec; BK1 FS views today: 9)
+- FS 'Germany, Baden, Archdiocese of Freiburg, Catholic Church Records 1463-1931' search for Beck around Niederschopfheim: the place filter returned Freiburg-city entries only (no Niederschopfheim rows on page 1). Not a usable negative for Niederschopfheim.
+- Freiburg couple **Joannes Beck x Catharina Mundenast (Mundauestin)**: daughter Maria Anna bapt. 25 Dec 1745; children Joannes Georgius (bur. 3 Sep 1747), Joannes Michael (bur. 16 Apr 1749, mother 'Catharina Wunden'), Joannes (bur. 27 Dec 1751); daughter Anna Maria **married in Freiburg 13 Jan 1766** (Joannes Elble). The family was still in Freiburg in 1766, so it is **not** the Hodschag Johann Beck (c.1712-1774) x Katharina. Ruled out.
+- Hodschag remains unindexed on FS (only 1826+ duplicates catalogued).
