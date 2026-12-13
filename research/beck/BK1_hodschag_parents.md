@@ -342,3 +342,15 @@ Replacement method, now running:
   - *pokladna-1776-1795* (72 images): church treasury sums by month. **No names.**
   - *protokol-1852* (136 images) is the same kind of book; one page sampled.
   - Not useful for Beck households.
+
+## Side note for the Marinyák line (#26/#52), not Beck — BK1, 13 Dec
+Ellis Island index via the JewishGen gold engine (plain HTML). "Marinyak" gives 22 entries, 1892–1914.
+- **Already on the site:**
+  - Gyula, Budapest, 31, married, 6 Apr 1903, *La Bretagne* (= #26 Julius);
+  - Antal, Budapest, 30, married, 7 Mar 1902, *Dresden* (twin).
+  - The site's gap entries "#26 Julius: emigration record not found" and "Arrival about 1902-1903 not found" are **stale** and could be closed.
+- **New collateral leads (not linked):**
+  - **Georg Marinyak, "Csenue, Hungary"** (probably Cserne/Čierne, #52 György's birthplace), 32, married, 26 Nov 1907, *Grosser Kurfürst* (b. c.1875).
+  - **Jakab Marinyak, "Csacza"** (Čadca, the district town for Čierne), 31, married, 5 Oct 1909, *Kronprinzessin Cecilie*.
+  - **Gyuri Marinyak**, 37, 8 Apr 1895, *Friesland* (b. c.1858).
+  - These may be kin of #52 who stayed in the Kysuce area. Unproven.
