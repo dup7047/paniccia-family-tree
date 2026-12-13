@@ -2,10 +2,11 @@
 
 13-14 Dec 2026. archive.org item `bwb_W8-BNQ-270` (751 leaves), borrowed with the research ARCHIVE_ORG account (free 1-hour loan, no payment). Text below is from the book's **search-inside OCR** (leaf numbers "p" = archive.org leaf index, not printed page numbers), except where marked "read from image". No FamilySearch used.
 
-## 1. 'Fkb' and '1749/52'
+## 1. 'Fkb' and '1749/52' (answered)
 
-- **'Fkb'**: listed in the abbreviation/source list on leaf 26 (search hit "Fkb" alone on that leaf; full key to be read from the image, see section 5). In the entries it always appears as the source after "nach U." for people from the **Schuttern monastery area and nearby Ortenau villages** (Schuttertal, Seelbach, Schuttern, Heiligenzell, Wallburg, Oberschopfheim, Niederschopfheim), and twice with "(nach FirmgsPr Kalocsa)" / "FirmungsPr Kalotscha" (Benzinger, leaf 250; Fernbach, leaf 317) and "(KB: 'Hung transmigrantes')" (Schwerer, leaf 622; Weber, leaf 670). So 'Fkb' is a **parish-register (Kirchenbuch) based source** for the Schuttern area that notes emigrants 'to Hungary'; the exact expansion is to be read on leaf 26.
-- **'1749/52'**: appears in the **date column** (left margin, emigration date) as "U 1749/52" (U = Ungarn) for exactly the 'Fkb' group: Ams (Seelbach), Nierle (Schuttertal), Stuber (Heiligenzell, "U 1749-52"), Fernbach (Wallburg), Schmalz (Schuttertal), Lenz (Schuttern), etc. **Reading: emigration to Hungary at an unknown date between 1749 and 1752**, i.e. the 'Fkb' source gives a span, not a dated record. (Confirm against the introduction on the key leaf.)
+- **'Fkb' = Gertrud Finkbeiner, *Schuttertaler Auswanderer vor 200 Jahren*, in: *Gerolds[ecker Land]*** (Hacker's literature list, leaf 26: "Finkbeiner Gertrud, Schuttertaler Auswanderer vor 200 Jahren. In: Gerolds-"; the rest of the line is cut in the OCR; the yearbook is evidently *Geroldsecker Land*, volume/year not read). **This is an earlier Finkbeiner publication than the 2004 work BK2 read** (BK2: no Beck, no Niederschopfheim emigrant). Hacker could not cite a 2004 book in 1980, so **the Anton Beck note (no. 496) comes from Finkbeiner's *Geroldsecker Land* article, which has not been checked by any Beck session.**
+- What 'Fkb' entries look like: the Schuttern/Schuttertal area (Schuttertal, Seelbach, Schuttern, Heiligenzell, Wallburg, Oberschopfheim, Niederschopfheim), often with "(nach FirmgsPr Kalocsa)" / "FirmungsPr Kalotscha" (Benzinger in Apatin, leaf 250; Fernbach in Apatin, leaf 317) or "(KB: 'Hung transmigrantes')" (Schwerer, OSB Hodschag 2985, leaf 622; Weber, leaf 670). So Finkbeiner used home **church books** and the **Kalocsa confirmation registers (Firmungsprotokolle)** from Hungary, i.e. the same kind of list as Regina Beck's 1762 Hodschag confirmation. Several Fkb people are also in the OSB Hodschag (Grieshaber, Schreiber 2857, Schwerer 2985, Stuber 'in Hodschag', Mezger 'in Hodschag gefirmt 1762').
+- **'U 1749/52'** in the date column: emigration to **Hungary between 1749 and 1752** (a span, not a dated record); it is used for the Fkb group generally (Ams, Nierle, Stuber 'U 1749-52', Fernbach, Schmalz, Lenz, Anton Beck). It probably reflects the date range of Finkbeiner's source rather than a known departure date for each person. The key pages (leaves 15-20: 'Schlüssel für Zielländer', date conventions) could not be read as images (see section 5).
 
 ## 2. Every Niederschopfheim entry (32 search hits) and destination
 
@@ -49,7 +50,7 @@ Destinations named for Niederschopfheim emigrants: **Hodschag** (Beck family 'vo
 | 8125 | Rohrer Josef *14.11.1722 St. Peter, married 1755 in Tennenbach | (Hungary, 1771) |
 | 8277 | Rutsch Jacob (dec.), Tennenbach, m. c.1739 M. Grimm; 4 children (AM, Clara, Bernhard, Mathias) nach U | Hungary |
 | 9023 | Schiro JohPhilipp, m. Thennenbach: MariaBarbara Wangler, 'In Hungariam ambo profecti sunt' (KB Thennenbach) | Hungary |
-| 9285 | (not yet read) | |
+| 9285 (leaf 608) | Schneider Dorothea, Tennenbach, vh (1744) Stefan Brödlin *1719 Grenzach | **CH (Switzerland) 1750** |
 | (no no.) | Ueth Vinzenz, Schlatt, m. Tennenbach: Martha Frey, 'in Hungariam ituri' (KB) | Hungary |
 | (no no.) | Schneider Dorothea, Tennenbach, vh (1744) Stefan Brödlin *1719 Grenzach | Switzerland? (CH 1750) |
 
@@ -62,11 +63,28 @@ Note: the Tennenbach marriage book (KB Tennenbach) is cited by Hacker for 1750s-
 | 2922 (leaf 349) | Gefesser Johann, Kiechlinsbergen, inherits 300; in **Rácz-Militics** (HKA, 1795-96) | Militics (Bačka) |
 | 8218a | Rudolph AnnaMaria, Kiechlinsbergen, m. Ulm: Josef Anton Seiler, Brunnschoffen, en route to Hungary (HaUU 2b Nr 132) | Hungary (via Ulm) |
 | 11472 (leaf 699) | Zwigart AnnaMaria, Kiechlinsbergen, with brothers-in-law (Jos Zaller, Sim Sulzer), to Hungary; m. Ulm: Pantaleon Wachter, 'Schelingen' (HaUU 2b Nr 115) | Hungary (via Ulm) |
-| 11127 | (not yet read) | |
+| 11127 (leaf 684) | emigrant from Kiechlinsbergen settled in **Neu-Arad** (wife Ursula Rombach d. there, 30 years; KB Neu-Arad); name not legible in OCR | Neu-Arad (Banat) |
 
 No Beck from Kiechlinsbergen.
 
-## 5. Still to read from page images (in progress)
-- Leaf 26: key to 'Fkb' (and the date-column conventions).
-- Leaf 247: Beck nos. 496-516 in full, especially **503 and 505**.
-- Niederschopfheim place-index leaf; Tennenbach 9285; Kiechlinsbergen 11127.
+## 5. Nos. 503 and 505 in full (OCR text; margin dates from BK1's image reading of 13 Dec)
+
+- **503** "Beckh Johann, Winden (Sinzheim) Bühl. Mm. - 61/307 HKn 2." Date column **?U? 1769** (Hungary uncertain). Manumission only; no destination village.
+- **505** "Beckh Jacob, Winden (Amt Steinbach); Mm. - 61/109 (BB GR) Nr 898." Date column **?U 1771**. Manumission only; no destination village.
+- Both are from **Winden near Sinzheim** (where a Joseph Beck was baptised 11 Dec 1727). They left about 1769-71 with uncertain destination: too late to be #192's parents (who had children in Gajdobra by 1760), but possible relatives of the Winden Becks. **No link to Hodschag or Gajdobra shown.**
+
+## 6. Extra hit (context)
+
+- Leaf 246 (OCR): "= Jacob **Pech**, Böttcher nach **Kolluth**. - WK 21 Z 45. U 1761 04" (cooper to Kolut, Bačka, April 1761; Wiener Kolonistenlisten). Also cross-referenced on leaf 415 ("NB: Jac Pech, Kolluth? WK 21 Z 25"). Home village not in the OCR line (the preceding entry text is cut). A Beck/Pech settler in the Bačka (Kolut, near Apatin/Hodschag) in 1761: context only.
+
+## 7. What was and was not searched
+
+- Searched (search-inside on the borrowed volume): Fkb, 1749/52, Niederschopfheim, Tennenbach, Thennenbach, Kiechlinsbergen, Emmendingen, Beck, Beckh Jacob, Beck Johann, Winden, Familienbuch, Firmbuch, Kartei, Pech, Kolluth, Finkbeiner, Schuttertal, Geroldsecker, 'Schuttertaler Auswanderer', Gerolds, 9285, 11127.
+- **Not read:** page images (all BookReader image requests returned 404 under the loan, so the margin columns, the key pages 15-20 and the Niederschopfheim place-index leaf could not be read as images; entry numbers for the Niederschopfheim list are therefore not given). The full title/volume of Finkbeiner's *Geroldsecker Land* article (OCR line cut).
+- Not done: anything in Hacker's other volumes.
+
+## 8. Result for #192 (grade unchanged)
+
+- The Anton Beck (no. 496, Niederschopfheim, to Hungary 1749/52) note rests on **Finkbeiner's *Geroldsecker Land* article**, which used Kalocsa confirmation registers. **Next free step:** find that article (Geroldsecker Land yearbook, UB Freiburg / BLB digital or a library) and read its Beck line: it may name Anton's Hungarian village (Hodschag?) and family. Until then Anton stays a lead (about 15-20%).
+- Niederschopfheim emigrants went to Hodschag (Beck family, Küenin/Merkhofer) and Neu-Arad; Tennenbach emigrants mostly 'in Hungariam' without village (1750s-1770), one to Nagykároly 1788, one to Switzerland 1750. Nothing contradicts a Hodschag settlement for the no. 499/500 Beck families.
+- No % changed on the site.
