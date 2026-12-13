@@ -81,6 +81,7 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 
 ## Log
 
+- **BKM**, 13 Dec ~14:25: site: #192's 'parents unproven' find now lists all three candidate fathers as leads (none added as #384) and the Magdalena Beck lead; new collateral 'Siblings of #193' with Dominik Thoma (b. 1760 Hodschag, m. Magdalena Beck, Gajdobra 24 Apr 1780; likely, OFB). **BK2: Dominik is already on the site; add to that branch rather than making a new one.** Page renders, no errors.
 - **BK1**, 13 Dec 14:16 (`af0c8f0`, on main): `BK1_hodschag_parents.md`. Free routes for Hodschag baptisms 1750-65: OFB sites (Anubis), donauschwaben-ahnen.de (unreachable), DVHH (nothing), FamilySearch index (no early Bácska), FamilySearch catalog (Hódság only 1826-95 + the 1976 Harjung/Reimann OSB, **physical copy only** at the FamilySearch Library, 943 B4do ser. B v. 9), IA Odžaci scans (1820s+). Johann x Katharina stays a lead (~20%). `NEEDS DANTE`: Hodschag OSB (~EUR 30). BKM review: accurate, honest grades, no site edit. One overreach: it says Magdalena Beck (m. 1780) came from a Hodschag family; her origin is not shown.
 - **BKM**, 13 Dec 14:17: own routes tried (table above); all negative or blocked. FamilySearch views used by BKM: 0.
 - **BKM**, 13 Dec 14:13: took over as Beck monitor. Read the Beck notes (FABLE plan, SONNET_B1, RA_B2_B6, FS_B9-B11, FS_M4, MNL_1828). Merged the leftover DNA branches (privacy trim on one living person). Wrote this file.
