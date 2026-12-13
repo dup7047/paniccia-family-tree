@@ -58,7 +58,7 @@ Other leads already on the site: the Zion German Evangelical Lutheran Church, Br
 Target: Christopher (Christian) Tressler, b. c. 1874, and the other Tressler men of working age 1904 to 1914 (Louis J., b. 1870; Louis Jr., b. 1896, too young).
 
 - **The Canal Record, vols 1 to 9 (Sep 1907 to Aug 1916)**, full text from archive.org (`canalrecord1152isth`, `panamacanalrecor02isth`, `canalrecord3152isth` to `canalrecord7152isth`, `panamacanalr8191415isth`, `panamacanalr9191516isth`). It prints employee lists, lodge officers, letters held at post offices and deaths. Searched Tressler, Trissler, Tresler, Treissler, Fehleisen: **no hit**. Control words show the OCR works: Moore 244, Mansfield 10, Sutcliffe 1. **Dated negative (12 Dec 2026) for the printed Canal Record.** It does not cover every employee: the personnel files are at NARA (RG 185), not indexed online for free.
-- **NARA catalog:** "Site Under Maintenance" on 12 Dec 2026, 23:05 UTC. Retry later.
+- **NARA catalog (RG 185 Canal Zone personnel):** "Site Under Maintenance" on 12 Dec 2026, 23:05 UTC, and again on the one retry, 13 Dec 2026, 00:10 UTC. **Not searched; still open.** NARA's catalog is the only free route to the personnel-file index; the files themselves are not online.
 - For DNA-C (their names, not mine to work): the Canal Record has a Sutcliffe, John W. (letter list, vol 4, 1910-11) and Mansfields J. S. / Julius S. and Henry C. (vols 1, 2, 3, 5, 9). Unlinked to our families.
 
 ## 4. Plan for a 23andMe pass (DNA-D, if access ever works)
@@ -71,3 +71,11 @@ About 9 page loads, 3 an hour, 20 to 30 seconds apart; stop at the first rate li
 4. Diane's list: Fehleisen keywords, open any hit, record grandparents' places and surnames only.
 
 Results go here by code (J-01, D-01), relationship range and tree surnames/places only.
+
+## 5. DONE: DNA-B (13 Dec 2026, 00:10 UTC)
+
+Every free route in this session's scope is used. Still open:
+- **The 23andMe pass** (WP-D4 split and keyword sweep, WP-D7 Fehleisen sweep, James's profile and raw-data status). It waits for Dante's choice in `DECISIONS.md` option 0, because 23andMe shows a Cloudflare check to the cloud sessions. Keyword and surname lists are in sections 1 and 2.
+- **NARA RG 185** search for Tressler: catalog under maintenance on both tries.
+- **Ötlingen register images** (to see the 1841, 1846 and 1847 entries rather than index lines, find #115's burial and Johann Wilhelm's 1834 baptism): Ancestry is blocked by a bot check; the FamilySearch index has no burial or 1834 baptism.
+- The Dorothea vs Caroline Lutz conflict for David b. 1829's wife.
