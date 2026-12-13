@@ -19,7 +19,7 @@ Last updated: 13 Dec 2026, 23:37 UTC. **Current plan: `FABLE_beck_origin_plan_v2
 
 ## Reassignment log
 
-- 13 Dec 23:57 UTC: FSBK finished S3 and gets new step **S3b** (the Finkbeiner article). BK2 finished S5 and gets **S5b** (the catalogue searches S5 left out) before S7 on 14 Dec. BK1 keeps S2.
+- 13 Dec 23:50 UTC: FSBK finished S3 and gets new step **S3b** (the Finkbeiner article). BK2 finished S5 and gets **S5b** (the catalogue searches S5 left out) before S7 on 14 Dec. BK1 keeps S2.
 
 - 13 Dec 23:44 UTC: FSBK finished S6 and S1, so **S3 moves from BK1 to FSBK** (non-FS archive.org loan). BK1 keeps S2. The S1 blocked part (1784 Gajdobra urbarium urb 084 rows ×150-156, urb 085 rows ×92-96, search urb 080-087 for Thomas/Toma) is **added to BK2's S7 Hungaricana retry** on 14 Dec.
 
