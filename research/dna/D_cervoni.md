@@ -36,4 +36,17 @@ None found. No Recine/Recina appears in the Bauco indexes read. The Recine of th
 
 P-97's **Cervini** most likely points to **Bauco**, #19's village, because the surname is concentrated there. That is a place hint at most. It does not tie P-97 to #19's own Cervoni family, and the Zeppieri in the same tree may come from the separate Veroli Zeppieri lines (see `A_paniccia_side.md`). The way to place P-97 is still their own tree or the relatives-in-common lists (option 0 in `DECISIONS.md`). Useful match-tree keywords: Cervini, Cervoni, Bauco, Boville, plus the Bauco spouse surnames above (Bottoni, Mastrantoni, Silvestri, Viselli, Cocco).
 
-Not done: the Bauco banns registers (1877-1899, scattered) and the 1899 births (no index; about 73 viewer pages to page through).
+## (d) Bauco banns, 1884 (the only banns register with an index)
+
+Reg. 367, index p. 24; entries read on pp. 8, 13, 16.
+
+| No. | Couple | Bride's parents (from the entry) |
+|---|---|---|
+| 12 | Nicola Palmigiani x **Crocifissa Cervoni**, 28 | Luigi and Antonia Valente(?) |
+| 21 | Raffaele Verrelli x **Costanza Cervoni**, 32 | Vincenzo (alive) |
+| 26 | Giuseppe Crescenzi x **Rosa Maria Zeppieri**, 20, of Bauco | **the late Vincenzo Zeppieri** and the living Antonia Guglielmi |
+| 18, 22, 33 | Cervoni grooms Domenico (x Domenica Onorati), Giovanni (x Angela Maria Mellica), Arcangelo (x Carolina Giorgi) | not read |
+
+**New point: there was a Zeppieri family living in Bauco itself** (Vincenzo Zeppieri, dead by 1884, x Antonia Guglielmi). It is not #18's family: #18 Pietro is a son of Ambrogio, of Veroli. So **P-97's Zeppieri + Cervini could be an entirely Bauco cluster, unrelated to #18 x #19.** A Pio match carrying both surnames is therefore *not* evidence for #18/#19 unless the match's tree names Ambrogio's line or #38 Angelo Cervoni. Still no daughter of an Angelo Cervoni among these brides.
+
+Not done: the other eight banns registers (1877-1899, no indexes; 14 to 24 pages each, about 160 pages) and the 1899 births (no index; about 73 pages).
