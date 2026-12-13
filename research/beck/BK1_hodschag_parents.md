@@ -322,3 +322,9 @@ Replacement method, now running:
   - Added as a **lead (possible, 15–20%)** to #24. He is not shown ever to have left Futog.
 - The certificate viewer a860-historicalvitalrecords.nyc.gov returned **Access Denied (Akamai)** to curl and to the headless browser. Not bypassed.
 - **NEEDS DANTE (free):** open the 1931 Queens death certificate 7587 (Jacob Beck) at a860-historicalvitalrecords.nyc.gov in a normal browser. Check the parents (Andreas Beck × Marianna Fischer?), birthplace (Futog/Hungary/Yugoslavia), informant (Aloys?) and address (Long Island City / Queens Village?).
+- Corroboration attempt, Ellis Island index (JewishGen "gold" engine, the free backend of Steve Morse's form):
+  - **No Jakob/Jacob Beck from Futog/Yugoslavia arriving 1921–1924.** The 1921 Yugoslav hit is a 2-year-old from Hajduschitza.
+  - 1925–31 gave no results at all, so the engine probably stops at 1924; this is not a negative.
+  - Beck women Anna/Rosina/Maria/Apollonia 1900–24: no hit from a Futog-area town.
+  - "Beck, Apolonia", 28, 1901, from "Siaman…" is too young for #25 (b. 1867).
+  - So the 1931 Queens Jacob Beck stays an unconfirmed lead (about 15–20%) until the certificate is seen.
