@@ -79,3 +79,11 @@ With the free archive.org account (env credentials), both Hacker volumes were bo
 - Many Lorraine families to Gajdobra via the Wilhelm-Kallbrunner list (WK 49/...), e.g. from Boulay, Bettingen, Bitsch; no Beck, Thomas or Abel among them in the snippets.
 
 Site: a low-grade lead finding added to #192 (Josef Beck x Maria Bammert, Ulm; Schäfer as the source of the Hodschag Beck entries) and a context finding to #386 (Simon Thoma of Ebringen). No people added; no % changed.
+
+### 5f. Dietingen (Rottweil) registers checked for the Ulm "Josef Beck, Dietingen" (Matricula, free)
+Dietingen, Dekanat Rottweil (Diözese Rottenburg-Stuttgart) is on Matricula: https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/dietingen-dekanat-rottweil/ . Books: M 0219 B 002 (baptisms 1582-1739, patchy after 1639; marriages 1583-1725), **B 003 (baptisms 1725-1795, marriages 1740-1808, burials 1740-1795)**, B 007 (burials 1761-1828). Images were read in a headless browser (no login, no bot check).
+- Read: B 003 images 7-13 and 35 (baptisms 1728 to about 1739, and 1765-66).
+- **No Beck (Beckh, Böck) family in these years.** The commonest surname is **Bertsch** (written "Bertsch"/"Bertschin" in a hand where it can look like "Beckh"; checked against a clearly written "Regina Bertschin" of 1765). Several Josephs Bertsch were baptised: 11 Oct 1734 (son of Joannes Bertsch and Maria ...in) and 13 Nov 1735 (son of Jacob Bertsch and Maria Hölzin); a Josephus Bertsch was a godfather in 1736.
+- **Dietingen people did go to Hungary:** later marginal notes on baptisms of 1728 ("... 1770 in Hungaria"), 1735 ("nunc in Hungaria") and 1765 ("in Hungaria").
+- **Reading:** the Ulm entry "Josef Beck, Dietingen b. Rottweil" (Hacker, HaUU 2b Nr 304) does not match any Beck baptised in Dietingen 1728-1739. Either he was born outside these years, or the name in the Ulm book (or in Hacker's transcription) stands for a Dietingen **Bertsch**, which would rule it out for our Beck line. Not resolved. **The lead stays possible at about 5-10%, and may be a different surname altogether.**
+- Not yet read: B 003 marriages 1740-1808 (Bl. 134-150) and burials; B 002 baptisms 1639-1725 (patchy, 7 leaves).
