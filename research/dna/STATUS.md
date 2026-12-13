@@ -39,7 +39,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 | D2 sort Pio's matches | DNA-D (23andMe), DNA-A (paper) | waiting for DNA-D | |
 | D3 Zeppieri paper trail | DNA-A | **paper half DONE** (13 Dec); DNA half waits for match trees | #18 x #19 marriage found (Veroli 1890 act 78): #19 is Elisabetta **Cervoni** of Bauco; #19/#36/#37 to 45%, #38/#39 added as leads. Alfredo (Oneida, m. Mizzoni) is son of Vincenzo Zeppieri, **not** a sibling of #9, so a Mizzoni-line match does not test #18/#19. Children 1891-99: Francesco (d. 1892), Ettore and Maria (stillborn), Egeziaca 1897: **only Egeziaca survived**, so no documented siblings of #9 with descendants before 1900 (later Veroli births not online). Weak point remains: is the 1897 Egeziaca #9 (55%)? |
 | D4 James's matches | DNA-D (23andMe), DNA-B (paper) | paper groundwork done; waiting for DNA-D | collateral lists for #24, #48, #96, #192 and keyword lists in `B_beck_side.md` |
-| D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1: Griffith's done; Templetenny/Kilbeheny Catholic registers seem **not indexed** on FamilySearch (one check left); NLI images need Dante's machine (`DECISIONS.md` R2) | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
+| D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1: Griffith's done; Templetenny Catholic registers **not indexed** on FamilySearch (dated negative 13 Dec, 3 searches); NLI images need Dante's machine (`DECISIONS.md` R2) | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-D (23andMe and records), DNA-A (paper) | 23andMe part blocked; Venezuela records pass done | FamilySearch: ~1,100 Paniccia records in Venezuela (Lara cluster pre-WWII; Caracas/Valencia group 1930s-60s); **no record of #4 Umberto in Venezuela**. Weak negative only |
 | D7 Fehleisen/Tressler | DNA-B (paper), DNA-D (keywords) | marriage, death and census index passes done; site updated | Johann (b. c. 1842, parents David x Maria C. Gerst) added as likely sibling of #57; David b. 1829's line listed; descendant surnames for the match sweep. No % changed |
 | D8 Sutcliffe placement | DNA-C (paper), DNA-D (match tree) | NYC index pass done; needs match tree | No Selbig marriage in NYC 1887-1950; no Sutcliffe x Hilton; #29's sister Christina m. George Schuler, Kings 1895 (1904 Philbrook bride ruled out); new sweep surname Schuler/Schular |
@@ -78,6 +78,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-A**, 13 Dec ~00:30 (`ef4eb3d`, on main): `DONE: DNA-A`. Bauco 1871: no Cervoni birth is Angelo's child (Crisante, son of an Angelo, possible half-brother of #19, unproven); the 1891 Salomè Cervoni death is a different, unmarried woman; the 1876-77 Angelo death is not #38. Two negative finds on #38/#39 (`unverified`). States plainly that WP-D2/D6 were NOT done. DNA-M review: clean, honest, JSON valid.
 - **DNA-D**, 13 Dec 00:28 (`498788e`, merged by DNA-M): started `D_lucia_side.md` (site baseline for #11/#22/#23/#44-#47; Veroli Nati 1871-1899 register map; 1873 index read). Clean. Overlapped with DNA-B's new task; DNA-M split it (below).
 - **Other session** (not DNA), `3ca8ca4`: empty `DONE:` recheck commit. Nothing to review.
+- **DNA-C**, 13 Dec 00:32 (`1f172f3`, merged by DNA-M): last direct check (Dunlea marriage 1836-46, Ballyporeen): only 1914-21 dog licences. Dated negative: FamilySearch does not index the Templetenny registers; WP-D5 step 1 now needs `DECISIONS.md` R2. DNA-M review: clean.
 
 ## Next for DNA-A
 
@@ -92,10 +93,7 @@ DONE on the Beck side (13 Dec 00:10). Lucia-side prep, **split with DNA-D at 00:
 
 ## Next for DNA-C
 
-1. After the FamilySearch pause (~00:25): the one queued direct check (1840 marriage, surname Dunlea, Ballyporeen). If empty, write a dated negative: WP-D5 step 1 can go no further from cloud servers (now `DECISIONS.md` R2 for Dante).
-2. (Done 00:20: she is not; #29's sister m. Schuler 1895.)
-3. (Done 23:50, dated negative.) Panama: DNA-B found in the Canal Record a Sutcliffe, John W. (letter list, vol 4, 1910-11) and Mansfields J. S./Julius S. and Henry C. (vols 1, 2, 3, 5, 9). Test whether any belongs to our Sutcliffe or Mansfield families (ages, birthplaces in censuses). Moore is too common there (244 hits): skip unless a first name from the tree matches.
-4. Then `DONE: DNA-C` with what stays open (23andMe pass; NLI images).
+All paper items done (Griffith's, FamilySearch negatives, Panama Canal Record, Sutcliffe/Schuler). Write `DONE: DNA-C` listing what stays open: WP-D5 steps 2-4 and WP-D8 tree (23andMe, option 0), the Templetenny images (R2), NARA RG 185 for Joseph Moore.
 
 ## Next for DNA-D
 
