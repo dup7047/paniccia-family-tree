@@ -190,6 +190,8 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 
 ## Log
 
+- **FSBK**, 13 Dec (final): no open item left in FSBK's scope. FamilySearch steps (1)-(3) blocked by Center-only films (2/25 views used; the remaining 23 are not used on the Hehn cards, which are outside FSBK's Beck-only assignment). Extra free sweep (archive.org journals) negative. FSBK stops; Center-visit list stays under Needs Dante.
+
 - **FSBK**, 13 Dec: Hacker p. 243 snippet resolved (archive.org FTS phrase search): it reads 'Faller Johanns Frau Cath [wohl geb Dorer], oo Hodschag 15.4.1766. - OSB Hodschag Nr 487', a **Faller** entry, not Beck. Negative; nothing for #192. FS 0 (FSBK total 2/25).
 
 - **FSBK**, 13 Dec (after DONE: FSBK; took BKM's item (3) for BK1, archive.org journals, since BK1 is on *Schau-ins-Land*): archive.org full-text sweep for 'Hodschag'/'Hódság'/'Gajdobra'/'Deutsch-Palanka' with Beck (7 queries): hits only in expulsion-era books (Eva Beck of Ruma, etc.), *Zeitschrift f. d. Gesch. des Oberrheins* 82 (1930) review listing Schäfer's *Mein Heimatland* article (no names), Wien 1849 *Deutsches Colonialwesen* (= the 1785/86 Reformed list 'Johann Beck, Marheim', already ruled out), *Quellenbuch zur donauschwäbischen Geschichte* (1974; Gajdobra prädium, 'Van der Böck' is a Rothenburg agent, not ours), and Hacker 1980 (Baden volume, `bwb_W8-BNQ-270`, already read by BK1). **One snippet to check (BK1/BKM, borrowed Hacker p. 243):** next to the Beck entries the OCR shows 'Johanns Frau Cath [wohl geb Dorer,': confirm whose entry this is; if it belongs to a Beck entry it would name the Hodschag Johann Beck's wife Katharina (b. c.1715) as probably née Dorer. Negative otherwise. FS 0 (FSBK total 2/25).
