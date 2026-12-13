@@ -263,3 +263,7 @@ Replacement method, now running:
   - "Ruppertsberg": **0 entries**, so Stader is the only source for Andreas Hehn (1746).
   - "Thoma": 1 entry (JHenrich, Belchweiler/Simmern, p. 720), not relevant.
   - Hacker's "Hodschag" entries (19) are all for other surnames (Arnold, Boulanger, Burger, Hirz, Koren, Lilie, Lorenz, Marschall, Groh and others).
+- **Hacker, Baden volume (1980)**, search-inside:
+  - "Hehn": **0 entries**.
+  - "Thoma": 8 lines. The Thoma emigrants (p. 643) are: Josef Thoma, nail smith, Breisgau, 2 persons via Vienna to the Banat; Simon Thoma of Ebringen (Apatin, 1770; already noted by BK2); and Josef Thoma, turner, of Kirchzarten (exit permit).
+  - **No Jakob Thoma, and no Thoma or Hehn to Hodschag.**
