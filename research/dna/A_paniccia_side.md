@@ -106,3 +106,9 @@ The marriage of #8 Pio Paniccia and #9 Egeziaca Zeppieri (Veroli, probably 1922-
 ### Bauco (Boville Ernica), for #19 and #38/#39
 
 Antenati has 22 Bauco registers, with gaps: Nati 1871, 1874, 1894, 1895, 1897, 1899; Matrimoni 1872, 1876, 1892, 1897; Morti 1877, 1879, 1891; banns 1877-1899 (scattered years). #19 was born about 1869-70, before the first online birth year. The 1871 birth index (Reg. 77, [an_ua36011632](https://antenati.cultura.gov.it/ark:/12657/an_ua36011632), pp. 47-48) lists Cervoni births as acts 27 Marianna, 41 Francesco, 69 Rosa, 112 Giuseppe and 117 Loreta. Any of them could be a younger sibling of #19 (a child of Angelo). Not read: the 1871 acts are long narrative entries, four or five per spread. A Pietro Zeppieri was also born in Bauco in 1871 (act 76); he is not #18, who was born about 1864-66. The Bauco Morti 1877, 1879 and 1891 could hold #38 Angelo or #39 Salomè. Not read yet.
+
+#### Bauco 1871 Cervoni acts (read 13 Dec 2026)
+
+| Act | Child | Father (and his parents) | Sibling of #19? |
+|---|---|---|---|
+| 27 (p. 12), 17 Mar 1871 | Marianna | Crisante Cervoni, 27, contadino, son of **Angelo** and the late Anna Zaccaglioni[?] | No. Crisante (b. about 1844) is a son of *an* Angelo Cervoni by a wife who had died by 1871. If this is #38 Angelo, Crisante would be a half-brother of #19, with #39 Salomè a second wife. Not proven: Angelo is a common name |
