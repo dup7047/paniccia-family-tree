@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 15:00 UTC (server clock).
+Last updated: 13 Dec 2026, 14:17 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -51,10 +51,10 @@ The #96 -> #192 link itself rests on the Gajdobra OFB only (hint/likely); the 17
 | Session | Views |
 |---|---|
 | DNA sessions (A about 5, B about 8, C 8, D about 1) | about 22 |
-| BK1 | 0 |
+| BK1 | 7 (2 index searches, 5 catalog pages) |
 | BK2 | 0 |
 | BKM | 0 |
-| **Left** | **about 18** |
+| **Left** | **about 11** |
 
 ## Needs Dante (so far)
 
@@ -62,7 +62,7 @@ The #96 -> #192 link itself rests on the Gajdobra OFB only (hint/likely); the 17
 - Gajdobra OSB (Reimann, 2nd ed.): about EUR 30. Not bought.
 - Archive copy fees (Archives of Vojvodina; Kalocsa archdiocese) for any pre-1826 duplicate that survives: unknown.
 
-## Routes tried by BKM (13 Dec), with results
+## Routes tried by BKM (13 Dec, 14:13-14:17), with results
 
 | Route | Result | Grade / next |
 |---|---|---|
@@ -78,5 +78,6 @@ The #96 -> #192 link itself rests on the Gajdobra OFB only (hint/likely); the 17
 
 ## Log
 
-- **BKM**, 13 Dec 15:00: own routes tried (table above); all negative or blocked. FamilySearch views used by BKM: 0.
-- **BKM**, 13 Dec 14:40: took over as Beck monitor. Read the Beck notes (FABLE plan, SONNET_B1, RA_B2_B6, FS_B9-B11, FS_M4, MNL_1828). Merged the leftover DNA branches (privacy trim on one living person). Wrote this file.
+- **BK1**, 13 Dec 14:16 (`af0c8f0`, on main): `BK1_hodschag_parents.md`. Free routes for Hodschag baptisms 1750-65: OFB sites (Anubis), donauschwaben-ahnen.de (unreachable), DVHH (nothing), FamilySearch index (no early Bácska), FamilySearch catalog (Hódság only 1826-95 + the 1976 Harjung/Reimann OSB, **physical copy only** at the FamilySearch Library, 943 B4do ser. B v. 9), IA Odžaci scans (1820s+). Johann x Katharina stays a lead (~20%). `NEEDS DANTE`: Hodschag OSB (~EUR 30). BKM review: accurate, honest grades, no site edit. One overreach: it says Magdalena Beck (m. 1780) came from a Hodschag family; her origin is not shown.
+- **BKM**, 13 Dec 14:17: own routes tried (table above); all negative or blocked. FamilySearch views used by BKM: 0.
+- **BKM**, 13 Dec 14:13: took over as Beck monitor. Read the Beck notes (FABLE plan, SONNET_B1, RA_B2_B6, FS_B9-B11, FS_M4, MNL_1828). Merged the leftover DNA branches (privacy trim on one living person). Wrote this file.
