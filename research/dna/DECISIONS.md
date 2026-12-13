@@ -1,20 +1,33 @@
 # DNA decisions for Dante (WP-D9, DRAFT)
 
-Version of 13 Dec 2026 by DNA-M (WP-D9). **Every DNA package is now finished or waiting on the decisions below.** Earlier note: the "who to message" list waits for results from WP-D2 (Pio's matches), WP-D4 (James's) and WP-D5 (Diane's Irish). Prices and terms below were read on 12 Dec 2026; "confirmed" means seen on the company's own page that day, "unconfirmed" means a secondary source or a conflict. Re-check any price on the day you buy.
+Version of 13 Dec 2026 by DNA-M (WP-D9), updated with `MATCH_SUMMARY.md` (b684c21). **Every DNA package is now finished or waiting on the decisions below.** Earlier note: the "who to message" list waits for results from WP-D2 (Pio's matches), WP-D4 (James's) and WP-D5 (Diane's Irish). Prices and terms below were read on 12 Dec 2026; "confirmed" means seen on the company's own page that day, "unconfirmed" means a secondary source or a conflict. Re-check any price on the day you buy.
 
 Answer each line yes / no / later.
 
-## 0. First decision: who reads the 23andMe match lists?
+## 0. First decision: opening individual match pages
 
-23andMe shows a Cloudflare "verify you are human" check to our cloud sessions (twice on 12 Dec, nothing entered), so **no session can read the match lists**. Every DNA package except the paper work depends on them. Choices:
+**Update 13 Dec:** the list-level summary now exists (`MATCH_SUMMARY.md`: the closest 100 matches of Pio, Diane and Dante, by code, with relationship bands, side labels and surname/place clusters). It came from the list pages only. The cloud sessions still cannot sign in (Cloudflare check) and **will not plan any 23andMe access**. What is still missing is the **inside of individual match pages**: "relatives in common", stated grandparents' places, and trees. That is what turns a cluster into evidence.
 
 | # | Route | Effort for you | Notes |
 |---|---|---|---|
-| 0a | **You do the steps yourself** in your own browser, following the short checklist the sessions prepared (search words, which "relatives in common" lists to open, in order), and record results privately | About 2 to 3 hours, can be split | Most private. Sessions then code and use the results |
-| 0b | You **export or screenshot** the lists (DNA Relatives list, relatives-in-common pages for 6 to 8 anchor matches) into a private folder a session can read | About 1 hour | Screenshots contain names: keep them out of the repo; the session writes codes only |
-| 0c | Pause the DNA match work and keep to paper | None | Packages D2, D4, D5 (steps 2-4), D6, D7, D8 stay open |
+| 0a | **You open the 25 pages** listed in `MATCH_SUMMARY.md` section 5, in that order, and note per code: relatives in common (as codes), grandparents' places, tree surnames | About 1 hour | Most private. Use the recording tables in `CHECKLIST_23andMe.md` |
+| 0b | You **screenshot** those 25 pages into a private folder a session can read | About 30-40 minutes | Screenshots contain names: keep them out of the repo; the session writes codes only |
+| 0c | Stop at the list-level summary | None | D2 side-tagging, the D3 Zeppieri/Cervoni test, D4 split, D5, D7, D8 placements stay open |
 
-DNA-M view: **0b** is the best balance; 0a if you prefer nothing to leave your computer. **Either way, follow `CHECKLIST_23andMe.md`** (four blocks, about an hour, can be split).
+DNA-M view: **0b**, starting with the first 6 codes (P-03, P-09, P-97, D-05, P-05, P-34). Those alone settle the Umberto/Lucia split (P-03 is the cousin anchor) and test the Zeppieri and Cervoni clusters below.
+
+## 0b. What the list-level summary already shows (hints only)
+
+| Line | Summary says | Read against the paper work | Grade |
+|---|---|---|---|
+| #9's parents (Zeppieri x Cervoni) | 8 Zeppieri-linked matches on Pio's list (4 also on Dante's); **2 Cervoni/Cervini**; 0 Cerroni | The summary called Cervoni a "possible Cerroni variant"; the paper work has since shown #19 **is** Elisabetta Cervoni of Bauco. So both clusters fit the #18 x #19 couple. **Caution:** Bauco is on both of Pio's sides (#19 Cervoni on Umberto's; #47 Frantellizzi and #94/#95 on Lucia's). A Cervoni or Bauco match counts for #19 only if it is shared with P-03 (Umberto side). A Zeppieri match with Mizzoni in its tree points to Vincenzo Zeppieri's family, not #18/#19 | hint |
+| Lucia's side (#22/#23) | De Persis-linked cluster of 4 (likely Lucia side); Recine 1 on Pio's list | Fits the documented De Persis line (#23 b. 1872 Colle Martino; married siblings Antonio, Santa) and the Recina siblings Mattia and Pasqua Settimia (Scaccia). P-34 is the Lucia-side candidate to open | hint |
+| Paniccia lines | Paniccia as a tree surname in 3 profiles; Rome-area cluster of 6 (one linked to a Paniccia-surname match) | Side unknown until P-05/P-39/P-12 are opened | hint |
+| Venezuela (#4) | 0 hits; no unexplained 2-5% match on Pio's list | Agrees with the dated records negative on #4. Still a weak negative only (cards show no places) | weak negative |
+| Beck (#24 and up) | James side 23 matches on Diane's list; 1 Hungary-located (D-09); no Beck, Fehleisen or Tressler surnames in the top 100 | Not a negative (top 100 only). D-06, D-07, D-13 are the Beck-side candidates | hint |
+| Danaher (#61's parents) | No Danaher-type surnames; Irish places in 2 profiles, none near south Tipperary; about 12 Irish-looking surnames on Ellen's side | The Templetenny test must go below the top 100 or wait for R2 | open |
+| Fehleisen (#57) | One German-pattern family of 3 on Ellen's side | Compare its tree with the Fehleisen descendant surnames (Kurz, Voege, Wolff, Hoffman, Sinzinger, Dambmann, Boll, Spath, Kaiser) | open |
+| Sutcliffe (#58) | One Sutcliffe-linked match (D-14) | Look for Schuler in its tree first (#29's sister Christina m. George Schuler 1895) | hint |
 
 ## 1. Options
 
@@ -61,16 +74,18 @@ Rules: send from your own account only after you say yes; never paste DNA figure
 
 > Hello, I'm researching my mother's father's mother's family, Marinyák and Rieder, from Mór (Fejér county, Hungary). 23andMe shows we share DNA. Do you have family from Mór or nearby? Thank you, Dante
 
-## 3. Who to message
+## 3. Who to message (provisional, by code)
 
-**Cannot be named yet:** the match lists were never read (option 0). Once they are, these are the matches worth a message, in order, described by role (the checklist's anchors); you match roles to names privately:
+Messaging still needs your yes (option A). The list summary lets the roles be tied to codes; confirm each by opening the page first (option 0), because a message is only worth sending once the page shows the match's tree is thin or missing:
 
-1. **The top Zeppieri match** (A2), only if its tree does *not* run through Mizzoni (a Mizzoni line descends from Vincenzo Zeppieri's family, not #18/#19). Ask for their Zeppieri grandparents' parents. Template 1.
-2. **A Recine match with Veroli, Li Zoppi or Scaccia roots** (A3 if it fits): a close cousin through #44 x #45 (siblings Mattia, m. 1905, and Pasqua Settimia, m. Pietro Scaccia 1901). Template 1.
-3. **A De Persis match reaching Colle Martino** (A4 if it fits): through #23's married siblings Antonio (m. 1920s) or Santa (m. 1911). Template 1.
-4. **The Beck/Meder match** (A6) and **the top Hungary/Mór match** (A5). Templates 2 and 4.
-5. **The strongest Irish-leaning mother's-side match** shared with A7 but not with A8. Template 3.
-6. **The Sutcliffe match** (A8): to confirm the #58 family; look for Schuler in their tree first. No template needed if the tree answers it.
+1. **Zeppieri test: P-09, P-07, P-64, P-97.** Message the one whose page shows Veroli/Torrice grandparents, no Mizzoni, and is shared with P-03. Ask for their Zeppieri grandparents' parents. Template 1.
+2. **Cervoni:** the 2 Cervoni/Cervini matches, only if shared with P-03 (Umberto side). Ask whether their Cervoni family came from Bauco (Boville Ernica). Template 1 (name Elisabetta Cervoni of Bauco, m. 1890).
+3. **Lucia side: P-34**, if it reaches Colle Martino or Li Zoppi (De Persis, Recina, Scaccia). Template 1.
+4. **Beck side: D-06, D-07, D-13**; **Hungary: D-09.** Templates 2 and 4.
+5. **Irish: D-68** (best Irish place data). Template 3.
+6. **Sutcliffe: D-14**, only if its tree does not already answer the #58 question.
+
+P-02 and P-03 (known cousins) and the Ellen-side anchors D-05, D-08, D-11, D-35 are for side-tagging, not messages.
 
 ## 3b. What the paper work found while 23andMe was blocked (12-13 Dec)
 

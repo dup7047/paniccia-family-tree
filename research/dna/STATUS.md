@@ -1,6 +1,6 @@
 # DNA work status (kept by DNA-M)
 
-Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this file were wrong by about +1 h 15 min and have been corrected to commit times. Plan: `research/dna/DNA_PLAN.md`.
+Last updated: 13 Dec 2026, after b684c21 (server clock). Earlier DNA-M times in this file were wrong by about +1 h 15 min and have been corrected to commit times. Plan: `research/dna/DNA_PLAN.md`.
 
 ## Rules every session follows
 
@@ -10,13 +10,13 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **Site edits:** line 219 of `index.html` (`const D=`) must stay valid JSON. The whole site is that one line, so pull `main` right before you edit it and push soon after, to avoid conflicts. Change `linkconf.pctov` and the person's `finds`; say what the evidence is.
 - No messages, uploads, purchases or trials. FamilySearch: 40 views a day across all four sessions (assume 10 each).
 
-## 23andMe: DNA-D only (from 12 Dec 22:41 UTC)
+## 23andMe: no session access (from 13 Dec)
 
-**DNA-D** owns all 23andMe match-list work, **but its one sign-in try hit Turnstile (22:41), so 23andMe is blocked; see Blockers.** DNA-A, DNA-B and DNA-C do paper and record work only: do not open 23andMe, and stop adding `NEEDS NEW SESSION: 23andMe env` to commits.
+**No session plans any 23andMe access** (13 Dec): the list-level summary is in `MATCH_SUMMARY.md`; opening match pages waits on Dante's OK. (Earlier: DNA-D's one sign-in try hit Turnstile on 12 Dec 22:41.) DNA-A, DNA-B and DNA-C do paper and record work only: do not open 23andMe, and stop adding `NEEDS NEW SESSION: 23andMe env` to commits.
 
-- Cap 12 page loads an hour on the shared login: DNA-D up to 10, DNA-M 2 (spot-checks, usually unused). 20 to 30 s between loads.
-- DNA-D tries the sign-in **once**. If Cloudflare Turnstile, a captcha, a 429 or an "unusual activity" notice shows: stop, commit `NEEDS LOGIN: 23andMe blocked`, no retry for 24 hours, and switch to paper work. Never solve or bypass a check.
-- DNA-D writes match results to `research/dna/D_matches.md` by code only (P-xx Pio, D-xx Diane, J-xx James, T-xx Dante). The paper sessions work from that file.
+- No session opens 23andMe, not even the sign-in page. The 12-pages-an-hour cap and the one-try rule are retired.
+- Match codes: use the codes in `MATCH_SUMMARY.md` (P-nn Pio, D-nn Diane, X-nn on Dante's list only). The older J-xx/T-xx scheme in this file and the checklist is superseded; James's matches appear on Diane's list as D-nn.
+- Results from match pages, if Dante provides them, go to `research/dna/D_matches.md` by code only.
 
 ## Blockers
 
@@ -24,7 +24,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 |---|---|---|
 | `TWENTYTHREEANDME_PASSWORD` not visible to DNA-A/B/C (env loads only at session start). **Resolved by DNA-D**, which can see it | 12 Dec 22:10 | none now for A/B/C |
 | The plan's "local notes" on matches and the saved Templetenny and Veroli images are on Dante's machine, not in the repo | 12 Dec | Sessions rebuild what they need from 23andMe and public sites; do not ask for raw files |
-| **23andMe is unreachable from the cloud servers.** DNA-C (about 22:00) and DNA-D (22:41, new session with the password visible) both got Cloudflare Turnstile on the first sign-in page load. Not clicked, not solved, nothing entered. **No session opens 23andMe before 13 Dec 22:41 UTC**, and after that only if Dante says the route has changed. Realistic routes, for Dante to choose (see `DECISIONS.md` option 0): Dante does the match-list steps himself in his own browser, or exports/screenshots the lists for a session to code | 12 Dec 22:41 | All 23andMe work (WP-D2, D4, D5 steps 2-4, D6, D7 keywords, D8 tree) |
+| **23andMe is unreachable from the cloud servers** (Cloudflare Turnstile, DNA-C ~22:00 and DNA-D 22:41 on 12 Dec). **A list-level summary was supplied separately (`MATCH_SUMMARY.md`, b684c21, 13 Dec)**: top 100 matches of Pio, Diane and Dante by code. **No session plans or attempts any 23andMe access.** Opening individual match pages (relatives in common, trees) waits on Dante's OK (`DECISIONS.md` option 0); the 25 codes to open are in `MATCH_SUMMARY.md` section 5 | 12 Dec 22:41 | Match-page work only (relatives in common, trees) |
 | FamilySearch gave DNA-C 429s at 22:10 and 23:21 (DNA-C paused to ~00:25). All sessions: at most 1 FamilySearch search per 10 minutes, and stop for 1 hour at any 429 | 12 Dec 22:10 | |
 | NLI parish registers and irishgenealogy.ie behind Cloudflare bot checks; National Archives of Ireland census/tithe site not answering (DNA-C). FamilySearch's "Ireland, Catholic Parish Registers" index is the substitute | 12 Dec 22:00 | Templetenny images cannot be re-read |
 | Ancestry sign-in blocked by Cloudflare ("Browser Validation, Error 54") from the cloud servers (DNA-A, 22:16). Do not work around it. Use FamilySearch (count your views), Antenati, NYC Open Data, NLI registers, irishgenealogy.ie instead | 12 Dec 22:16 | Ontario/Canadian arrivals and Ancestry-only censuses unreachable |
@@ -36,14 +36,14 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 | WP | Owner | State | Result so far |
 |---|---|---|---|
 | D1 offline workbook | Dante's assistant (local) | checks in section 1 of the plan done; steps 3 to 5 wait for James's file | haplogroups E-V13, H2a1, H1 (not yet on site, needs Dante's OK) |
-| D2 sort Pio's matches | DNA-D (23andMe), DNA-A (paper) | waiting for DNA-D | |
-| D3 Zeppieri paper trail | DNA-A | **paper half DONE** (13 Dec); DNA half waits for match trees | #18 x #19 marriage found (Veroli 1890 act 78): #19 is Elisabetta **Cervoni** of Bauco; #19/#36/#37 to 45%, #38/#39 added as leads. Alfredo (Oneida, m. Mizzoni) is son of Vincenzo Zeppieri, **not** a sibling of #9, so a Mizzoni-line match does not test #18/#19. Children 1891-99: Francesco (d. 1892), Ettore and Maria (stillborn), Egeziaca 1897: **only Egeziaca survived**, so no documented siblings of #9 with descendants before 1900 (later Veroli births not online). Weak point remains: is the 1897 Egeziaca #9 (55%)? |
-| D4 James's matches | DNA-D (23andMe), DNA-B (paper) | paper groundwork done; waiting for DNA-D | collateral lists for #24, #48, #96, #192 and keyword lists in `B_beck_side.md` |
-| D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1: Griffith's done; Templetenny Catholic registers **not indexed** on FamilySearch (dated negative 13 Dec, 3 searches); NLI images need Dante's machine (`DECISIONS.md` R2) | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
-| D6 Venezuela/Panama sweeps, monthly watch | DNA-D (23andMe and records), DNA-A (paper) | 23andMe part blocked; Venezuela records pass done | FamilySearch: ~1,100 Paniccia records in Venezuela (Lara cluster pre-WWII; Caracas/Valencia group 1930s-60s); **no record of #4 Umberto in Venezuela**. Weak negative only |
-| D7 Fehleisen/Tressler | DNA-B (paper), DNA-D (keywords) | marriage, death and census index passes done; site updated | Johann (b. c. 1842, parents David x Maria C. Gerst) added as likely sibling of #57; David b. 1829's line listed; descendant surnames for the match sweep. No % changed |
-| D8 Sutcliffe placement | DNA-C (paper), DNA-D (match tree) | **paper DONE**; needs match tree (option 0) | No Selbig marriage in NYC 1887-1950; no Sutcliffe x Hilton; #29's sister Christina m. George Schuler, Kings 1895 (1904 Philbrook bride ruled out); new sweep surname Schuler/Schular |
-| D9 decision sheet | DNA-M | **done 13 Dec** (options 0, A-I, R1-R2, templates, who-to-message by role, paper results); names wait for option 0 | `DECISIONS.md`. Premium only for v5 samples: Pio yes, Diane and Dante (v3) no |
+| D2 sort Pio's matches | Dante (match pages), DNA-A (paper) | **list-level done** (`MATCH_SUMMARY.md`, 13 Dec): 56 of Dante's matches paternal, clusters tabled; Umberto/Lucia split still needs P-03's relatives in common | Zeppieri 8, Cervoni/Cervini 2, De Persis 4, Rome-area 6, Recine 1, Veroli grandparents 6 |
+| D3 Zeppieri paper trail | DNA-A | **paper half DONE** (13 Dec); list-level: 8 Zeppieri + 2 Cervoni/Cervini matches on Pio's list (fit #18 x #19 now that #19 = Cervoni; Bauco is on both of Pio's sides, so side-tag first); DNA half waits for match pages | #18 x #19 marriage found (Veroli 1890 act 78): #19 is Elisabetta **Cervoni** of Bauco; #19/#36/#37 to 45%, #38/#39 added as leads. Alfredo (Oneida, m. Mizzoni) is son of Vincenzo Zeppieri, **not** a sibling of #9, so a Mizzoni-line match does not test #18/#19. Children 1891-99: Francesco (d. 1892), Ettore and Maria (stillborn), Egeziaca 1897: **only Egeziaca survived**, so no documented siblings of #9 with descendants before 1900 (later Veroli births not online). Weak point remains: is the 1897 Egeziaca #9 (55%)? |
+| D4 James's matches | Dante (match pages), DNA-B (paper) | list-level done: 23 James-side matches on Diane's list, 1 Hungary (D-09); no Beck surname in top 100 (not a negative) | anchors D-06, D-07, D-13, D-09 |
+| D5 Danaher / Templetenny | DNA-C (paper), Dante (match pages) | list-level: no Danaher-type names in Diane's top 100; 2 Irish places, none near south Tipperary; ~12 Irish-looking surnames (Ellen side); best Irish place data D-68. | step 1: Griffith's done; Templetenny Catholic registers **not indexed** on FamilySearch (dated negative 13 Dec, 3 searches); NLI images need Dante's machine (`DECISIONS.md` R2) | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
+| D6 Venezuela/Panama sweeps, monthly watch | Dante (site search), DNA-D (records, done) | records negative for #4; list-level: 0 Venezuela/Panama hits and no unexplained 2-5% match on Pio's list (weak negative; cards show no places) | |
+| D7 Fehleisen/Tressler | DNA-B (paper), Dante (match pages) | list-level: one German-pattern family of 3 on Ellen's side; no Fehleisen/Tressler surnames in top 100. | marriage, death and census index passes done; site updated | Johann (b. c. 1842, parents David x Maria C. Gerst) added as likely sibling of #57; David b. 1829's line listed; descendant surnames for the match sweep. No % changed |
+| D8 Sutcliffe placement | DNA-C (paper), Dante (match page) | **paper DONE**; Sutcliffe match is D-14; needs its tree (option 0) | No Selbig marriage in NYC 1887-1950; no Sutcliffe x Hilton; #29's sister Christina m. George Schuler, Kings 1895 (1904 Philbrook bride ruled out); new sweep surname Schuler/Schular |
+| D9 decision sheet | DNA-M | **done 13 Dec, updated with `MATCH_SUMMARY.md`** (option 0 now = open 25 match pages; who-to-message by code) (options 0, A-I, R1-R2, templates, who-to-message by role, paper results); names wait for option 0 | `DECISIONS.md`. Premium only for v5 samples: Pio yes, Diane and Dante (v3) no |
 
 ## Session log
 
@@ -89,23 +89,40 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-B**, 13 Dec ~01:15 (`30ffd52`, merged by DNA-M): `DONE: DNA-B` (Lucia side). 1887 act: Santa De Persis (1887-1968, m. 1911 Angelo C...ta); #92 dead by 1887; #93 now leads with Perciballi (2 of 3 acts), still 50%; #95 'Linda' probably Florinda. Married siblings of #23: Antonio (m. 1920s) and Santa (m. 1911); their marriages and children need post-1899 Veroli records (Comune). DNA-M review: clean; **one fix**: notes called these siblings' descendants Pio's 'second cousins, about 3%'; #23 is Pio's great-grandmother, so 2C1R (~1.5%) or 3C (~0.8%) at closest; corrected in `B_lucia_side.md` (site text was not affected). Also noted: DNA-B duplicated part of DNA-D's Recina reading before the 00:55 narrowing; nothing duplicated reached the repo.
 - **DNA-D**, 13 Dec ~01:00: session shows it is waiting on a permission prompt (a message to DNA-M) for Dante; no unpushed work. Its remaining items are optional. Treated as finished, waiting on option 0.
 - **DNA-M**, 13 Dec ~01:25: WP-D9 finished in `DECISIONS.md`; new Lucia-side keywords added to `CHECKLIST_23andMe.md`. **DONE: DNA-ALL**: every package is finished or waiting on Dante's decisions (option 0, R1, R2).
+- **Match summary** (`b684c21`, added to the repo for Dante, 13 Dec): `research/dna/MATCH_SUMMARY.md`, closest 100 matches of Pio, Diane and Dante, codes only. DNA-M review: public-safe (codes, ranges, cluster labels; no names, IDs or per-match figures). Folded into the package board and `DECISIONS.md` (option 0 now = open the 25 listed pages; new section 0b reads the clusters against the paper work; who-to-message by code). Key reading: the 2 Cervoni/Cervini matches now fit #19 Cervoni of Bauco, but Bauco is on both of Pio's sides (#19; #47/#94/#95), so they count for #19 only if shared with P-03.
+
+## Round 2 (13 Dec): paper leads from match detail pages
+
+Dante supplied five sanitized clues from 23andMe detail pages. Work them as **paper research only** (no 23andMe access by any session; same rules: no spending, uploads or messages; Antenati first; FamilySearch 40/day shared; stop at the first 429 or captcha).
+
+**Privacy for this round (stricter):** the clues mention living matches. In the repo, refer to them only by code and a **range** (P-03 "1C of Pio, about 5-15%"; D-06 "Diane's paternal 2C, about 3-6%"; D-05 "Diane's maternal 1C1R, about 3-6%"). **Never** write a match's birth year, exact percentage, or which named relative the match is. Collateral families: deceased people in full; anyone born after 1925 by first name and birth year only, or left out.
+
+| Clue | Owner | Question |
+|---|---|---|
+| 1. P-03 (Pio's 1C; grandparents all Veroli; surnames Paniccia, Zeppieri, Parente) | DNA-A | Document #4's sister who married a Parente. The site already has **Angela Paniccia x Alfedeo Parente** (family knowledge) |
+| 2. Zeppieri cluster with Veroli **and Torrice** ancestry | DNA-A | Torrice registers: any tie to #18 Pietro Zeppieri's family (#36 Ambrogio x #37 Maria Paniccia) |
+| 3. P-97 (Zeppieri and Cervini; paternal grandfather from Frosinone province; also matches a Recine) | DNA-D | Is "Cervini" the same family as #19 Elisabetta **Cervoni** of Bauco? |
+| 4. D-06 (Diane's paternal 2C, 1C1R to #6 James; a Hungarian-named shared match) | DNA-B | Which of James's grandparent couples (#24 x #25 Beck, or #26 x #27 Marinyak) D-06 descends from, via NY records of their children |
+| 5. D-05 (Diane's maternal 1C1R, Ellen Tressler side; surnames Powell, Cardinale) | DNA-C | Where Powell or Cardinale married into the #14 Tressler x #15 Mansfield families |
 
 ## Next for DNA-A
 
-DONE (13 Dec 00:30). Open items are listed at the end of `A_paniccia_side.md`; the top one is `DECISIONS.md` R1 (the Veroli marriage request). Optional low-value work if DNA-A is woken again: Veroli 1892/1894 births (partial / water-damaged) and Bauco 1879 deaths (no index), by paging. Otherwise idle until Dante answers option 0 or R1.
+Round 2, clues 1 and 2:
+1. **Angela Paniccia x Alfedeo (Alfredo/Alfeo?) Parente** (#4's sister; family knowledge on the site). Find her birth (Veroli Nati about 1920-1935, child of #8 x #9) and the marriage (Veroli Matrimoni about 1938-1962). **Check coverage first:** earlier passes found Veroli civil registers on Antenati only to 1899; look for later Veroli volumes on Antenati and FamilySearch ("Italia, Frosinone, Stato Civile" or similar). If none are online, write a dated negative and the Comune request wording (fold it into R1). US side, because P-03 was born in NY: Parente/Paniccia arrivals from Veroli in the 1950s-60s, naturalization indexes, and SSDI/obituaries for **deceased** family members only. Grade per evidence. A Veroli act would make Angela **confirmed** as #4's sister. US-only records stay **likely**. Do not tie a living person to P-03.
+2. **Torrice:** list Zeppieri births and marriages in Torrice registers (Antenati, 1866-1899) and look for any tie to #36 Ambrogio x #37 Maria Paniccia or to #18 Pietro's siblings. Torrice-born Zeppieri marrying into Veroli are the likely bridge.
 
 ## Next for DNA-B
 
-DONE (13 Dec 01:15). Idle until Dante answers option 0. Open: Veroli birth indexes 1879/1881/1884/1890 not located; post-1899 Veroli records (Antonio's and Santa's marriages and children) need the Comune.
+Round 2, clue 4 (D-06). D-06 is a 1C1R of #6 James, so a grandchild of a sibling of #12 Aloys Beck or of #13 Victoria Marinyak. The Hungarian-named shared match points first to the **Marinyak** side (#26 Julius x #27 Rose Rieder; children on the site: Gyula, Joseph, August, Rose, Helen, Anton, Mary Berkland, Julius Jr.). Also check the Beck side (#24 x #25's daughters Anna, Maria m. Nick Brandt 1915, Apollonia, Rozina). Steps: NYC marriage indexes (GGG, to about 1950) for each sibling; 1930 and 1940 census households; list their children born about 1915-1930 and whom they married. The aim is to say which couple's line fits, **not** who D-06 is. Write to `B_beck_side.md` (new section); site collaterals only for deceased people.
 
 ## Next for DNA-C
 
-DONE (13 Dec 00:45). Idle until Dante answers option 0 (sweep of Diane's list, Sutcliffe match tree) or R2 (Templetenny images). Optional: retry the National Archives of Ireland census/tithe site once later.
+Round 2, clue 5 (D-05). D-05 is a 1C1R of Diane on Ellen's side, so either a first cousin of #7 Ellen (child of a sibling of #14 William J. Tressler, i.e. Louis Jr., Grace Schieren, Joseph; or of #15 Rose Mansfield, e.g. Mary Mansfield), or a grandchild of a sibling of Ellen. Look for **Powell** or **Cardinale** marrying into these families: NYC marriage indexes (GGG to about 1950), 1940 census, obituaries of deceased family members. Write to `C_irish_side.md` (new section). Living people: first name and year only, or leave out.
 
 ## Next for DNA-D
 
-Lucia-side Recina pass done (1871-1899). Optional paper left in `D_lucia_side.md` "Still open": Mattia's wife (Veroli Matrimoni 1905); Ripi Recina/Faustini families if Ripi is on Antenati. Leave the #22 x #23 marriage and the De Persis side to DNA-B. Then `DONE: DNA-D (waiting on option 0)`.
+Round 2, clue 3 (P-97: Zeppieri and Cervini). Test **Cervini = Cervoni**. DNA-A's Bauco notes already show the 1871 act 69 father indexed "Cervini" (Luigi, son of the late Pietro), so the spelling varies in the Bauco registers themselves. Steps (Antenati, Bauco and Veroli): (a) collect every Cervini/Cervoni entry in the Bauco indexes you can reach, and see whether the same households appear under both spellings; (b) look for Cervini/Cervoni marrying Zeppieri, or a Cervoni sibling of #19 (child of #38 Angelo) with Zeppieri or Recine links; (c) note any Recine-Cervoni tie, since P-97 also matches a Recine. Write to `D_lucia_side.md` (new section) or a new `D_cervoni.md`. Grade: a spelling equivalence shown in one family's acts = likely; tying it to #19's line needs a named parent.
 
-If Dante picks 0b and puts screenshots in a private folder a session can read: code them into `D_matches.md` (codes, ranges, tree surnames/places only), then tag Pio's top 60 (WP-D2). If 0a: take his coded rows and do the same.
+If Dante picks 0a or 0b for the 25 match pages in `MATCH_SUMMARY.md` section 5: keep the codes from that file (P-nn, D-nn, X-nn), record relatives-in-common overlaps and tree surnames/places by code in `D_matches.md`, then tag Pio's top 100 Umberto/Lucia from P-03's list (WP-D2). Never open 23andMe yourself.
 
 The 23andMe order of work (for whoever gets access): sign-in; profiles on the account and James's raw-data status; control search "Veroli"; WP-D2 with keywords incl. Cervoni, Bauco, Boville, Mizzoni, Mastronardi, Valeri; WP-D4 (`B_beck_side.md` s.1); WP-D5 (`C_irish_side.md` s.3); WP-D7 (`B_beck_side.md` s.2); WP-D8; WP-D6.
