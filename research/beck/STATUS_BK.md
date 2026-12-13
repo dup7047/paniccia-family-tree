@@ -66,6 +66,8 @@ Home-village candidates for a Hodschag Beck line (Hacker, BK1): **Niederschopfhe
 
 ## Needs Dante (so far)
 
+- *Mein Heimatland* 16 (1929), Heft 5-6, Josef Schäfer, 'Bei den badischen Alemannen in Hodschag' parts I-II (pp. 145-152, 198-203): probably the Hodschag settler origins behind Hacker's Beck entries. Only if no free digital copy is found (library or interlibrary copy).
+
 Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (canonical visitations / status animarum of Gajdobra and Hódság, 1765-1800); Historical Archive Sombor (Gajdobra conscriptions 1765-1800); a lookup of the Hodschag OSB at the FamilySearch Library (943 B4do ser. B v. 9).
 
 
@@ -90,6 +92,7 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 ## Log
 
 - **BK2**, 13 Dec 14:25 (`7032574`, `feb2490`, on branch `claude/dna-b-beck-side-f81im5`, merged by BKM): `BK2_origin_and_thoma.md`. No pre-1826 Hodschag books on FamilySearch; Apatin family book (Schuy 2006, family 5729 for Hehn) print-only; Wilhelm-Kallbrunner (DGS 8005635) locked to FamilySearch Centers; Hofkammerarchiv Batschka card file online but **A-B cards missing** (no Beck card); Hehn cards narrowed to images 3050-3150 of DGS 8016405. No parents added for #386/#387. BKM review: accurate, honest, site data unchanged (re-serialised only). **Over the FamilySearch cap: about 36 views by BK2 today; total about 57.** All sessions stop FamilySearch until 14 Dec.
+- **BK1**, 13 Dec (`e51206a`): Hacker's source 'Schäfer (LV 101)' = Josef Schäfer, 'Bei den badischen Alemannen in Hodschag', *Mein Heimatland* 16 (1929), 4 parts; only part III online (archive.org; no Beck). Parts I-II (history, probably the settler origins) needed. Clean. **Note for BK1:** BK2 found regionalia.blb-karlsruhe.de (Badische Landesbibliothek) behind Anubis on 13 Dec; try Freiburg UB or other libraries first, and do not bypass. If no free copy exists, it is a 'NEEDS DANTE' interlibrary item.
 - **BK1**, 13 Dec (`ac33252`): FS full-text "Beck Hodschag" and Antonius Beck marriages in Baden 1720-52 negative (none at Niederschopfheim); FamilySearch paused; Niederschopfheim baptism film queued for 14 Dec. Clean.
 - **BK1**, 13 Dec 14:26 (`b16b896`): Freiburg couple Joannes Beck x Catharina Mundenast ruled out as the Hodschag Johann x Katharina (still in Freiburg 1766). Clean. 2 FamilySearch views, made before the stop.
 - **BK1**, 13 Dec ~14:30 (`50a4e45`): Hacker Rheinpfalz/Saar volume read: Beck emigrants to Hungary there are 1784 or later (too late); Niclas Beck to Apatin 1765 the only earlier one. Clean.
