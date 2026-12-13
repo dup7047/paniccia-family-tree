@@ -138,3 +138,24 @@ Unchanged: still a lead only (about 15–20% per candidate). The decisive free s
 
 ### Status
 No change to #192's parentage grades beyond the already-recorded weakening of the Niederschopfheim/Anton lead.
+
+## DONE (Dec 13, 2026 10:03 AM ET): BK1 free routes exhausted (FS views since Dante's no-FS order: 0)
+
+| Route (Dante's list) | Result |
+|---|---|
+| Matricula/LABW Niederschopfheim | Registers from 1806/1810, too late for a 1750s emigrant. LABW finding aids are unreachable from this network. |
+| Bayer 1999, *Die Ortenau* 79, pp. 439–444 | Read in full: 17th century only, no Beck. |
+| Thennenbach/Emmendingen sources | No free source names the Thennenbach Beck beyond Hacker no. 499. Web, archive.org full-text and BLB searches came up empty. |
+| Online OFBs (Hodschag, Gajdobra, Filipovo) | Anubis-gated; not bypassed. Hodschag/Gajdobra facts are already in via Falzboden. |
+| DVHH/Donauschwaben lists | Nothing (earlier pass). |
+| *Mein Heimatland* 1929, parts I–II | Not online free; only reviews found. Part III read earlier: no Beck. |
+| Extra: Finkbeiner 2004 | Ortenau→Hodschag list read: no Beck. |
+| Extra: Lotz 1929 colonist list | Identified; not online. |
+
+**Conclusion for #192:**
+- His parents remain unproven.
+- The three candidates stand at lead level: Johann × Katharina; the widower Josef (c.1721–1797); and Anton (Niederschopfheim, now weaker).
+- Remaining routes all cost money or need a visit:
+  - the Hodschag OSB (Harjung/Reimann 1976; about EUR 30, or the FamilySearch Library 943 B4do ser. B v. 9);
+  - Lotz 1929, pp. 29–87;
+  - FamilySearch, once Dante lifts the no-FS order.
