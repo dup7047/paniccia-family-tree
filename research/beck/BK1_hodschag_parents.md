@@ -365,3 +365,4 @@ Ellis Island index via the JewishGen gold engine (plain HTML). "Marinyak" gives 
   - Pek (156 rows): only Stjepan Pek, "Novimroff", 1907.
   - Peck: first 200 of 1,942 rows, no hit.
   - So no Futog-residence arrival found for any Beck sister. They may have been indexed under a misread surname or a married name.
+  - Peck completed by first name (Anna 27, Rosa 5, Maria 10, Mari 18, Jakob 1 rows; no Rosina/Rozina/Apol(l)onia/Aloys/Alajos/Jakab): **no Hungarian/Futog residence**. The Beck/Bek/Pek/Peck arrival search for the family is now complete for 1900–24.
