@@ -190,3 +190,23 @@ All rows were added to the audit table in `STATUS_BK.md`. In short:
 - **Not found:** no Apatin "Heimatbuch" under that title.
 - **Blocked:** Rick Heli's site (Cloudflare / mod_security), UB Freiburg (503), BLB (proof-of-work).
 - **Net:** no free online source names a home village for the Hodschag or Gajdobra Becks beyond Hacker's Schäfer-based entries 499/500 (Thennenbach and Niederschopfheim, no first names).
+
+## 8. Dietingen marriages 1740-44 and the 1762 donor list (Matricula M 0219 B 003, images 79-81 and 99-100; 13 Dec, evening)
+
+- **Marriages** (fol. 134-135, "Nomina eorum ... ab Anno 1740"):
+  - no. 2, 13 Nov 1740: "Juvenis Thomas Beck cum ... virgine Francisca Kneippin, utrique ex Dietingen". Clearly Beck.
+  - no. 6, 20 Jul 1741: "Juvenis Joannes **Brtsch** [= Bertsch] cum ... virgine Rosa Banholzerin, ambo ex pago Dietingen". Same hand and register as no. 2, and the surname is written with the Bertsch ending, not Beck.
+  - no. 20, 25 Nov 1743: "Laurentius Beck cum ... Legarde Mayerin".
+  - no. 23, 7 Mar 1744: "Mathaeus **Brtsch** cum ... virgine Maria Bentzin ex Isslingen ... ambo post copulationem migrarunt in Hungariam". This early emigrant couple is Bertsch, not Beck.
+- **What this means for the Ulm groom (5g-5h):**
+  - The 1743 baptism of Josephus (with the 1769 certificate note) writes the father as "Joannes Beck".
+  - But the parents' own 1741 marriage writes him as "Joannes Brtsch".
+  - So the family's surname is **uncertain, Beck or Bertsch**. The Ulm "Josephus Beck" probably took his name from the certificate.
+  - Either way he cannot be #192's father (married 1769). The Dietingen line stays about 3% or lower as #192's parental line.
+- **1762 donor list** for the Stations of the Cross (images 79-81, fol. 99-101): donors by household. It includes "Joannes Brtsch Baur mit den Seinig", "Jacob Brtsch Taglöhner", "Thomas Beck[h]" and "Lorentz Be[ck/rtsch] cum suis". It is a donor list, not a census, so it does not show who emigrated.
+- **Other routes this evening:**
+  - Hungaricana library full text: 403 (site reachable, library blocked). Stopped.
+  - GEDBAS: Anubis. Stopped.
+  - digital.seavc.rs portal: no Odžaci or Gajdobra books. Its Palanka books are Lutheran from 1895, and Futog was already used.
+  - Search-engine snippets of the OFB pages: nothing.
+- **FamilySearch:** 0 views (Dante's pause still in force).
