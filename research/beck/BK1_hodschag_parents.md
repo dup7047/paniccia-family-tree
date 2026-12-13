@@ -193,3 +193,13 @@ Real hits, all read:
 **Result: no *Die Ortenau* article from 1910–2015 names a Beck emigrant to Hodschag or the Batschka.**
 
 *Schau-ins-Land* (Breisgau; terms Hodschag, Tennenbach, Ungarn, Batschka) is being swept now with the same method.
+
+### *Schau-ins-Land* sweep, progress (Dec 13, 2026 11:04 AM ET)
+- 1873–1887 done for Hodschag, Tennenbach, Ungarn and Batschka.
+- Every query returns only the 2 baseline pages, so no hits so far.
+- Caveat: UB Freiburg is currently returning 503s, even on a control query ("Freiburg"). The search's validity for these early volumes will be re-tested once the server recovers. OCR is present (checked p. 50 of the 1880 volume).
+- The sweep continues at about 1 request per 5 s, with retries.
+
+Remaining open free routes for BK1:
+- this sweep;
+- Google Books snippets (quota resets tomorrow).
