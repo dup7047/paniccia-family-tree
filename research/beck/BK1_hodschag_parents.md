@@ -359,3 +359,9 @@ Ellis Island index via the JewishGen gold engine (plain HTML). "Marinyak" gives 
   - **Fulton History** (fultonhistory.com / fultonsearch.org): no response from this network.
   - The JewishGen gold engine covers Ellis Island 1892–1924 only. `arrivalPort=castlefree` does not switch to Castle Garden (tested on Fehleisen/Tressler).
   - **Brooklyn Newsstand** (bklyn.newspapers.com, Brooklyn Daily Eagle): 403 + captcha challenge. Stopped.
+- For DNA-B's open Beck-sister items (Anna b. 1889, Rozina b. 1896; Maria's arrival): Ellis index 1900–24, residence filtered for Futog/Újvidék/Neusatz/Novi/Bács/Batschka/Jugoslavia:
+  - Beck with Anna/Rosina/Rozina/Maria/Mari/Apollonia (first 150 rows each): no hit.
+  - Bek (212 rows): only Stevan and Toma Bek of Bajmok, 1921.
+  - Pek (156 rows): only Stjepan Pek, "Novimroff", 1907.
+  - Peck: first 200 of 1,942 rows, no hit.
+  - So no Futog-residence arrival found for any Beck sister. They may have been indexed under a misread surname or a married name.
