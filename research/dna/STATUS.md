@@ -91,21 +91,37 @@ Last updated: 13 Dec 2026, after b684c21 (server clock). Earlier DNA-M times in 
 - **DNA-M**, 13 Dec ~01:25: WP-D9 finished in `DECISIONS.md`; new Lucia-side keywords added to `CHECKLIST_23andMe.md`. **DONE: DNA-ALL**: every package is finished or waiting on Dante's decisions (option 0, R1, R2).
 - **Match summary** (`b684c21`, added to the repo for Dante, 13 Dec): `research/dna/MATCH_SUMMARY.md`, closest 100 matches of Pio, Diane and Dante, codes only. DNA-M review: public-safe (codes, ranges, cluster labels; no names, IDs or per-match figures). Folded into the package board and `DECISIONS.md` (option 0 now = open the 25 listed pages; new section 0b reads the clusters against the paper work; who-to-message by code). Key reading: the 2 Cervoni/Cervini matches now fit #19 Cervoni of Bauco, but Bauco is on both of Pio's sides (#19; #47/#94/#95), so they count for #19 only if shared with P-03.
 
+## Round 2 (13 Dec): paper leads from match detail pages
+
+Dante supplied five sanitized clues from 23andMe detail pages. Work them as **paper research only** (no 23andMe access by any session; same rules: no spending, uploads or messages; Antenati first; FamilySearch 40/day shared; stop at the first 429 or captcha).
+
+**Privacy for this round (stricter):** the clues mention living matches. In the repo, refer to them only by code and a **range** (P-03 "1C of Pio, about 5-15%"; D-06 "Diane's paternal 2C, about 3-6%"; D-05 "Diane's maternal 1C1R, about 3-6%"). **Never** write a match's birth year, exact percentage, or which named relative the match is. Collateral families: deceased people in full; anyone born after 1925 by first name and birth year only, or left out.
+
+| Clue | Owner | Question |
+|---|---|---|
+| 1. P-03 (Pio's 1C; grandparents all Veroli; surnames Paniccia, Zeppieri, Parente) | DNA-A | Document #4's sister who married a Parente. The site already has **Angela Paniccia x Alfedeo Parente** (family knowledge) |
+| 2. Zeppieri cluster with Veroli **and Torrice** ancestry | DNA-A | Torrice registers: any tie to #18 Pietro Zeppieri's family (#36 Ambrogio x #37 Maria Paniccia) |
+| 3. P-97 (Zeppieri and Cervini; paternal grandfather from Frosinone province; also matches a Recine) | DNA-D | Is "Cervini" the same family as #19 Elisabetta **Cervoni** of Bauco? |
+| 4. D-06 (Diane's paternal 2C, 1C1R to #6 James; a Hungarian-named shared match) | DNA-B | Which of James's grandparent couples (#24 x #25 Beck, or #26 x #27 Marinyak) D-06 descends from, via NY records of their children |
+| 5. D-05 (Diane's maternal 1C1R, Ellen Tressler side; surnames Powell, Cardinale) | DNA-C | Where Powell or Cardinale married into the #14 Tressler x #15 Mansfield families |
+
 ## Next for DNA-A
 
-DONE (13 Dec 00:30). Open items are listed at the end of `A_paniccia_side.md`; the top one is `DECISIONS.md` R1 (the Veroli marriage request). Optional low-value work if DNA-A is woken again: Veroli 1892/1894 births (partial / water-damaged) and Bauco 1879 deaths (no index), by paging. Otherwise idle until Dante answers option 0 or R1.
+Round 2, clues 1 and 2:
+1. **Angela Paniccia x Alfedeo (Alfredo/Alfeo?) Parente** (#4's sister; family knowledge on the site). Find her birth (Veroli Nati about 1920-1935, child of #8 x #9) and the marriage (Veroli Matrimoni about 1938-1962). **Check coverage first:** earlier passes found Veroli civil registers on Antenati only to 1899; look for later Veroli volumes on Antenati and FamilySearch ("Italia, Frosinone, Stato Civile" or similar). If none are online, write a dated negative and the Comune request wording (fold it into R1). US side, because P-03 was born in NY: Parente/Paniccia arrivals from Veroli in the 1950s-60s, naturalization indexes, and SSDI/obituaries for **deceased** family members only. Grade per evidence. A Veroli act would make Angela **confirmed** as #4's sister. US-only records stay **likely**. Do not tie a living person to P-03.
+2. **Torrice:** list Zeppieri births and marriages in Torrice registers (Antenati, 1866-1899) and look for any tie to #36 Ambrogio x #37 Maria Paniccia or to #18 Pietro's siblings. Torrice-born Zeppieri marrying into Veroli are the likely bridge.
 
 ## Next for DNA-B
 
-DONE (13 Dec 01:15). Idle until Dante answers option 0. Open: Veroli birth indexes 1879/1881/1884/1890 not located; post-1899 Veroli records (Antonio's and Santa's marriages and children) need the Comune.
+Round 2, clue 4 (D-06). D-06 is a 1C1R of #6 James, so a grandchild of a sibling of #12 Aloys Beck or of #13 Victoria Marinyak. The Hungarian-named shared match points first to the **Marinyak** side (#26 Julius x #27 Rose Rieder; children on the site: Gyula, Joseph, August, Rose, Helen, Anton, Mary Berkland, Julius Jr.). Also check the Beck side (#24 x #25's daughters Anna, Maria m. Nick Brandt 1915, Apollonia, Rozina). Steps: NYC marriage indexes (GGG, to about 1950) for each sibling; 1930 and 1940 census households; list their children born about 1915-1930 and whom they married. The aim is to say which couple's line fits, **not** who D-06 is. Write to `B_beck_side.md` (new section); site collaterals only for deceased people.
 
 ## Next for DNA-C
 
-DONE (13 Dec 00:45). Idle until Dante answers option 0 (sweep of Diane's list, Sutcliffe match tree) or R2 (Templetenny images). Optional: retry the National Archives of Ireland census/tithe site once later.
+Round 2, clue 5 (D-05). D-05 is a 1C1R of Diane on Ellen's side, so either a first cousin of #7 Ellen (child of a sibling of #14 William J. Tressler, i.e. Louis Jr., Grace Schieren, Joseph; or of #15 Rose Mansfield, e.g. Mary Mansfield), or a grandchild of a sibling of Ellen. Look for **Powell** or **Cardinale** marrying into these families: NYC marriage indexes (GGG to about 1950), 1940 census, obituaries of deceased family members. Write to `C_irish_side.md` (new section). Living people: first name and year only, or leave out.
 
 ## Next for DNA-D
 
-Lucia-side Recina pass done (1871-1899). Optional paper left in `D_lucia_side.md` "Still open": Mattia's wife (Veroli Matrimoni 1905); Ripi Recina/Faustini families if Ripi is on Antenati. Leave the #22 x #23 marriage and the De Persis side to DNA-B. Then `DONE: DNA-D (waiting on option 0)`.
+Round 2, clue 3 (P-97: Zeppieri and Cervini). Test **Cervini = Cervoni**. DNA-A's Bauco notes already show the 1871 act 69 father indexed "Cervini" (Luigi, son of the late Pietro), so the spelling varies in the Bauco registers themselves. Steps (Antenati, Bauco and Veroli): (a) collect every Cervini/Cervoni entry in the Bauco indexes you can reach, and see whether the same households appear under both spellings; (b) look for Cervini/Cervoni marrying Zeppieri, or a Cervoni sibling of #19 (child of #38 Angelo) with Zeppieri or Recine links; (c) note any Recine-Cervoni tie, since P-97 also matches a Recine. Write to `D_lucia_side.md` (new section) or a new `D_cervoni.md`. Grade: a spelling equivalence shown in one family's acts = likely; tying it to #19's line needs a named parent.
 
 If Dante picks 0a or 0b for the 25 match pages in `MATCH_SUMMARY.md` section 5: keep the codes from that file (P-nn, D-nn, X-nn), record relatives-in-common overlaps and tree surnames/places by code in `D_matches.md`, then tag Pio's top 100 Umberto/Lucia from P-03's list (WP-D2). Never open 23andMe yourself.
 
