@@ -11,7 +11,7 @@ Last updated: 13 Dec 2026, 23:37 UTC. **Current plan: `FABLE_beck_origin_plan_v2
 | S3 | One more free loan of Hacker's Baden volume: key for 'Fkb' and '1749/52'; every Niederschopfheim, Tennenbach and Kiechlinsbergen entry and destinations; nos. 503 and 505 in full | BK1 (after S2) | not started | | |
 | S4 | Digital libraries not yet tried (one request each): DiFMOE, Martin-Opitz-Bibliothek, Matica srpska, Badische Heimat archive, ÖNB, for Lotz 1929/1964, Schäfer I-II, Wilhelm-Kallbrunner, Hacker SE Black Forest volume | BK2 | not started | | |
 | S5 | Finding aids only: Kalocsa (visitations, status animarum Hódság/Gajdobra 1762-1800, 1799 dispensations); MNL E 125 colonisation files; Austrian State Archives 1763 Hodschag conscription | BK2 (after S4) | not started | | |
-| S6 | FamilySearch catalog, **at most 4 catalog views, no films**: Odžaci/Hodschag/Gajdobra under Serbia/Yugoslavia; Deutsches Ausland-Institut copies | FSBK | not started | | |
+| S6 | FamilySearch catalog, **at most 4 catalog views, no films**: Odžaci/Hodschag/Gajdobra under Serbia/Yugoslavia; Deutsches Ausland-Institut copies | FSBK | in progress | eaf565b (start) | tally file created; 23 image + 4 catalog views left |
 | S7 | 14 Dec carry-over, one try each: Google Books, Hungaricana, Landesarchiv BW, DVHH; add 'Mergler Hodschag' and 'Beck Niederschopfheim 1749' | BK2 (Google Books part was BK1's; now BK2 per Dante's assignment) | not started (14 Dec) | | |
 | S8 | When James's raw file arrives (about 9 Jan): Y branch below I-M438 offline; public FTDNA Beck project table | BK2 | blocked (file not yet delivered) | | |
 
@@ -22,7 +22,7 @@ Last updated: 13 Dec 2026, 23:37 UTC. **Current plan: `FABLE_beck_origin_plan_v2
 ## FamilySearch (FSBK only)
 
 - **Only FSBK** may use FamilySearch. Budget through 14 Dec: **23 more image views** (FSBK used 2/25 on 13 Dec) plus **4 catalog views for S6**. Only the images a step needs.
-- FSBK keeps a running tally in **`research/beck/FSBK_FS_TALLY.md`** (not yet created; FSBK creates it before its first view) and in every commit message.
+- FSBK keeps a running tally in **`research/beck/FSBK_FS_TALLY.md`** (created by FSBK in eaf565b, 23:37 UTC 13 Dec; 2/25 image views used, 23 left; catalog 0/4) and in every commit message.
 - BK1, BK2 and BKM use no FamilySearch.
 
 | FSBK commit | Catalog views (S6, max 4) | Image views (max 23 more) | Note |
