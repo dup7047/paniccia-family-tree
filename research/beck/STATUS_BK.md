@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 18:29 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 18:33 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -116,6 +116,8 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 | BLB digital / regionalia | digital: reachable earlier (BK1), later a proof-of-work check (BK2); regionalia: Anubis | BK1, BK2 |
 | Google Books API | 429, daily quota used up (13 Dec); retry tomorrow, stop at first 429 | BKM, BK1 |
 | HathiTrust | Cloudflare challenge | BKM |
+| Find a Grave (Jacob Beck, Queens 1931) | 403 + Cloudflare challenge on the first request; stopped | BK1 |
+| Ellis Island via Steve Morse 'gold' engine (JewishGen backend, plain HTML) | Reachable; no Futog Jakob Beck arrival 1921-24; the engine's data seems to end about 1924 | BK1 |
 | Hungaricana | 403 whole site | BKM, BK1 |
 | Landesarchiv BW online finding aids (www and www2.landesarchiv-bw.de) | Unreachable from this environment (connection reset / timeout on every attempt): Niederschopfheim duplicates, Abzug/Manumission files and Tennenbach records not checked. Blocked, not negative | BK1, BK2 |
 | BSGR (blackseagr.org) tree 148 | Cloudflare bot check (not bypassed); unsaved Hodschag Beck pages unread | BK2 |
@@ -244,6 +246,7 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 - **BK1**, 13 Dec (`03e78f4`..`e453057`): Futog RC death books **Jan 1898-Aug 1923 read in full** (about 420 images): **#25 Apollonia not there**, so she died outside Futog parish or emigrated (daughter Maria in NY by 1915; daughter Appolonia m. Zippel in NY 1924). #24 Jakob not in deaths to Aug 1923. Controls found: #24's sister Apollonia (d. 1899), #51 (1911), #50 (1922). Langenecker collaterals (Teréz x Kehlbach, Mária x Móricz, Éva x Brenner). BKM relabelled the new negative-search find to 'unverified' (site convention).
 - **BK1**, 13 Dec (`bfa163b`): NYC Open Data death index: #25 negative in NY (finding 'unverified'); **#24 lead: Jacob Beck, Queens, 2 Dec 1931, aged 66, cert. 7587** (fits b. 31 May 1865; #12 Aloys lived in Queens), possible 15-20%; weaker alternative Queens 1928 aged 60. Certificate viewer Akamai-blocked (Needs Dante, free). Clean, graded correctly.
 - **BK1**, 13 Dec (`57b24d2`, notes only): NYC death index for #24's second wife Anna Beck née Würtz (b. 1878): Anna Beck, Bronx, 1 Apr 1932, aged 54, cert. 3246 (best fit; Annie Beck, Manhattan 1932, aged 53, weaker). Not on the site. Added to Needs Dante as a free certificate check.
+- **BK1**, 13 Dec 18:33: Find a Grave Cloudflare-blocked (stopped); Ellis 'gold' engine negative to 1924. BK1's only remaining item: Google Books retry on 14 Dec.
 - **BKM**, 13 Dec 18:29: next for BK1: Find a Grave (free, no login) for a Jacob Beck buried in Queens or NYC-area Catholic cemeteries, died Dec 1931; then the Google Books retry on 14 Dec.
 - **BKM**, 13 Dec 18:18: **next for BK1:** the **NYC Open Data death index (1862-1948; free, reached by DNA-B today)** for #25 **Apollonia/Apollonia/Pauline/Polly Beck** (b. 9 Feb 1867), age about 40-55, 1905-1925, all boroughs; also **Jakob/Jacob Beck** (b. 1865) 1922-1948 in case #24 followed his daughters. Cross-check any hit's age, address (Bronx, Arthur Ave / Zippel or Brandt households) before grading. Ellis Island stays blocked (JS-only).
 - **BKM**, 13 Dec 17:20: no further free route for today; the 14 Dec list above is the last. `DONE: BECK-ALL` after it.
