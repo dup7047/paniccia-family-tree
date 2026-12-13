@@ -37,4 +37,35 @@ Method: each year's annual index (at the end of the volume) was read for R entri
 | 1885 | Reg. 296 cont., p. 32 ("Recine Stefano di Gio.") | 363 | **Stefano** (index only) | father Giovanni (index); same as the conscription-roll son | act not read | brother of #22 |
 | 1887 | Reg. 301 suppl. 3, p. 129 ("Recina Vincenzo di Giovanni") | 414 | **Vincenzo** (index only) | father Giovanni (index); same as the conscription-roll son | act not read | brother of #22 |
 
-Note on #44's mother: 1876 act 355 and 1880 act 9 both name her, as "Aurelia C?rsini" and "Aurelia F?rsini". The first letter is unclear in both, so read it as **Corsini or Forsini**, with Ripi as Giovanni's birthplace.
+| 1890 | Reg. 305 suppl. 2 cont., p. 169 ("Recina Enrico di Giovanni") | 421 | **Enrico** (second of the name; index only) | father Giovanni (index) | act not read | brother of #22 |
+| 1895 | Reg. 313 suppl. 2, p. 172 | 145 (Reg. 312, p. 99) | **Giuseppe**, b. Mar 1895, Li Zoppi | Giovanni Recina, "son of the late Stefano Recina and **Aurelia Faustini**"; Lucia Sirizzotti, his wife, daughter of Giovanni and the late Angela Marcocci | margin appears to record a death in Dec 1895 (not zoomed) | brother of #22, probably died as an infant |
+| 1895 | same | 303, 304 | twins Giuseppe and Nazzareno "di Luigi" | (already on site) | | children of #22 |
+| 1896 | Reg. 315 suppl. 2, p. 163 | 360 | Loreta | (already on site) | | child of #22 |
+
+**No Recina/Recine birth** in the indexes for 1872, 1874, 1882, 1883, 1886, 1888, 1891, 1892, 1893, 1897, 1898 or 1899 (each year's R section read; Recchia, Renzi and similar names skipped).
+**Not checked (no usable index online):** 1877 (the suppl. register has no index; the main Reg. 283 not tried), 1879 (Reg. 288 has no index at the end), 1881 and 1884 (only a fragment of about 20 pages is online), 1889 (no register online), 1894 (Reg. 311 has no index at the end). Children of #44 x #45 or of #22 x #23 born in those years would be missed.
+
+**#44's mother:** 1873 act 250 (read earlier) gave "Amelia Fantini(?)"; 1876 act 355 and 1880 act 9 read "Aurelia C?rsini" and "Aurelia F?rsini"; **1895 act 145 writes it clearly as "Aurelia Faustini".** Taken together: **#89 = Aurelia Faustini**, of Ripi.
+
+## Result
+
+**Children of #44 Giovanni Recina (b. Ripi c. 1838) x #45 Lucia Sirizzotti, all born at Li Zoppi, Veroli** (from the acts and indexes above, plus the conscription rolls already on the site):
+
+| Child | Born | Fate | Matters for DNA? |
+|---|---|---|---|
+| #22 Luigi | Oct 1871 | d. 1940; partner then wife of #23 Lucia De Persis | Pio's line |
+| Maria Domenica Antonia | 1873 | not traced | maybe |
+| Enrico | Jan 1875 | d. 1876 | no |
+| Egeziaca Settimia | Oct 1876 | d. Dec 1880 | no |
+| **Mattia Benedetto Antonio** | Feb 1878 | **married 24 Dec 1905** (spouse's name unclear) | **yes** |
+| **Pasqua Settimia** | Jan 1880 | **married Pietro Scaccia (son of Domenico), 21 May 1901** | **yes** |
+| Stefano | 1885 | conscription roll; fate not traced | maybe |
+| Vincenzo | 1887 | conscription roll; fate not traced | maybe |
+| Enrico (II) | 1890 | not traced | maybe |
+| Giuseppe | Mar 1895 | probably d. Dec 1895 | no |
+
+So #11 Angela's first cousins are the children of Mattia, Pasqua Settimia (Scaccia), and possibly Maria Domenica, Stefano, Vincenzo and Enrico (II). Their descendants would be Pio's 2nd cousins once removed or 3rd cousins: **close enough to match Pio at roughly 0.3 to 3%**. They would carry Recine/Recina, **Scaccia** and Sirizzotti ancestry and Veroli places (Li Zoppi, Sant'Angelo in Villa), **not Ripi**.
+
+**What this means for the match sweep:** Pio's Recine matches with **Ripi** grandparents cannot come from these Veroli households. They fit descendants of #88 Stefano Recina x #89 Aurelia Faustini's other children who stayed in Ripi, i.e. Pio's 4th or 5th cousins. A Recine match with **Veroli** roots, or with Scaccia in the tree, would be a much closer cousin through #44 x #45 and is the one to look at first. Keywords to add for Pio's list: **Scaccia, Li Zoppi, Faustini**.
+
+**Still open (paper):** the civil marriage of #22 x #23 (after Sep 1896; Veroli Matrimoni 1896-1899, Antenati); Mattia's wife (Veroli Matrimoni 1905, act number not read); the 1877, 1879 and 1894 births; Ripi Recina/Faustini families 1871 onward (Antenati, if Ripi is online). De Persis siblings (#23's family) were not attempted.
