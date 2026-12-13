@@ -1,9 +1,53 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 20:13 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 23:37 UTC. **Current plan: `FABLE_beck_origin_plan_v2.md` (Fable v2, 13 Dec).** The tracker below follows its section 6 (free steps S1-S8) and section 7 (Dante-only steps D1-D7). Everything after "Earlier work" is the history before v2.
 
-**Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
-Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
+## v2 step tracker (S1-S8)
+
+| Step | What (plan section 6) | Owner | Status | Settled by (commit) | Result (one line) |
+|---|---|---|---|---|---|
+| S1 | Desk table of every Gajdobra Beck born before 1770; check I20503 = #192; 1784 Gajdobra list, neighbours of the 'Peck' rows 94/151/154 and Dominicus Thomas's row | FSBK (after S6) | not started | | |
+| S2 | Neighbour surnames (Mergler, Jergler, Kopp, Kuhn, Kling, Welsch, Siegrist, Pimpi, Medrich, Heuchler, Loffing, Helleisen, Weinmüller) against Finkbeiner, Stader, Hacker | BK1 | not started | | |
+| S3 | One more free loan of Hacker's Baden volume: key for 'Fkb' and '1749/52'; every Niederschopfheim, Tennenbach and Kiechlinsbergen entry and destinations; nos. 503 and 505 in full | BK1 (after S2) | not started | | |
+| S4 | Digital libraries not yet tried (one request each): DiFMOE, Martin-Opitz-Bibliothek, Matica srpska, Badische Heimat archive, ÖNB, for Lotz 1929/1964, Schäfer I-II, Wilhelm-Kallbrunner, Hacker SE Black Forest volume | BK2 | not started | | |
+| S5 | Finding aids only: Kalocsa (visitations, status animarum Hódság/Gajdobra 1762-1800, 1799 dispensations); MNL E 125 colonisation files; Austrian State Archives 1763 Hodschag conscription | BK2 (after S4) | not started | | |
+| S6 | FamilySearch catalog, **at most 4 catalog views, no films**: Odžaci/Hodschag/Gajdobra under Serbia/Yugoslavia; Deutsches Ausland-Institut copies | FSBK | not started | | |
+| S7 | 14 Dec carry-over, one try each: Google Books, Hungaricana, Landesarchiv BW, DVHH; add 'Mergler Hodschag' and 'Beck Niederschopfheim 1749' | BK2 (Google Books part was BK1's; now BK2 per Dante's assignment) | not started (14 Dec) | | |
+| S8 | When James's raw file arrives (about 9 Jan): Y branch below I-M438 offline; public FTDNA Beck project table | BK2 | blocked (file not yet delivered) | | |
+
+## Reassignment log
+
+- 13 Dec 2026, 23:37: v2 assignments set by Dante: BK1 = S2 then S3; BK2 = S4, S5, S7, then S8; FSBK = S6 then S1. BKM tracks, reviews, merges, reassigns.
+
+## FamilySearch (FSBK only)
+
+- **Only FSBK** may use FamilySearch. Budget through 14 Dec: **23 more image views** (FSBK used 2/25 on 13 Dec) plus **4 catalog views for S6**. Only the images a step needs.
+- FSBK keeps a running tally in **`research/beck/FSBK_FS_TALLY.md`** (not yet created; FSBK creates it before its first view) and in every commit message.
+- BK1, BK2 and BKM use no FamilySearch.
+
+| FSBK commit | Catalog views (S6, max 4) | Image views (max 23 more) | Note |
+|---|---|---|---|
+| | 0 | 0 | |
+
+## Needs Dante (v2, plan section 7 plus worker findings)
+
+| # | What Dante does | What the result would mean (plan) | Status |
+|---|---|---|---|
+| D1 | Own browser, about an hour: Gajdobra OFB I5714, I4559, I20506, I22197; Hodschag OFB every Beck family, family 07857, the 1762 confirmation list; Sinzheim OFB I9390 and the Winden Becks; Landesarchiv BW and LEO-BW for Beck with Niederschopfheim, Tennenbach, Winden, Ungarn | Parents for the 1763 Annamaria or for Regina name the Hodschag household that moved. A Sinzheim 'to Hungary' note with matching children lifts Winden to about 40%; none drops it to about 1% | open |
+| D2 | When the Niederschopfheim parish office replies (emailed 13 Dec), ask one thing: the Beck lines in the 1745-1767 baptism index and any Beck baptism named Joseph, Regina, Simon, Angela or Fidelis, 1745-1762 | Regina and Simon to one father lift Niederschopfheim to about 75%; no such names drops it to about 8% for #192 | waiting for reply |
+| D3 | (Plan) one further message to the Gajdobra OFB editor: parents of Annamaria Beck (b. 7 Nov 1763); Regina's household; Jakob Thoma's second wife and witnesses in family 07857; full printed Reimann family 446; whether I20503 is I1113 | Same as D1 if the OFBs cannot be opened | **On hold: Dante said on 13 Dec not to contact the editor again.** Her 13 Dec reply already settled that Magdalena Beck (m. Dominik Thoma 1780) was not #192's sister, which also weakens plan section 2 point 4. D1 covers the same questions without contact |
+| D4 | FamilySearch Center visit: (1) Niederschopfheim index 1745-67, B pages; (2) baptisms 1717-45 for a Joseph about 1727 and Anton's children, marriages 1717-59; (3) Wilhelm-Kallbrunner, every Beck 1749-1771; (4) Tennenbach deaths 1719-59 and marriages 1759-1809 | (1)-(2) as D2; (4) no Beck at all drops Tennenbach to about 8% | open |
+| D5 | Buy the Hodschag family book CD first, then the Gajdobra one (about EUR 30 each). AKdFF (closed until 13 Jan; look-ups members only): ask whether non-members can buy, and the membership fee | An origin note on the household that moved names the town at 'likely'; no note leaves Lotz as the next source | open (AKdFF closed until 13 Jan) |
+| D6 | Lotz 1929 or 1964, pp. 29-87, by interlibrary loan or scan order (IdGL Tübingen, Martin-Opitz-Bibliothek); small fee to be quoted | First names against 'Thennenbach' and 'Niederschopfheim' settle which household came from where | open |
+| D7 | Emails Dante sends (fees first): (a) Archdiocesan archive Freiburg: do Tennenbach baptisms 1714-1809 and the Niederschopfheim baptism book 1745-67 survive? (b) Kalocsa: Draft 1 (`DRAFTS_BK.md`) sharpened to the Hódság list of about 1762-63, the Gajdobra list of 1767-68 and the 1799 dispensation; (c) Sombor: Draft 2; (d) Vienna: 1763 conscription (lowest priority) | A household list showing #192 as a child names his father outright; a dispensation naming Simon as brother ties #192 to that family | open |
+| DNA | Deliver James's raw DNA file (requested 10 Dec; expected about 9 Jan) to unlock S8 | Y branch below I-M438; a Baden-rooted Beck lineage on the same branch would be a strong hint for that district | waiting |
+| FS | Any FamilySearch view budget beyond FSBK's 23 (e.g. if S6 finds a pre-1826 Hodschag or Gajdobra film) | A pre-1826 film would reopen the 1781 marriage | none requested yet |
+| Free own-browser checks (from earlier work) | NYC death certificates Queens 1931 no. 7587 (Jacob Beck) and Bronx 1932 no. 3246 (Anna Beck), a860-historicalvitalrecords.nyc.gov | Parents/birthplace would confirm #24's death and his second wife's | open |
+| Paid (earlier work) | Archion: Ruppertsberg registers for #387 Hehn | Lead for #387's father | open |
+
+---
+
+# Earlier work (13 Dec, before v2)
 
 ## Rules (all Beck sessions: BK1, BK2, BKM)
 
