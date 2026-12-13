@@ -303,3 +303,6 @@ Replacement method, now running:
   - So #25 died **Jan 1898 – Dec 1905**, or outside Futog parish.
   - Collateral: image 091, Orbán Mária, daughter of Károly Orbán and Würtz Anna (about 1909).
   - Next: z-1900-1906, then z-1896-1900 (from Jan 1898).
+- **z-1900-1906 complete** (images 004–099, Jan 1901 to Dec 1905; the last 1906 entries are crossed out because they continue in D VI). **No Apollónia Langenecker / Beck Jakabné.**
+  - The window is now **Jan 1898 – Dec 1900** (z-1896-1900, downloading), or a death outside Futog parish.
+  - Collateral: image 037 (late 1902), Brenner Antal, labourer, husband of **Langenecker Éva**.
