@@ -206,3 +206,9 @@ Both 1897 volumes paged by the margin names (Reg. 316 an_ua36009925; Reg. 316 co
 | 510 | Assunta | Giacomo, son of Giovanni Battista |
 
 Gaetano (index 274) and Michelina (index 398) were not found at those act numbers; the index numbers in this volume are offset in places. **Result:** no child of Domenico among the five 1897 acts read. The 1898 list (12 acts) is still to do. Low yield, so this thread is paused.
+
+### 1898 Zeppieri births checked for Domenico x Orduini children (13 Dec 2026)
+
+Reg. 318 ([an_ua36009726](https://antenati.cultura.gov.it/ark:/12657/an_ua36009726)) paged by the margin names: act 26 Natalina (father Alfonso?, son of Marciano), act 90 Pasquale Giuseppe Angelo (Carmine, son of Giuseppe), act 141 Liberata (Angelo, son of the late Francesco and Carolina **Paniccia**). **None is Domenico's.** Combined with 1891, 1893-1897 and 1899, Domenico x Rosaria Orduini have **only two known children in the online years: Annunziata (1891) and Enrico (1894, died)**. This thread is closed for the online registers.
+
+Side note for the match work: two separate Zeppieri families in Veroli had a Paniccia mother or grandmother besides #18's (Angelo, son of Francesco x Carolina Paniccia; and Vincenzo's wife's line). Paniccia-plus-Zeppieri ancestry in a match's tree therefore does not point uniquely to #36 x #37.
