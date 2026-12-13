@@ -174,3 +174,19 @@ Dietingen, Dekanat Rottweil (Diözese Rottenburg-Stuttgart) is on Matricula: htt
 - (3) Hacker 1969, "Durchwanderer in Ulm und Günzburg" (Südostdeutsches Archiv 12): a library or interlibrary loan. It is no longer needed for the Beck x Bammert entry, which has now been read in the register itself.
 - (4) Schuy, Familienbuch Apatin (AKdFF Bd 357), for the Hehn and Thoma families: purchase or library.
 - (5) blackseagr tree 148, family F32500 (Johann Beck x Katharina, children 1746-1762), viewed in a normal browser. Check whether a Joseph about 1760 appears, and whether Johann's origin is given. Free.
+
+## 7. Audit (BKM, 13 Dec 15:28 UTC): Hodschag and Apatin sources that might name the Beck origin
+
+All rows were added to the audit table in `STATUS_BK.md`. In short:
+- **Online and read:**
+  - Lotz 1944 (*DALV* 8, archive.org `dalv-81`): a methods essay, with no Beck and no Hodschag list. It confirms that Schäfer's *Mein Heimatland* article has three parts; part III, pp. 248-254, is the one already on archive.org.
+  - archive.org Odžaci register scan: the duplicate series from 1833, so nothing pre-1826.
+- **Print only:**
+  - Lotz, *Hodschag* Heimatbuch (1929; repr. 1964). Its pp. 29-87 list the colonists and their home places, so it is the best target.
+  - Hodschag OSB (Reihe B 9).
+  - Apatin family books (Schwend; Schuy).
+  - Schünemann 1935.
+  - Wilhelm and Kallbrunner; Kallbrunner 1938.
+- **Not found:** no Apatin "Heimatbuch" under that title.
+- **Blocked:** Rick Heli's site (Cloudflare / mod_security), UB Freiburg (503), BLB (proof-of-work).
+- **Net:** no free online source names a home village for the Hodschag or Gajdobra Becks beyond Hacker's Schäfer-based entries 499/500 (Thennenbach and Niederschopfheim, no first names).
