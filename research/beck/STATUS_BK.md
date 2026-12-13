@@ -123,6 +123,14 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 | Simonswald (Maria Bammert's baptism; side line) | Pre-1810 registers not online free (Freiburg archdiocese not on Matricula) | BK2 |
 | Dietingen (Matricula, free) | Baptisms 1742-61 fully read: no Joseph Beck fits #192; Ulm groom = Josephus Beck b. 1743 | BK2 |
 | FamilySearch films Niederschopfheim, Tennenbach | Center-only (FSBK, 2/25 views) | FSBK |
+| Ortssippenbuch / OFB **Niederschopfheim** | **None exists** (DNB catalogue: 23 Niederschopfheim titles, no family book; GenWiki Baden OFB lists Anubis-gated) | BK1 |
+| Bartelt, *Heimatkunde von Niederschopfheim* (1964); *1200 Jahre Niederschopfheim 777-1977* (Gemeinde Hohberg 1977) | Print only (DNB); not on archive.org, BLB or UB Freiburg | BK1 |
+| H. Löffler, short Niederschopfheim pieces (2003-2013, BLB OPUS urn:nbn:de:bsz:31-opus-*) | Online at BLB regionalia, behind Anubis; topics modern (town hall, chapels, nature reserve), not emigration | BK1 |
+| *Ortsfamilienbuch Hofweier 1670-1910* (Koblenz 2021; neighbouring Hohberg village) | Print only (the online-ofb copy, if any, is Anubis-gated) | BK1 |
+| *Dorfsippenbuch Freiamt* (Köbele 1954, Badische OSB 3); *OSB Ottoschwanden* (1966, Bd. 15); *OSB Sexau* (1974, Bd. 32); *OSB Tutschfelden* (Bd. 57); *OSB Broggingen* (DOSB A 91) | Print only (DNB/FamilySearch catalogue); none on archive.org (title search), BLB digital or UB Freiburg | BK1 |
+| OSB Tennenbach, Mundingen, Emmendingen (town) | None found (DNB, web) | BK1 |
+| Tennenbach monastery histories: Treffeisen 2026; Rösener (ed.) 2014 *850 Jahre Tennenbach*; Rupf 2004 | Print only; monastery/estate history, not settler families | BK1 |
+| Google Books snippets for the above | 429 today; retry tomorrow (BK1) | BK1 |
 
 **Still to check (assigned):**
 
