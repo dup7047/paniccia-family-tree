@@ -73,3 +73,36 @@ Loans returned immediately after reading.
 - *Badische Kultur und Geschichte* Nr. 43 (23 Oct 1929; BLB pageview 1860603; image read): only a short review of *Mein Heimatland* 1929 Heft 6 (Schäfer, part II: settlement development and today's Hodschag, photos by Bernhard Falk); the 'Beck' match is the publisher C. H. Beck. No names.
 - BLB searches 'Hodschag Niederschopfheim' and 'Gajdobra Beck': no hits. *Mein Heimatland* 1929 itself not found digitised at BLB.
 - UB Freiburg digital (dl.ub.uni-freiburg.de): search pages refused the connection from this server (13 Dec); *Mein Heimatland* 1929 Heft 5-6 not found online yet. Retry later.
+
+## Non-FamilySearch pass (Dec 13, 2026 9:47 AM ET) — FS views this pass: 0
+
+### Bayer 1999, "Wenn die Kirchenbücher reden (Niederschopfheim)"
+- *Die Ortenau* 79 (1999), pp. 439–444; free OCR at UB Freiburg (https://dl.ub.uni-freiburg.de/diglit/ortenau1999/0439 to /0444; scan ids match the printed pages).
+- Read all 6 pages. The article covers only the register starts (baptisms and marriages 1595 under Pfr. Geissling; burials 1617), the Thirty Years' War and the 1680s–1698 wars.
+- **No Beck, no emigration, no Hungary or Hodschag.** Negative for #192.
+
+### *Mein Heimatland* 1929 (Schäfer, "Bei den badischen Alemannen in Hodschag")
+- The ZGO 82 (1930) Zeitschriftenschau (archive.org zeitschrift-fur-die-geschichte-des-oberrheins-vol-82yr-1930, pp. 493 and 643) describes the parts:
+  - Part I (Heft 5, pp. 145–152): "Auswanderung von Kolonisten aus der Ortenau, dem Breisgau, Schwarzwald und den Oberrheindörfern in der zweiten Hälfte des 18. Jh." This is the part that could name families.
+  - Part II (Heft 6, pp. 198–203): the development of the settlement.
+  - Part III: agriculture and customs.
+  - Part IV: language.
+- Badische Kultur und Geschichte, 17 Jul 1929 (BLB blbz 1860179), adds: "Der Verfasser hat eigene Vorfahren, aus Goldscheuer stammend".
+- **Parts I and II are not online free.**
+  - archive.org has only Heft 7 (part III; already read, no Beck).
+  - The archive.org full-text search and the BLB search find only review notices: Deutscher Herold 1929 no. 11 and 1930 no. 3; Mittelbadischer Courier; Badischer Beobachter; Durlacher Tagblatt.
+  - UB Freiburg holds no *Mein Heimatland* volumes online that I could find.
+
+### BLB newspapers: every "Hodschag" hit (20 issues, 1929–1956), OCR read
+- None names a Beck.
+- Context only:
+  - "Hodschag 1756" (Vom See zum Main, 9.4.1949).
+  - First settlers from Goldscheuer and Marlen (Amt Offenburg); then the southern Black Forest and the Freiburg area (Badische Presse, 13.3.1930 and 13.8.1935).
+  - 334 German families by 1764 (Lotz lecture, Badische Neueste Nachrichten, 1.10.1956).
+  - "Hanauern in Hodschag" (Karlsruher Zeitung, 15.11.1933).
+- This fits a 1756–64 arrival window for the Hodschag Becks. It does not separate Johann × Katharina from the other candidates.
+
+### Status of #192's parentage
+Unchanged: still a lead only (about 15–20% per candidate). The decisive free sources do not exist online:
+- the Hodschag baptisms of the 1750s;
+- Schäfer part I.
