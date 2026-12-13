@@ -154,7 +154,12 @@ The only "hits" were Powell and Cardinale grooms with **Ryan** brides (Bronx 198
 
 **For whoever reads D-05's tree (option 0):** check whether Powell or Cardinale sits as a spouse on the Schieren, Tressler (Louis Jr. x Mieth/Herzog; Joseph) or Mansfield (Mary, Grace V., Ellen, Loretta, Raymond) branches, and whether Greene County or Schieren appears. That settles the line without anyone tracing a living person.
 
-FamilySearch views today (13 Dec): 6.
+**Mansfield sisters of #15 Rose, Manhattan and Bronx added (13 Dec, 12:20 UTC).** The earlier bride list was read for Kings and Queens only. All boroughs, 1908 to 1940:
+- **Helen E. Mansfield x Martin L. Tressel, Manhattan, 19 Aug 1927, cert. 22443.** Checked on FamilySearch (marriage index): the bride is Helen Elizabeth Mansfield, parents **Frank** Mansfield x **Lee Remley**; the groom Martin Luther Tressel, b. 1900 Fremont, Ohio. **Not #15's sister Ellen** (wrong parents). A name coincidence, ruled out.
+- Grace G./T. Mansfield x Arthur H. Mershon, Manhattan, 1 Apr 1916, cert. 8425. Our Grace is "Grace V." in 1910, so the initial does not fit. Not followed.
+- No other Grace, Ellen/Helen or Loretta Mansfield bride of the right age in any borough to 1940. Their marriages are probably after 1940 or outside the city, like the Powell/Cardinale gap above.
+
+FamilySearch views today (13 Dec): 7.
 
 ## DONE: DNA-C (13 Dec 2026, about 00:45 UTC)
 
