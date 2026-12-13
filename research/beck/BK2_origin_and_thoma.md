@@ -37,3 +37,19 @@ Starting point (already on the site and in `FABLE_beck_origin_plan.md`, `FS_M4`,
 2. ofb.genealogy.net and regionalia.blb-karlsruhe.de retried once on 13 Dec (about 14:50 UTC): both still serve the Anubis challenge. Not bypassed; try again another day.
 
 FamilySearch views used by BK2 on 13 Dec: about 36 (this round plus the DNA-B clue-4 work earlier today). **No more FamilySearch requests today.**
+
+## 5. Non-FamilySearch pass (13 Dec 2026, afternoon; Dante: no FamilySearch until further notice)
+
+### 5a. Finkbeiner 2004, read in full (UB Freiburg digital, free OCR)
+Gerhard Finkbeiner, "Die Auswanderung aus der Ortenau nach Ungarn zur Mitte des 18. Jahrhunderts", *Die Ortenau* 84 (2004), pp. 85-119, read page by page from https://dl.ub.uni-freiburg.de/diglit/ortenau2004 (pages 0085-0119, OCR text; page 105 needed retries). The emigrant list is arranged by home municipality (Friesenheim, Hausach, Hofstetten, Hohberg-Diersburg, Kappel-Grafenhausen, Kehl, Kippenheim, Lahr, Meißenheim, Mühlenbach, Oberharmersbach, Offenburg, Rust, Schutterwald, Seelbach, Steinach and others), with birth, marriage and Hodschag death dates.
+- **No Beck (Bek, Böck, Peck), no Thoma/Thomas, no Hehn** anywhere in the list.
+- **No emigrant from Niederschopfheim.** Under Hohberg only Diersburg appears (Josef Stortz, b. 1739 Diersburg, d. 1789 Hodschag).
+- Context (p. 90): Ortenau emigrants went via the Kinzig valley to Ulm, by boat to Apatin, then on to Hodschag; 1783 urbarial name list shows all 318 Hodschag house plots occupied; about 80% of Hodschag settlers came from Baden (Ortenau and Breisgau). The Schuttertal marriage book has 1759-60 entries marked "Hungariam tendentes".
+- **Bearing on Beck:** Finkbeiner's list does not confirm Hacker's "Beck (no first name), Niederschopfheim, in Hodschag". Hacker drew on other documents, so this is not a disproof, but the Niederschopfheim lead stays a **weak hint**. Tennenbach (Breisgau, near Emmendingen) is outside Finkbeiner's area, so it is untouched.
+
+### 5b. Bayer 1999, read in full
+Josef Bayer, "Wenn die Kirchenbücher reden (Niederschopfheim)", *Die Ortenau* 79 (1999), pp. 439-444 (UB Freiburg digital, OCR). It covers 1595-1714 only (Thirty Years' War and the French wars, Swiss and Tyrolean incomers, processions). **Nothing on 18th-century emigration or on Becks.** Useful fact: **Niederschopfheim's baptism and marriage books survive from 1595 and the death book from 1617**, so a Niederschopfheim-born Beck emigrant of the 1750s-60s would be recorded in books that still exist (held by the parish / Freiburg archdiocese; not found online free).
+
+### 5c. Blocked or not found
+- *Mein Heimatland* 1929: no free digital copy found (UB Freiburg: no such volume; Deutsche Digitale Bibliothek: metadata only). digital.blb-karlsruhe.de and regionalia.blb-karlsruhe.de both serve a browser proof-of-work check: not bypassed.
+- Matricula: the Freiburg archdiocese (Niederschopfheim, Tennenbach area) is not on Matricula; not pursued further.
