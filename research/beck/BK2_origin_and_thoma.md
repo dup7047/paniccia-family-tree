@@ -62,3 +62,20 @@ Josef Bayer, "Wenn die Kirchenbücher reden (Niederschopfheim)", *Die Ortenau* 7
 - **VFKBW (Freiburg working group) "Auswanderung der Hotzen"**: a printed publication on Hotzenwald emigrants (relevant because some Hodschag settlers came from Rickenbach); not available free. Not bought.
 
 **Status of the Beck origin question after this pass:** no free source names the immigrant Beck's home village. The Ortenau list is now fully read and has no Beck. Remaining routes are all paid, on-site, or behind bot checks: the Hodschag OFB (Harjung/Reimann; Tuffner/Schuy CD), the Apatin Familienbuch (Schuy 2006), Wilhelm-Kallbrunner (FamilySearch Center only), *Mein Heimatland* 1929 (no free scan found), and the online OFBs (bot check).
+
+### 5e. Hacker's two volumes read through archive.org free loans (13 Dec 2026)
+With the free archive.org account (env credentials), both Hacker volumes were borrowed ("browse" loan, 1 hour) and searched with the book's own full-text search. Page images would not load (image server 404), so only search snippets were read.
+
+**Baden und Breisgau (1980; bwb_W8-BNQ-270):**
+- "LV 101" = **Josef Schäfer, "Bei den badischen Alemannen in Hodschag", *Mein Heimatland* 16 (1929), pp. 145-198** (p. 29). So both Beck entries "in Hodschag" (Tennenbach; Niederschopfheim, no first names) come from that one article. Hacker repeatedly warns that Schäfer's undated surname-only entries are "unbrauchbar als Quelle" / "nichts anzufangen" (pp. 338, 400). Grade for both: **weak hint**.
+- Full Beck list on p. 247: Kunigunda (Schopfheim), Leonhard (Bahlingen), **Anton, Niederschopfheim, "nach U." (Fkb = Freiburg church book)**, widow of Johann (Bötzingen, with children, no destination shown), Lorenz (Kippenheim), the two Schäfer entries, Barbara (Friesenheim), Bartol and Franziska (Griesheim, in Kubin), Georg Friedrich (Pforzheim, India), Cath (Bahlingen). Anton is the only Niederschopfheim Beck with a dated archival source (Freiburg church-book card), destination only "Ungarn".
+- **New: p. 237: "Bammert Maria, Simonswald, mit ⚭-Konsens, ⚭ in Ulm: Josef Beck, Dietingen b. Rottweil, unterwegs nach U. — HaUU 2b Nr 304."** HaUU = Hacker, "Südwestdeutsche Auswanderer nach Ungarn als Durchwanderer in den Kirchenbüchern von Ulm und Günzburg", *Südostdeutsches Archiv* 12 (1969) 118-199 (marriages 1751-1803). Year not visible. Dietingen (Rottweil area, Württemberg) and Simonswald (Breisgau) are both Catholic. **Possible lead** for the Hodschag Josef Beck (b. about 1721, widower, d. 1797; Falzboden) and hence for #192's father, but nothing links them: about 10%.
+- p. 268: Magdalena Beck, widow of Jos. Schäfer of Stetten (Hohenzollern), went to Hungary 1762 and remarried Jacob Brandel there. Not placed.
+- Thoma: Simon Thoma of Ebringen (son of Lambert) reached Apatin with brother-in-law Meinrad Ried (letter 16 Nov 1770); Josef Thoma, nail-smith, Breisgau, to the Banat. No Jakob Thoma. No Hehn. No Gajdobra.
+
+**Rheinpfalz und Saarland (1987; auswanderungenau0000hack):**
+- Beck: only Niclas Beck, Kuhmen/Boulay (Lorraine), via Vienna to Apatin (WK 44/9), already known.
+- Hehn: Claude Hehn of Blickweiler/Blieskastel (Saar) to Hungary with wife Angelika, son Nicolaus b. 1706 (an early, pre-Batschka migration); Jakob Hehn of Wolfstein (to Prussia); Jakob (OA Simmern), JAdam (Stetten/Alz), JPeter (Horbruch, to America). **None tied to Apatin.**
+- Many Lorraine families to Gajdobra via the Wilhelm-Kallbrunner list (WK 49/...), e.g. from Boulay, Bettingen, Bitsch; no Beck, Thomas or Abel among them in the snippets.
+
+Site: a low-grade lead finding added to #192 (Josef Beck x Maria Bammert, Ulm; Schäfer as the source of the Hodschag Beck entries) and a context finding to #386 (Simon Thoma of Ebringen). No people added; no % changed.
