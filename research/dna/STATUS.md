@@ -42,7 +42,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 | D5 Danaher / Templetenny | DNA-C (paper), DNA-D (steps 2-4) | step 1: Griffith's done; Templetenny Catholic registers **not indexed** on FamilySearch (dated negative 13 Dec, 3 searches); NLI images need Dante's machine (`DECISIONS.md` R2) | No Danaher in Templetenny 1851; nearest Dannahers in Kilbeheny (Co. Limerick, next parish west); "Denlay" probably Dunlea (local), hint; townland likely Kilnamona or Kiltankin |
 | D6 Venezuela/Panama sweeps, monthly watch | DNA-D (23andMe and records), DNA-A (paper) | 23andMe part blocked; Venezuela records pass done | FamilySearch: ~1,100 Paniccia records in Venezuela (Lara cluster pre-WWII; Caracas/Valencia group 1930s-60s); **no record of #4 Umberto in Venezuela**. Weak negative only |
 | D7 Fehleisen/Tressler | DNA-B (paper), DNA-D (keywords) | marriage, death and census index passes done; site updated | Johann (b. c. 1842, parents David x Maria C. Gerst) added as likely sibling of #57; David b. 1829's line listed; descendant surnames for the match sweep. No % changed |
-| D8 Sutcliffe placement | DNA-C (paper), DNA-D (match tree) | NYC index pass done; needs match tree | No Selbig marriage in NYC 1887-1950; no Sutcliffe x Hilton; #29's sister Christina m. George Schuler, Kings 1895 (1904 Philbrook bride ruled out); new sweep surname Schuler/Schular |
+| D8 Sutcliffe placement | DNA-C (paper), DNA-D (match tree) | **paper DONE**; needs match tree (option 0) | No Selbig marriage in NYC 1887-1950; no Sutcliffe x Hilton; #29's sister Christina m. George Schuler, Kings 1895 (1904 Philbrook bride ruled out); new sweep surname Schuler/Schular |
 | D9 decision sheet | DNA-M | draft: options, prices, templates done; match list waits for D2, D4, D5 | `DECISIONS.md`. Premium only for v5 samples: Pio yes, Diane and Dante (v3) no |
 
 ## Session log
@@ -81,6 +81,7 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-C**, 13 Dec 00:32 (`1f172f3`, merged by DNA-M): last direct check (Dunlea marriage 1836-46, Ballyporeen): only 1914-21 dog licences. Dated negative: FamilySearch does not index the Templetenny registers; WP-D5 step 1 now needs `DECISIONS.md` R2. DNA-M review: clean.
 - **DNA-D**, 13 Dec ~00:40 (`f21a927`, merged by DNA-M): Veroli Nati 1871-78 Recina pass: #22's siblings Maria Domenica (1873), Enrico (1875, d. 1876), Egeziaca Settimia (1876, d. 1880), **Mattia (1878, m. 1905: his descendants are the closest Recine cousins Pio could match)**; #44's mother named as Aurelia C?rsini of Ripi (1876 act 355; #89 candidate, not yet on site). DNA-M review: clean; relationships correct.
 - **DNA-D**, 13 Dec ~00:55 (`ac1110e`, merged by DNA-M): Pasqua Settimia Recina (1880, m. Pietro Scaccia 1901: a second married sibling of #22); Stefano 1885 and Vincenzo 1887 from indexes; #44's mother Aurelia Corsini/Forsini named in two acts. DNA-M review: clean. (1887 is DNA-B's range; index-only overlap, harmless: DNA-B should still read act 414.)
+- **DNA-C**, 13 Dec 00:45 (`aac1745`, merged by DNA-M): `DONE: DNA-C`. Selbig is an upstate NY cluster (Steuben, Monroe, Livingston), no Sutcliffe/Hilton/Schuler link, so probably the match's other side. Open items tabled in `C_irish_side.md`. DNA-M review: clean, honest.
 
 ## Next for DNA-A
 
@@ -95,7 +96,7 @@ DONE on the Beck side (13 Dec 00:10). Lucia-side prep, **split with DNA-D at 00:
 
 ## Next for DNA-C
 
-All paper items done (Griffith's, FamilySearch negatives, Panama Canal Record, Sutcliffe/Schuler). Write `DONE: DNA-C` listing what stays open: WP-D5 steps 2-4 and WP-D8 tree (23andMe, option 0), the Templetenny images (R2), NARA RG 185 for Joseph Moore.
+DONE (13 Dec 00:45). Idle until Dante answers option 0 (sweep of Diane's list, Sutcliffe match tree) or R2 (Templetenny images). Optional: retry the National Archives of Ireland census/tithe site once later.
 
 ## Next for DNA-D
 
