@@ -286,3 +286,7 @@ Replacement method, now running:
 - Incidental:
   - Image 040, page 32, entry 93: **Orbán Károly**, factory worker, husband of **Wurtz Anna**, Újfutak, about 38, died Sep 1912 (buried 26 Sep 1912). He was the first husband of the Anna Wurtz whom #24 Jakob married in 1918, which corroborates the 1918 entry ("widow of Orbán Károly").
   - Image 077: list of Futog men killed in the war (1914).
+- Progress: images 089–142 (Apr 1915 to Sep 1918) read. **No death of Apollónia Langenecker / Beck Jakabné anywhere from Sep 1910 to Sep 1918.**
+  - #24 Jakob was a widower at his remarriage on 25 Sep 1918, so #25 Apollonia died **after Jan 1898 and before Sep 1910**, unless she died outside Futog parish.
+  - Next: z-1896-1900, z-1900-1906 and z-1906-1910.
+  - For #24 Jakob: images for Nov 1921 to mid-1923 are still to read.
