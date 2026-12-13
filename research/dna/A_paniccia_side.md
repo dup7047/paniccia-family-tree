@@ -145,3 +145,22 @@ Looking for children of #38 Angelo Cervoni x #39 Salomè who married in Bauco (t
 | 1897, 22 (p. 13), 20 Dec 1897 | Pietro, 54, x Filomena Bottoni | the late Arcangelo and Rosa Sordilli | No |
 
 So none of the Bauco Cervoni marriages online is a child of #38. Bauco had several Cervoni families (fathers Angelo, Arcangelo, Crisante, Desiderio, Domenico, Giovanni, Lorenzo). A Cervoni match on Pio's list therefore does not point to #19 by surname alone.
+
+### Veroli Nati 1894 (Reg. 311, water-damaged, no index), paged through 13 Dec 2026
+
+All 194 pages read by the margin names ([an_ua36009722](https://antenati.cultura.gov.it/ark:/12657/an_ua36009722)). Zeppieri acts and fathers:
+
+| Act (page) | Child | Father |
+|---|---|---|
+| 39 (15) | Matilde | Angelo, 26, son of the late Francesco and Carolina **Paniccia** |
+| 43 (17) | Gioconda | Flaminio, 44, son of the late Mattia |
+| 73 (27) | Margherita (stillborn) | Vincenzo, son of Giacomo and Gerardina Leoni[?] |
+| **167 (63)** | **Enrico (not alive)**, b. 26 Apr 1894, contrada Le Rovole | **Domenico Zeppieri, son of the late Ambrogio and Maria Paniccia**; mother Francesca[?] Orduini of the late Giovanni. **Declarant: Elisabetta Cervoni, 26 (#19)** |
+| 182 (69) | Angelo | Luigi, 25 |
+| 192 (73) | Giovanni | Angelo, 34, son of the late Giovanni and Antonia Verrelli |
+| 390 (143) | Aquilina Maria Giovanna | Enrico, 34, son of the late Giuseppe and Maria Fiorini |
+| 432 (157) | Beniamino Crisante Alfonso | Francesco, 44, son of the late Crisante and Anna Pettorini[?] |
+
+(Acts 12, 237, 309, 367 and 468 were checked and are other surnames.)
+
+**Result:** no child of #18 x #19 in 1894. **New: Domenico Zeppieri is a brother of #18** (same parents, the late Ambrogio x Maria Paniccia; same contrada; #19 attended his wife's birth). Added to the site as a sibling of #18. His descendants would be first cousins of #9 and the best documentable Zeppieri-and-Paniccia line for a DNA match. **Next:** Domenico's other children (Veroli Nati 1880s-1899; look for "di Domenico" in the 1891, 1893, 1895 and 1896-99 indexes and his marriage to Orduini in Matrimoni 1880-1893). Note also that two other Zeppieri fathers had Paniccia mothers (Angelo of Francesco x Carolina Paniccia; Vincenzo's wife's mother), so Paniccia-and-Zeppieri DNA can come from several families.
