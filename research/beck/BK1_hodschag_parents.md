@@ -106,3 +106,35 @@ Loans returned immediately after reading.
 Unchanged: still a lead only (about 15–20% per candidate). The decisive free sources do not exist online:
 - the Hodschag baptisms of the 1750s;
 - Schäfer part I.
+
+## Non-FS pass, continued (Dec 13, 2026 10:03 AM ET) — FS views: 0
+
+### Finkbeiner 2004
+- Source: Gerhard Finkbeiner, "Die Auswanderung aus der Ortenau nach Ungarn zur Mitte des 18. Jh. Ortenauer Kolonisten siedeln in Hodschag/Batschka", *Die Ortenau* 84 (2004), pp. 85–122.
+  - Free OCR at https://dl.ub.uni-freiburg.de/diglit/ortenau2004/0085.
+  - The BLB regionalia PDF is behind Anubis, so not used.
+- p. 90: "Laut Ortssippenbuch Hodschag sind nachfolgende Einzelpersonen und Familien aus der Ortenau nach Hodschag ausgewandert". There follows a village-by-village list from Achern-Oberachern to Steinach-Welschensteinach (pp. 90–119).
+- Read all list pages; only p. 87 is missing (narrative, 503 three times).
+  - **No Beck at all; no Niederschopfheim section.**
+  - The Hohberg entries are Diersburg only. Friesenheim-Oberschopfheim is present.
+- I reached this independently. It matches the UPDATE another session has already put in #192's Hacker find ("Niederschopfheim lead … weak hint").
+- Meaning: the Hodschag OSB does not record a Beck with a known Ortenau origin.
+  - Hacker no. 500 (Niederschopfheim, citing Schäfer) and no. 496 (Anton, Niederschopfheim, to Hungary 1749/52) remain unconfirmed by the OSB.
+  - Hacker no. 499 (Thennenbach) is in the Breisgau, outside Finkbeiner's scope, and is untested.
+- p. 90 also: by 1783 all 318 house plots were taken (Urbarialisten list); about 80% of settlers came from Baden (Ortenau and Breisgau).
+
+### Lotz 1929
+- Friedrich Lotz, *Aus der Vergangenheit der Gemeinde Odžaci* (Novi Vrbas 1929, 207 pp.; Batschkaer Heimatbücher 1).
+  - The review in *Der Auslandsdeutsche* 13 (1930) (archive.org aude-13) says pp. 29–87 give the colonists' names, origin places, and a complete list of colonist families.
+  - **Not online free.**
+  - The English summary at swabiantrek.com (partly translated from Lotz by Henry Fischer) has no family lists and no Beck. It gives Hodschag 1756, Neu-Palanka 1764, Gajdobra 1764.
+- **NEEDS DANTE (optional):** Lotz 1929, pp. 29–87 (library or interlibrary loan; no price known). The Hodschag OSB (about EUR 30) is still the better buy.
+
+### Other routes this pass
+- Archivportal-D, DDB and BLB regionalia PDFs are all behind Anubis: not bypassed. The DDB API needs a key.
+- LABW online finding aids (www2.landesarchiv-bw.de): unreachable from this network (no response).
+- Matricula/LABW Niederschopfheim: the registers start 1806 (civil duplicates from 1810), too late for a 1750s emigrant; skipped as non-probative.
+- archive.org full-text search, run for "Gajdobra Beck", "Gaidobra Beck", "Hodschag Beck Katharina", '"Joseph Beck" Hodschag', "Ortssippenbuch Hodschag": nothing relevant beyond Hacker, bibliographies, and the Weissbuch/Vertreibung volumes (20th century).
+
+### Status
+No change to #192's parentage grades beyond the already-recorded weakening of the Niederschopfheim/Anton lead.
