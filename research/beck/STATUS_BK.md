@@ -58,6 +58,9 @@ The #96 -> #192 link itself rests on the Gajdobra OFB only (hint/likely); the 17
 
 ## Needs Dante (so far)
 
+Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (canonical visitations / status animarum of Gajdobra and Hódság, 1765-1800); Historical Archive Sombor (Gajdobra conscriptions 1765-1800); a lookup of the Hodschag OSB at the FamilySearch Library (943 B4do ser. B v. 9).
+
+
 - Hodschag OFB CD (Tuffner/Schuy 1995, AKdFF): about EUR 30. Would give every Hodschag Beck family with dates. Not bought.
 - Gajdobra OSB (Reimann, 2nd ed.): about EUR 30. Not bought.
 - Archive copy fees (Archives of Vojvodina; Kalocsa archdiocese) for any pre-1826 duplicate that survives: unknown.
