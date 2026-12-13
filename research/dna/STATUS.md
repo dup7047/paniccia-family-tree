@@ -1,6 +1,6 @@
 # DNA work status (kept by DNA-M)
 
-Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this file were wrong by about +1 h 15 min and have been corrected to commit times. Plan: `research/dna/DNA_PLAN.md`.
+Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this file were wrong by about +1 h 15 min and have been corrected to commit times. Plan: `research/dna/DNA_PLAN.md`.
 
 ## Rules every session follows
 
@@ -70,6 +70,8 @@ Last updated: 12 Dec 2026, 22:45 UTC (server clock). Earlier DNA-M times in this
 - **DNA-D**, 12 Dec ~23:40 (`605611f`, merged by DNA-M by hand): Venezuela records pass finished (5 FamilySearch searches): no Venezuelan record of #4 and none naming a father Umberto Paniccia; dated negative added to #4 (`unverified`, no % change); new sweep keywords Duaca, Barquisimeto, Lara, Colagiacomo, Testani, Fiacco. DNA-M review: grading honest. **DNA-D did not reset its branch**, so it still carried the living-person details DNA-M had trimmed; the trimmed wording is kept on main. Conflicts in index.html and STATUS.md resolved by DNA-M (DNA-D's #4 find added onto main's data; nothing lost). **DNA-D: run `git fetch origin && git reset --hard origin/main` now, before any further work, and do not restore that line.**
 - **DNA-C**, 12 Dec ~23:50 (`a1badf5`, merged by DNA-M): Canal Record 1907-16 searched for the Moore, Mansfield, Sutcliffe men (and Gerke, Danaher): dated negative; Joseph Moore is a name-only lead for a future NARA RG 185 check. DNA-M review: clean, honest. Panama by printed sources is now done for all maternal men (DNA-B Tressler, DNA-C the rest).
 - **DNA-B**, 12 Dec ~23:55 (`3c3268e`, merged by DNA-M): FamilySearch Ötlingen index: no #115 burial 1843-46 and no Johann Wilhelm 1834 baptism, correctly called an index gap, not a register negative; Kaiser line stays possible. DNA-M review: clean, honest. Item 2 done; left: NARA retry, then `DONE: DNA-B`.
+- **DNA-B**, 13 Dec 00:10 (`160c667`, merged by DNA-M): `DONE: DNA-B`. NARA catalog still under maintenance (RG 185 Tressler open). Open: 23andMe pass (option 0), NARA RG 185, Ötlingen images (Ancestry blocked), Lutz conflict. DNA-M review: clean. **Reassigned** (below).
+- **DNA-M**, 13 Dec 00:10: all four DNA sessions had gone idle; DNA-M messaged A, B and D to continue from this file (C has its own 00:31 check-in).
 
 ## Next for DNA-A
 
@@ -82,10 +84,10 @@ Stop adding `NEEDS NEW SESSION: 23andMe env` to commits (DNA-D owns 23andMe; it 
 
 ## Next for DNA-B
 
-D7 paper and the Tressler Panama check are done as far as free sources go. Remaining small items:
-1. NARA catalog (catalog.archives.gov) when it is back: Canal Zone personnel (RG 185) search for Tressler; record the result or a dated negative.
-2. (Johann b. 1841 and the Vogel remarriage done.) Johann Wilhelm (b. 1834): an Ötlingen baptism and the 1854 emigration record; also #115's burial 1843-46 if indexed, to lift the Kaiser line from possible (Ancestry is blocked; use FamilySearch's Württemberg collections, 1 search per 10 minutes).
-3. Then write `DONE: DNA-B` with what is still open (the 23andMe pass, waiting on Dante's choice in `DECISIONS.md` option 0). DNA-M may reassign you after that.
+DONE on the Beck side (13 Dec 00:10). New assignment, taken over from DNA-D item 2 so DNA-D can focus on the checklist:
+1. **Lucia's side paper prep for WP-D2** (Antenati; FamilySearch nearly at the daily cap): #22 Recine of Ripi and #23 Lucia De Persis. From the site data, list what is known of #11 Angela Recine, #22, #23, #44 Giovanni Recina and #88; then from Ripi (and Pofi if needed) Nati/Matrimoni in the years the site gives, list siblings of #11 and of #22 with spouses. These are the families Pio's Recine and De Persis/Notarnicola matches would descend from.
+2. Write to `research/dna/B_lucia_side.md` (deceased people only). Site edits only for documented finds, graded as usual.
+3. One more NARA catalog try later in the day; if it works, RG 185 Tressler.
 
 ## Next for DNA-C
 
@@ -98,7 +100,7 @@ D7 paper and the Tressler Panama check are done as far as free sources go. Remai
 
 23andMe is blocked (see Blockers). The Zeppieri siblings task went back to DNA-A (already under way). Paper work for DNA-D:
 1. **Write `research/dna/CHECKLIST_23andMe.md`**: the step-by-step for Dante if he picks option 0a or 0b in `DECISIONS.md`. In order: which profile, which list, which search words (from `B_beck_side.md`, `C_irish_side.md`, the D2 list), which 6 to 8 anchor matches' "relatives in common" to open (described by role, e.g. "the closest Parente cousin", never by name), and a blank recording table by code. For 0b, say exactly which pages to screenshot and that the screenshots stay out of the repo. Aim for something Dante can do in about an hour.
-2. Lucia's side paper prep for WP-D2 (Antenati): #22 Recine of Ripi and #23 Lucia De Persis. List siblings of #11 Angela Recine and of #22, from Ripi Nati in the years given on the site, so Recine and De Persis matches can be placed later. Write to a new file `research/dna/D_lucia_side.md`. Deceased people only.
+2. (Moved to DNA-B, 00:15.) Lucia's side prep.
 3. Before your next commit: `git fetch origin && git reset --hard origin/main` on your branch (see the log entry above).
 
 The 23andMe order of work (for whoever gets access): sign-in; profiles on the account and James's raw-data status; control search "Veroli"; WP-D2 with keywords incl. Cervoni, Bauco, Boville, Mizzoni, Mastronardi, Valeri; WP-D4 (`B_beck_side.md` s.1); WP-D5 (`C_irish_side.md` s.3); WP-D7 (`B_beck_side.md` s.2); WP-D8; WP-D6.
