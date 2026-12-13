@@ -6,16 +6,18 @@ Last updated: 13 Dec 2026, 23:37 UTC. **Current plan: `FABLE_beck_origin_plan_v2
 
 | Step | What (plan section 6) | Owner | Status | Settled by (commit) | Result (one line) |
 |---|---|---|---|---|---|
-| S1 | Desk table of every Gajdobra Beck born before 1770; check I20503 = #192; 1784 Gajdobra list, neighbours of the 'Peck' rows 94/151/154 and Dominicus Thomas's row | FSBK (after S6) | not started | | |
+| S1 | Desk table of every Gajdobra Beck born before 1770; check I20503 = #192; 1784 Gajdobra list, neighbours of the 'Peck' rows 94/151/154 and Dominicus Thomas's row | FSBK | done (1784 neighbour rows blocked: images not on any reachable machine; Hungaricana 403; re-try folded into S7) | 1c439c8 | 17 Gajdobra Becks b. <1770; I20503 likely = #192 (~70%); Gajdobra needs 2-3 Beck fathers, at least one from Hodschag after 1763; no town named |
 | S2 | Neighbour surnames (Mergler, Jergler, Kopp, Kuhn, Kling, Welsch, Siegrist, Pimpi, Medrich, Heuchler, Loffing, Helleisen, Weinmüller) against Finkbeiner, Stader, Hacker | BK1 | not started | | |
-| S3 | One more free loan of Hacker's Baden volume: key for 'Fkb' and '1749/52'; every Niederschopfheim, Tennenbach and Kiechlinsbergen entry and destinations; nos. 503 and 505 in full | BK1 (after S2) | not started | | |
-| S4 | Digital libraries not yet tried (one request each): DiFMOE, Martin-Opitz-Bibliothek, Matica srpska, Badische Heimat archive, ÖNB, for Lotz 1929/1964, Schäfer I-II, Wilhelm-Kallbrunner, Hacker SE Black Forest volume | BK2 | not started | | |
-| S5 | Finding aids only: Kalocsa (visitations, status animarum Hódság/Gajdobra 1762-1800, 1799 dispensations); MNL E 125 colonisation files; Austrian State Archives 1763 Hodschag conscription | BK2 (after S4) | not started | | |
-| S6 | FamilySearch catalog, **at most 4 catalog views, no films**: Odžaci/Hodschag/Gajdobra under Serbia/Yugoslavia; Deutsches Ausland-Institut copies | FSBK | in progress | eaf565b (start) | tally file created; 23 image + 4 catalog views left |
+| S3 | One more free loan of Hacker's Baden volume: key for 'Fkb' and '1749/52'; every Niederschopfheim, Tennenbach and Kiechlinsbergen entry and destinations; nos. 503 and 505 in full | FSBK (reassigned from BK1, 13 Dec 23:44) | not started |  |  |
+| S4 | Digital libraries not yet tried (one request each): DiFMOE, Martin-Opitz-Bibliothek, Matica srpska, Badische Heimat archive, ÖNB, for Lotz 1929/1964, Schäfer I-II, Wilhelm-Kallbrunner, Hacker SE Black Forest volume | BK2 | done | 47b5f3c | Lotz 1929/1964, Schäfer, Wilhelm-Kallbrunner, Hacker SE Black Forest: none online free; ÖNB and DDB blocked by Anubis; Lotz 1964 = Donauschwäbische Beiträge 52, 231 pp. |
+| S5 | Finding aids only: Kalocsa (visitations, status animarum Hódság/Gajdobra 1762-1800, 1799 dispensations); MNL E 125 colonisation files; Austrian State Archives 1763 Hodschag conscription | BK2 | in progress |  |  |
+| S6 | FamilySearch catalog, **at most 4 catalog views, no films**: Odžaci/Hodschag/Gajdobra under Serbia/Yugoslavia; Deutsches Ausland-Institut copies | FSBK | done | d2f23db | No pre-1826 Hodschag or Gajdobra film in the FS catalog (Hódság only 1826-95 + OSB; Gajdobra no entries); 4/4 catalog views, 0 image views |
 | S7 | 14 Dec carry-over, one try each: Google Books, Hungaricana, Landesarchiv BW, DVHH; add 'Mergler Hodschag' and 'Beck Niederschopfheim 1749' | BK2 (Google Books part was BK1's; now BK2 per Dante's assignment) | not started (14 Dec) | | |
 | S8 | When James's raw file arrives (about 9 Jan): Y branch below I-M438 offline; public FTDNA Beck project table | BK2 | blocked (file not yet delivered) | | |
 
 ## Reassignment log
+
+- 13 Dec 23:44 UTC: FSBK finished S6 and S1, so **S3 moves from BK1 to FSBK** (non-FS archive.org loan). BK1 keeps S2. The S1 blocked part (1784 Gajdobra urbarium urb 084 rows ×150-156, urb 085 rows ×92-96, search urb 080-087 for Thomas/Toma) is **added to BK2's S7 Hungaricana retry** on 14 Dec.
 
 - 13 Dec 2026, 23:37: v2 assignments set by Dante: BK1 = S2 then S3; BK2 = S4, S5, S7, then S8; FSBK = S6 then S1. BKM tracks, reviews, merges, reassigns.
 
