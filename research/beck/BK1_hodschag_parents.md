@@ -299,3 +299,7 @@ Replacement method, now running:
     - Móricz Bálint, husband of Langenecker Mária, died 24 Oct 1919 (image 160).
   - Site finds added to #24 and #25.
 - **Futog deaths z-1906-1910 (D VI)**: images 004–060 (May 1906 to mid-1908) read. **No Apollónia Langenecker / Beck Jakabné.** The rest of the book is downloading.
+- **z-1906-1910 complete** (images 004–103, Jan 1906 to Sep 1910; it overlaps D VII at Gislar János, 14 Sep 1910). **No Apollónia Langenecker / Beck Jakabné.**
+  - So #25 died **Jan 1898 – Dec 1905**, or outside Futog parish.
+  - Collateral: image 091, Orbán Mária, daughter of Károly Orbán and Würtz Anna (about 1909).
+  - Next: z-1900-1906, then z-1896-1900 (from Jan 1898).
