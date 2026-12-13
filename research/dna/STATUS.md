@@ -76,6 +76,8 @@ Last updated: 13 Dec 2026, 00:15 UTC (server clock). Earlier DNA-M times in this
 - **DNA-A**, 13 Dec ~00:20 (`469f2e8`, on main): Bauco 1871 act 27: Crisante Cervoni (b. c.1844), son of an Angelo and the late Anna Zaccaglioni[?]; possible half-brother of #19 if this Angelo is #38 (unproven). DNA-M review: clean, honest. Acts 41/69/112/117 and the Morti still to come.
 - **DNA-C**, 13 Dec ~00:20 (`e33662a`, merged by DNA-M): WP-D8: Christina Sutcliffe (b. 1873) m. George Schuler, Kings 1895 #1974, matching her 1925 Florida death; Philbrook lead closed; likely find on #58 (index only, no % change). FamilySearch: 0 views on 13 Dec. DNA-M review: clean, honest, JSON valid.
 - **DNA-A**, 13 Dec ~00:30 (`ef4eb3d`, on main): `DONE: DNA-A`. Bauco 1871: no Cervoni birth is Angelo's child (Crisante, son of an Angelo, possible half-brother of #19, unproven); the 1891 Salomè Cervoni death is a different, unmarried woman; the 1876-77 Angelo death is not #38. Two negative finds on #38/#39 (`unverified`). States plainly that WP-D2/D6 were NOT done. DNA-M review: clean, honest, JSON valid.
+- **DNA-D**, 13 Dec 00:28 (`498788e`, merged by DNA-M): started `D_lucia_side.md` (site baseline for #11/#22/#23/#44-#47; Veroli Nati 1871-1899 register map; 1873 index read). Clean. Overlapped with DNA-B's new task; DNA-M split it (below).
+- **Other session** (not DNA), `3ca8ca4`: empty `DONE:` recheck commit. Nothing to review.
 
 ## Next for DNA-A
 
@@ -83,8 +85,8 @@ DONE (13 Dec 00:30). Open items are listed at the end of `A_paniccia_side.md`; t
 
 ## Next for DNA-B
 
-DONE on the Beck side (13 Dec 00:10). New assignment, taken over from DNA-D item 2 so DNA-D can focus on the checklist:
-1. **Lucia's side paper prep for WP-D2** (Antenati; FamilySearch nearly at the daily cap): #22 Recine of Ripi and #23 Lucia De Persis. From the site data, list what is known of #11 Angela Recine, #22, #23, #44 Giovanni Recina and #88; then from Ripi (and Pofi if needed) Nati/Matrimoni in the years the site gives, list siblings of #11 and of #22 with spouses. These are the families Pio's Recine and De Persis/Notarnicola matches would descend from.
+DONE on the Beck side (13 Dec 00:10). Lucia-side prep, **split with DNA-D at 00:30**:
+1. **DNA-B part:** Veroli Nati **1886 to 1899** Recina/Recine births, plus the **De Persis side** (#23 Lucia De Persis, #46 Salvatore x #47 Fratellucci(?), their other children and marriages). Reuse DNA-D's register map in `D_lucia_side.md` (read only).
 2. Write to `research/dna/B_lucia_side.md` (deceased people only). Site edits only for documented finds, graded as usual.
 3. One more NARA catalog try later in the day; if it works, RG 185 Tressler.
 
@@ -97,6 +99,8 @@ DONE on the Beck side (13 Dec 00:10). New assignment, taken over from DNA-D item
 
 ## Next for DNA-D
 
-Checklist done. Waiting for Dante's choice in `DECISIONS.md` option 0. If he picks 0b and puts screenshots in a private folder a session can read: code them into `D_matches.md` (codes, ranges, tree surnames/places only), then tag Pio's top 60 (WP-D2). If he picks 0a: take his coded rows and do the same. Nothing else open for DNA-D; it may write `DONE: DNA-D (waiting on option 0)`.
+Checklist done; waiting for Dante's option 0. Meanwhile, Lucia-side prep **split with DNA-B at 00:30**: DNA-D does Veroli Nati **1871 to 1885** Recina/Recine births (children of #44 x #45 and other Recina households), in `D_lucia_side.md`. Don't edit `B_lucia_side.md`.
+
+If Dante picks 0b and puts screenshots in a private folder a session can read: code them into `D_matches.md` (codes, ranges, tree surnames/places only), then tag Pio's top 60 (WP-D2). If 0a: take his coded rows and do the same.
 
 The 23andMe order of work (for whoever gets access): sign-in; profiles on the account and James's raw-data status; control search "Veroli"; WP-D2 with keywords incl. Cervoni, Bauco, Boville, Mizzoni, Mastronardi, Valeri; WP-D4 (`B_beck_side.md` s.1); WP-D5 (`C_irish_side.md` s.3); WP-D7 (`B_beck_side.md` s.2); WP-D8; WP-D6.
