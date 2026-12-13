@@ -1,6 +1,6 @@
 # Beck line status (kept by BKM)
 
-Last updated: 13 Dec 2026, 15:23 UTC (server clock; earlier BKM times corrected to commit times).
+Last updated: 13 Dec 2026, 15:28 UTC (server clock; earlier BKM times corrected to commit times).
 
 **Goal (Dante, 13 Dec):** push the Beck surname line further back than #192 Joseph Beck.
 Line: #6 James > #12 Aloys > #24 Jakob > #48 Andreas > #96 Andreas > **#192 Joseph Beck** x #193 Annamaria Thomas (Thoma), Gajdobra (Bačka, now Serbia).
@@ -99,6 +99,34 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 - Do not stop. When a session finishes its scope, BKM gives it the next free non-FamilySearch route or a related line: Hodschag Beck collaterals; Thoma/Hehn; records of #24 Jakob and #48/#96 Andreas that might name an origin.
 - BKM does not commit `DONE: BECK-ALL` while any free non-FamilySearch route is untried. FamilySearch-only and paid items are listed under Needs Dante.
 
+## Audit: what is actually online now (free, no FamilySearch) for the Beck origin before 1762 (Dante, 13 Dec, 15:28 UTC)
+
+**Dante has emailed the Niederschopfheim parish office (pfarramt@kath-shn.de) on 13 Dec** asking for Beck baptisms 1740-1762, Anton Beck's marriage and emigration notes. **No session contacts the parish or duplicates that request**; wait for the reply.
+
+| Source | Status (13 Dec) | Checked by |
+|---|---|---|
+| Matricula, Niederschopfheim (bw-10819) | Only state duplicates 1806-1869 (Kirchenbuchduplikate) | Dante |
+| Matricula, Thennenbach | No entry | Dante |
+| **Matricula, Freiburg archdiocese (EAF)** | **Archive listed, but zero parishes released** (page and full browser render, 13 Dec) | BKM |
+| Hacker, Baden volume, entries 496, 499, 500 (full text) | **Done**: page 243 read from the image (BK1, archive.org free loan); 499/500 come from Schäfer 1929 (undated surname-only list, which Hacker calls unusable); 496 Anton cites the Freiburg church book (Fkb) | BK1, BK2 |
+| Gajdobra / Hodschag / Filipovo online OFBs (ofb.genealogy.net, online-ofb.de) | Anubis bot check on both hosts (not bypassed) | BK1, BK2 |
+| GenWiki (wiki.genealogy.net) village pages and OFB list | Anubis bot check | BKM |
+| archive.org: Ortssippenbuch Hodschag, Gajdobra; Lotz 1929; *Mein Heimatland* 1929 parts I-II; Hacker 1969 (Ulm) | Not on archive.org (only *Mein Heimatland* part III) | BKM, BK1 |
+| UB Freiburg digital (*Die Ortenau*) | Reachable; Finkbeiner 2004 (no Beck, no Niederschopfheim emigrant) and Bayer 1999 (no Beck) read | BK1, BK2 |
+| BLB digital / regionalia | digital: reachable earlier (BK1), later a proof-of-work check (BK2); regionalia: Anubis | BK1, BK2 |
+| Google Books API | 429, daily quota used up (13 Dec); retry tomorrow, stop at first 429 | BKM, BK1 |
+| HathiTrust | Cloudflare challenge | BKM |
+| Hungaricana | 403 whole site | BKM, BK1 |
+| Landesarchiv BW online finding aids | Unreachable from this network (BK1) | BK1 |
+| FamilySearch films Niederschopfheim, Tennenbach | Center-only (FSBK, 2/25 views) | FSBK |
+
+**Still to check (assigned):**
+
+| Owner | Check |
+|---|---|
+| **BK1** | Any **Ortssippenbuch / Familienbuch / Ortschronik** for **Niederschopfheim (Hohberg)** or the **Emmendingen / Freiamt / Tennenbach** area that is online free: archive.org (title and full text), UB Freiburg and BLB digital, Deutsche Digitale Bibliothek (if reachable), Google Books (tomorrow, after the quota resets). Record each title found with its status (online, snippet, print only) |
+| **BK2** | **Hodschag and Apatin sources that might name the Beck family's origin**: Hodschag Heimatbücher and memorial books (e.g. post-1945 Hodschag Heimatbuch, *Hodschag 1756-1944*), Apatin Heimatbuch, Danube Swabian settler-origin compilations (Schünemann, Kallbrunner summaries), anything on archive.org, UB Freiburg or BLB naming a Beck with a home village. Record each title with its status |
+
 ## Needs Dante (so far)
 
 - **FamilySearch Center visit (free, in person)**: Niederschopfheim index 1745-1767 'B' pages (DGS 8099761) and baptisms 1735-45 / marriages 1717-59 (DGS 8099760) for Anton Beck's family; Tennenbach baptisms c.1710-13 (DGS 8104133) for a Johann Beck b. c.1712. These films are padlocked for home logins (FSBK, 13 Dec). Tennenbach has no baptisms 1714-1809 or marriages 1712-58 at all.
@@ -147,6 +175,7 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 - **FSBK**, 13 Dec (`4ece5e3`, `9946a11`): catalog only, 0/25: Niederschopfheim index 1745-67 is the key film; Tennenbach baptisms 1714-1809 not filmed.
 - **BK2**, 13 Dec 15:21 (`5c30fc7`, merged by BKM): Ulm groom's baptism found: Dietingen 4 Apr 1743, Joannes Beck x Rosa Banholzer (certificate note 2 May 1769). Corrects 5f: Dietingen did have Beck families (6 couples 1742-61). No Joseph Beck baptised 1758-61. Ulm/Dietingen stays about 3% as a parental line. Clean, careful. FS 0.
 - **BK2**, 13 Dec 15:21 (`5c30fc7`, merged by BKM; site conflict with FSBK's #192 find resolved by hand, both kept): Ulm groom's baptism found: Dietingen 4 Apr 1743, Joannes Beck x Rosa Banholzer (certificate note 2 May 1769). Corrects 5f: Dietingen did have Beck families (6 couples 1742-61). No Joseph Beck baptised 1758-61. Ulm/Dietingen stays about 3% as a parental line. Clean, careful. FS 0.
+- **BKM**, 13 Dec 15:28: Dante's online-source audit started (table above); Matricula Freiburg archdiocese has zero parishes released; GenWiki behind Anubis; Dante's 13 Dec email to the Niederschopfheim parish office recorded (do not duplicate). BK1: online OSBs/chronicles for Niederschopfheim and Emmendingen/Freiamt; BK2: Hodschag/Apatin origin sources.
 - **BKM**, 13 Dec 15:06: archive.org has no copy of Hacker 1969 (*Südostdeutsches Archiv* 12, Ulm/Günzburg transit marriages). **Next for BK2:** check whether the **Catholic registers of Ulm** (Wengenstift / St. Michael zu den Wengen; marriages 1751-1803), **Dietingen** (Rottenburg-Stuttgart diocese) and **Simonswald** (Freiburg archdiocese) are online free (Matricula, diocesan archive portals). If yes: the Ulm marriage of Josef Beck x Maria Bammert (year, parents, origin), and Josef Beck's baptism at Dietingen about 1715-1735. The marriage year decides whether he could be #192's father (b. c.1760) or the Hodschag widower (b. c.1721). If not online: list under Needs Dante.
 - **BKM**, 13 Dec 15:04: **next for BK1**: (1) other *Die Ortenau* volumes at UB Freiburg (read each volume's table of contents for Hodschag, Gajdobra, Batschka, Ungarn emigration articles); (2) *Schau-ins-Land* (UB Freiburg) tables of contents for Breisgau emigration to Hungary and Tennenbach; (3) archive.org journals of the 1920s-40s that printed Batschka settler lists: *Deutsch-ungarische Heimatsblätter*, *Der Auslandsdeutsche*, *Deutsches Archiv für Landes- und Volksforschung*, *Südostdeutsche Forschungen*: full-text search for Hodschag, Gajdobra, Palanka with Beck. **Note for BK2:** LABW online finding aids were unreachable for BK1; try once, and if still down, go to items (2)-(3) of your list.
 - **BKM**, 13 Dec 14:58: **next for BK2** (not yet tried): (1) **Landesarchiv BW online finding aids** (Generallandesarchiv Karlsruhe, Staatsarchiv Freiburg): search 'Ungarn' with Beck, Tennenbach/Thennenbach, Niederschopfheim, Emmendingen, Hochberg; the **Tennenbach monastery lordship** records and Vorderösterreich/Baden-Durlach emigration files (Abzug, Manumission) are where Hacker's entries come from. (2) **Kirchenbuchduplikate Niederschopfheim from 1810** (Landesarchiv BW online, free) for Beck naming patterns (Dante's suggestion). (3) Related lines: BSGR tree 148 Hodschag Beck pages not yet saved (FS_B10 section 5) for Hodschag Beck collaterals; free sources on Apatin settlers for #387 Hehn (Apatin Heimatbuch, Apatin settler lists).
