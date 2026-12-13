@@ -156,6 +156,8 @@ FSBK: log the running count in every commit (`FSBK views: N/25`). BKM tracks it 
 
 ## Needs Dante (so far)
 
+**Who to ask about the print-only books: `CONTACTS_print_books.md`** (AKdFF, Haus der Donauschwaben, IdGL, BLB, DZM, and a narrow follow-up to the Gajdobra OFB editor; exact questions included; nobody contacted).
+
 - ***Apatiner Heimatbuch* (1966), pp. 91-137**: Lotz's list of Apatin colonists with home places (cited by Hacker). Best print source for the origin of #387 Anna Maria Hehn's family (Apatin OFB family 5729) and possibly Thoma. Print only (BK2).
 - **Köbele, *Dorfsippenbuch Freiamt* (1954, Badische Ortssippenbücher 3)**: print only. Freiamt held the Tennenbach monastery's lands, so this is the one family book that could show the 'Thennenbach' Beck (Hacker no. 499) with dates and a 'nach Ungarn' note. Library lookup (or a FamilySearch Library copy).
 - **Free, needs only Dante's own browser (the sessions are blocked by bot checks, which a person passes normally):** (a) the online OFBs at ofb.genealogy.net: Gajdobra I1113 (#192) 'ähnliche Person(en) in anderen OFBs' box, the Hodschag OFB Beck families (Johann x Katharina; Josef the widower; Anton; Michael) and family 07857 (Magdalena Beck x Dominik Thoma 1780); (b) Landesarchiv BW online finding aids: search 'Ungarn Beck', 'Niederschopfheim', 'Tennenbach Abzug' (BK2's suggestion).
