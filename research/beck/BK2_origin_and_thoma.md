@@ -104,3 +104,28 @@ Dietingen, Dekanat Rottweil (Diözese Rottenburg-Stuttgart) is on Matricula: htt
   - (a) Dietingen baptisms about 1740-48 (Matricula B 003; not yet read) for a Josef Beck. This would place a Beck family in Dietingen, which 1728-39 did not show.
   - (b) The couple's destination in Hungary (Hacker gives only "U.").
   - (c) Ulm Wengen B 020 Familienregister is not needed, since the transit couple did not settle in Ulm.
+
+### 5h. The Ulm groom's baptism found in Dietingen; correction to 5f (Matricula, free; images read)
+
+- **Correction to 5f:** Dietingen did have Beck families. In this hand "Beck" (with a clear ck) is distinct from "Brtsch/Bertsch". The 1728-39 pages read earlier simply had none. The 1734-35 "Josephs" in 5f are Bertsch, as stated there.
+- **The groom's baptism:** Dietingen, M 0219, B 003, image 17, entry 59, 4 Apr 1743:
+  - Parents: Joannes Beck x Rosa Banholtzerin.
+  - Child: F.L. (filius legitimus) Josephus.
+  - Godparents: Matheus Banholtzer, Rosa Dörrin.
+  - Margin: "extradidi 1769 2da May". A baptism certificate was issued on 2 May 1769, 25 days before the Ulm wedding of 27 May 1769 (5g), and the Ulm entry says the groom had his "Taufschein".
+  - So the Ulm "Josephus Beck von Ditingen" is very probably this Josephus, born 1743, son of Joannes Beck and Rosa Banholzer. This rests on the image plus the matching certificate note; it is not proven.
+  - His siblings: Maria 1744/1747, a child of Dec 1744, Gabriel 1750 and others (images 18-22).
+- **Other Beck couples in Dietingen 1742-1761:**
+  - Joannes Beck x Rosina Bentz(in). Children: Joannes 1742 (died), Fidelis 1744 (died), Mathaeus 1746, Bernardus 1748, Joannes 1749.
+  - Thomas Beck x Francisca Kreisser. Twins Josephus and Maria, 1748, both died.
+  - Laurentius Beck x Legardis Mayer, 1744-1758.
+  - Eustachius Beck x Gertrudis Banholzer, 1750, 1758.
+  - Joannes Beck x Theresia Grimm, 1758 (Christianus), 1761 (Mathias).
+  - Women: Agatha, Maria, Beatrix Beck.
+  - Several Dietingen baptisms of 1758-60 carry the note "in Hungaria" (for example 1759 Aloysius Schmid, 1759 Franz Xaver Hagen, 1760 Gertrud Rimi, 1760 Franz Xaver Schmid). So the village sent people to Hungary in that wave.
+- **Negative:** no Joseph Beck was baptised in Dietingen 1758-61 (images 28-30 read). The compiled birth year of #192 is 1760.
+- **Net for #192:**
+  - The Ulm Josef (born 1743, first married 1769) cannot be #192's father.
+  - #192 was not baptised in Dietingen 1758-61.
+  - The Dietingen Beck cluster is a lead for kin only. It stays at about 3% as a parental line.
+- **Not yet read:** Dietingen 1751-57 (images 23-27, only partly seen in strips) and the B 003 marriages 1740-1808.
