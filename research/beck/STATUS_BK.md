@@ -26,7 +26,7 @@ Last updated: 13 Dec 2026, 23:37 UTC. **Current plan: `FABLE_beck_origin_plan_v2
 
 ## Reassignment log
 
-- 14 Dec 00:24 UTC: BK1 finished S2b. No unassigned free step left; **BK1 on standby** with FSBK. Remaining open: S7 (BK2, 08:10 UTC), S8 (blocked, file).
+- 14 Dec 00:23 UTC: BK1 finished S2b. No unassigned free step left; **BK1 on standby** with FSBK. Remaining open: S7 (BK2, 08:10 UTC), S8 (blocked, file).
 
 - 14 Dec 00:19 UTC: FSBK finished S5g; **FSBK on standby** again (no unassigned free step).
 
