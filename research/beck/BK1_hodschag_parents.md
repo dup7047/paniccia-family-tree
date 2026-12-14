@@ -405,3 +405,17 @@ Ellis Island index via the JewishGen gold engine (plain HTML). "Marinyak" gives 
 - **Free, in your own browser:** NYC death cert. 7587 (Queens 1931) and 3246 (Bronx 1932) at a860-historicalvitalrecords.nyc.gov.
 - **Paid:** Hodschag OSB (about EUR 30); Lotz 1929, pp. 29–87; Archion (Ruppertsberg).
 - **In person:** FamilySearch Center for the Niederschopfheim and Tennenbach films.
+
+## BK1 final status (14 Dec 2026)
+
+- **Steps done and merged:**
+  - S2: neighbour surnames.
+  - S3: Hacker Baden loan.
+  - S2b: Apatin.
+  - S5-check: every BK2_S5 archive reference confirmed; adds MNL E 25 and E 7.
+  - S5h: E 25 online index, blocked (MNL sites and REAL-EOD bot-checked; Hungaricana excluded).
+- **No free routes left:** BKM confirmed on 14 Dec, about 00:56 UTC, that no free route is left for this line.
+- **Still open, all on BKM's Needs Dante list:**
+  - Paid or print sources: Hodschag OSB, Lotz 1929, the Apatin OFBs, Archion.
+  - In-person and archive requests: FamilySearch Center films, the MNL (E 25 Regestum, E 7, E 160) and KFL (Hódság and Szépliget 1.d) requests.
+  - Free checks Dante can make in his own browser: a860 certificates 7587 and 3246.
