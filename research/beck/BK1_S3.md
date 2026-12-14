@@ -1,5 +1,13 @@
 # BK1 – S3: One more free loan of Hacker's Baden volume (14 Dec 2026)
 
+> **CORRECTION / STATUS (14 Dec, 00:20 UTC):**
+> - BKM had moved S3 to FSBK (message of 23:43 UTC). I read that message only after doing this step, so this work **duplicates FSBK's S3** (`FSBK_S3_hacker.md`). FSBK's file is the main record.
+> - **Fkb (corrected):** FSBK read the literature list. **'Fkb' = Gertrud Finkbeiner, *Schuttertaler Auswanderer vor 200 Jahren*, in *Geroldsecker Land*.** It is an article that used home church books and the Kalocsa confirmation registers. My inference below that Fkb *is* the Kalocsa confirmation record is **wrong**. The Kalocsa link is right only as one of Finkbeiner's sources. The Anton note (496) therefore rests on that article. The Apatin reading of his cohort stays an **inference** from the other Fkb entries.
+> - **Kept as a supplement to FSBK:**
+>   - nos. 496–505 transcribed from the page image (FSBK could not load images);
+>   - the Niederschopfheim entry list with destinations, plus the index numbers;
+>   - the Tennenbach and Kiechlinsbergen entries.
+
 Plan step S3 of `FABLE_beck_origin_plan_v2.md`. Book: Werner Hacker, *Auswanderungen aus Baden und dem Breisgau* (Stuttgart 1980), archive.org `bwb_W8-BNQ-270` (lending library, free account). FamilySearch views: 0.
 
 ## What was done
@@ -41,7 +49,7 @@ The key line was **not read**: the "Fkb" siglum sits in the left margin of print
 - One "Fkb" entry is "Stuber Julia, Heiligenzell, in U. — Fkb. (In Hodschag). U 1749–52". Hodschag was founded only in 1756, so "1749–52" cannot be a Hodschag date; it must be the date of the source.
 - Other "Fkb" people come from Seelbach, Schuttertal, Oberschopfheim, Wallburg, Schuttern and Heiligenzell: the Ortenau, around Lahr.
 
-**Inference (not read from the key):** "Fkb" is a list taken from the **Kalocsa archdiocese confirmation records (Firmungsprotokoll) of 1749/52**. These record confirmands in the new Bács settlements together with their home villages. "1749/52" is the date of that confirmation record, not a departure date from a Baden source.
+**Inference (SUPERSEDED, see the correction at the top):** "Fkb" is a list taken from the **Kalocsa archdiocese confirmation records (Firmungsprotokoll) of 1749/52**. These record confirmands in the new Bács settlements together with their home villages. "1749/52" is the date of that confirmation record, not a departure date from a Baden source.
 
 - So the Anton note is **in the Kalocsa confirmation record** (Hacker's "Fkb"), **not in the Niederschopfheim church book or the Freiburg archives.**
 - STATUS_BK.md's reading "496 Anton cites the Freiburg church book (Fkb)" should be corrected.
