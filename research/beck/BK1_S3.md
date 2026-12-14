@@ -2,7 +2,7 @@
 
 > **CORRECTION / STATUS (14 Dec, 00:20 UTC):**
 > - BKM had moved S3 to FSBK (message of 23:43 UTC). I read that message only after doing this step, so this work **duplicates FSBK's S3** (`FSBK_S3_hacker.md`). FSBK's file is the main record.
-> - **Fkb (corrected):** FSBK read the literature list. **'Fkb' = Gertrud Finkbeiner, *Schuttertaler Auswanderer vor 200 Jahren*, in *Geroldsecker Land*.** It is an article that used home church books and the Kalocsa confirmation registers. My inference below that Fkb *is* the Kalocsa confirmation record is **wrong**. The Kalocsa link is right only as one of Finkbeiner's sources. The Anton note (496) therefore rests on that article. The Apatin reading of his cohort stays an **inference** from the other Fkb entries.
+> - **Fkb (corrected):** FSBK read the literature list. **'Fkb' = Gerhard (probably; FSBK via Flacker) Finkbeiner, *Schuttertaler Auswanderer vor 200 Jahren*, in *Geroldsecker Land*.** It is an article that used home church books and the Kalocsa confirmation registers. My inference below that Fkb *is* the Kalocsa confirmation record is **wrong**. The Kalocsa link is right only as one of Finkbeiner's sources. The Anton note (496) therefore rests on that article. The Apatin reading of his cohort stays an **inference** from the other Fkb entries.
 > - **Kept as a supplement to FSBK:**
 >   - nos. 496–505 transcribed from the page image (FSBK could not load images);
 >   - the Niederschopfheim entry list with destinations, plus the index numbers;
