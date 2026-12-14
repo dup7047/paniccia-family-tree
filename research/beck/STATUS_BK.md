@@ -299,6 +299,8 @@ Draft requests are in `DRAFTS_BK.md` (not sent): Kalocsa archdiocesan archive (c
 
 ## Log
 
+- **FSBK**, 14 Dec (`DONE: FSBK`, standby): all assigned steps finished or blocked: S6 (catalog 4/4, no pre-1826 film), S1 (Gajdobra Beck table; I20503 likely = #192; 1784 neighbour check blocked), S3/S3b/S3c (Fkb = Finkbeiner, *Geroldsecker Land*, volume not found; BLB behind Anubis), S5c/S5d/S5f/S5g (KFL: Hódság KEM 1759-96 and Apatin KEM 1750-64 digitised, paid; Sombor site 403; Zorn negative). FS image views 2/25; FS-2 (Kalocsa catalog views) waits on Dante. FSBK stops until reassigned.
+
 - **FSBK**, 13 Dec (final): no open item left in FSBK's scope. FamilySearch steps (1)-(3) blocked by Center-only films (2/25 views used; the remaining 23 are not used on the Hehn cards, which are outside FSBK's Beck-only assignment). Extra free sweep (archive.org journals) negative. FSBK stops; Center-visit list stays under Needs Dante.
 
 - **FSBK**, 13 Dec: Hacker p. 243 snippet resolved (archive.org FTS phrase search): it reads 'Faller Johanns Frau Cath [wohl geb Dorer], oo Hodschag 15.4.1766. - OSB Hodschag Nr 487', a **Faller** entry, not Beck. Negative; nothing for #192. FS 0 (FSBK total 2/25).
