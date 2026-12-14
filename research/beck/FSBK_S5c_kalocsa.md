@@ -73,3 +73,42 @@ Source: https://doktori.bibl.u-szeged.hu/3454/1/1974_zorn_antal.pdf (123 pages, 
 - **Full-text search, whole PDF:** no hit for Hódság / Hodschag / Odžaci, Szépliget / Gajdobra (accent-tolerant patterns), Beck, Thoma/Thomas, Mergler, Apatin, Palánka, Bukin, Kolut, Filipova or Karavukova. Two general mentions of the large organised German settlement in the Bačka (lines 289, 386 of the text), with no village names or family numbers.
 - **Result: negative.** Zorn gives no Hódság/Gajdobra names, origins, family counts or visitation references. (The KFL table of 2018 now lists Hódság and Szépliget visitations from 1760/1767 as digitised, so these volumes reached or were filmed for the KFL after 1974.)
 - Not read: Zorn's footnotes as a bibliography source for printed visitation editions (they cover the Hungarian part only).
+
+## S5g: Apatin and Bukin (Dunabökény), and the 1749-1752 Kalocsa confirmation records (KFL public xls, 14 Dec 2026)
+
+Source: KFL `dig_dok_nyilv_plebania.xls` (saved Dec 2018), already downloaded for S5c; no new web requests. All items are in the **paid** Matricula-Historia e-research (not opened). Image counts are KFL's 'Felvételszám'.
+
+### (1) Apatin registers before 1772: DIGITISED (originals at the Sombor archive)
+| Ref | Content | Years | Images |
+|---|---|---|---|
+| **KFL.VIII.8.b. Apatin_vol_338** | **KEM: baptisms 1750-1764, deaths 1750-1761, marriages 1751-1764** | **1750-1764** | **163** |
+| KFL.VIII.8.b. Apatin_vol_340 | baptisms of illegitimate children | 1754-1827 | 14 |
+| KFL.VIII.8.b. Apatin_vol_341 | baptisms (pp. 1-427) | 1764-1780 | 224 |
+| KFL.VIII.8.b. Apatin_vol_354 | marriages | 1764-1769 | 124 |
+| KFL.VIII.8.b. Apatin_vol_360 | deaths | 1761-1779 | 144 |
+| KFL.VIII.8.b. Apatin_vol_339 | baptisms 1781-1796, deaths 1779-1796 | 1779-1796 | 338 |
+(Gap: Apatin marriages 1770-1795 not listed.)
+
+**Bukin (Hungarian Dunabökény): no register before 1826 is digitised** (only 1826+ duplicates).
+
+### (2) Kalocsa confirmation records 1749-1752: NOT in the list
+- No confirmation (bérmáltak) volume dated 1749-1752 for any parish, and no archdiocesan-level confirmation series.
+- Nearest: **Bács** 1750 (inside KFL.VIII.8.b. Bács_vol_334, baptisms 1713-1757 + "Bérmáltak 1750", 208 images, Sombor archive); Kalocsa 1734 and **1756** (KFL.I.1.d. Kalocsa_vol_286/287); **Zombor 1756** (KFL.I.1.d. Zombor_vol_288, 31 images); Szabadka 1756 (vol_264).
+- **Apatin confirmation lists: 1763 (KFL.I.1.d. Apatin_vol_292, 32 images)**, 1773 (vol_293, 35), 1783 (vol_294, 25), 1808, 1812, 1828. The **1763 Apatin list is the likely "FirmungsPr Kalotscha" behind Finkbeiner's Apatin entries** (Benzinger, Fernbach 'in Apatin'), since no 1749-52 list exists in the KFL holdings. This is an inference.
+- Bukin confirmation lists: 1793, 1824 only.
+
+### (3) Apatin visitations 1750-1767: DIGITISED
+| Ref (KFL.I.1.d. Apatin_vol_) | Visitation | Images |
+|---|---|---|
+| 306 | **1750** | 15 |
+| 307 | undated, **1750-1762** | 9 |
+| 308 | **1762** | 33 |
+| 309 | undated, **1762-1766** | 8 |
+| 310 | **1766** | 25 |
+| 311 | **1767** | 12 |
+| 312 | 1771 | 50 |
+Bukin (KFL.I.1.b. Dunabökény_vol_): 302 **1756** (13), 303 undated 1756-1762 (10), 304 **1762** (21), 305 **1763** (8), 306 **1767** (17), 307 1783 (20).
+
+### Meaning for #192 / Anton Beck
+- If Anton Beck's 1749/52 cohort went to Apatin, **his children born 1750-1764 would be in Apatin vol_338 (163 images)**, and a Joseph born c.1755-60 would be baptised there. Apatin vol_338 + vol_341 and the Apatin 1750/1762/1766/1767 visitations should be added to Dante's paid KFL shopping list next to Hódság vol_337/338.
+- Nothing here is read; grades unchanged.
